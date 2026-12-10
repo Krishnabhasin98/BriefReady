@@ -1,0 +1,408 @@
+[
+  {
+    "category": "Local Business / Bakery & Food",
+    "keywords": [
+      "bakery",
+      "cafe",
+      "restaurant",
+      "menu",
+      "catering",
+      "food",
+      "pastry"
+    ],
+    "ui_themes": [
+      "Warm editorial",
+      "Photo-rich menu grid",
+      "Mobile-first local storefront"
+    ],
+    "languages_and_stacks": [
+      "Next.js + Tailwind",
+      "Webflow",
+      "WordPress + WooCommerce",
+      "Shopify"
+    ],
+    "typical_pages": [
+      "Home",
+      "Menu",
+      "About / Story",
+      "Locations & Hours",
+      "Contact / Catering Inquiry"
+    ],
+    "common_features": [
+      "Interactive menu",
+      "Contact / catering form",
+      "Google Maps embed",
+      "Online ordering (optional)"
+    ],
+    "standard_missing_questions": [
+      "Will customers only view the menu or also place online orders and pay?",
+      "Who provides product photography and menu copy?",
+      "Do you need multi-location hours or delivery radius rules?"
+    ]
+  },
+  {
+    "category": "EdTech / Learning Platform",
+    "keywords": [
+      "learning platform",
+      "students",
+      "courses",
+      "education",
+      "climate change",
+      "quiz",
+      "lessons"
+    ],
+    "ui_themes": [
+      "Engaging modern learning hub",
+      "Gamified progress cards",
+      "Accessible high-contrast reading layout"
+    ],
+    "languages_and_stacks": [
+      "Next.js + Supabase",
+      "React + FastAPI + PostgreSQL",
+      "Moodle / Custom LMS"
+    ],
+    "typical_pages": [
+      "Landing Page",
+      "Course Catalog",
+      "Interactive Lesson View",
+      "Student Dashboard",
+      "Admin / Content Studio"
+    ],
+    "common_features": [
+      "Student signup/login",
+      "Interactive lessons & quizzes",
+      "Progress tracking",
+      "AI tutor / automated feedback"
+    ],
+    "standard_missing_questions": [
+      "What age group or grade level are the students, and do they need accounts or guest access?",
+      "Who supplies the curriculum, lessons, and quizzes (client vs. AI-generated with review)?",
+      "What exact tasks should 'AI automation' handle (grading, recommendations, Q&A)?"
+    ]
+  },
+  {
+    "category": "B2B SaaS Marketing Website",
+    "keywords": [
+      "b2b",
+      "saas",
+      "pricing",
+      "hubspot",
+      "demo",
+      "features",
+      "marketing website"
+    ],
+    "ui_themes": [
+      "High-trust enterprise SaaS",
+      "Clean product-UI showcase",
+      "Conversion-focused landing pages"
+    ],
+    "languages_and_stacks": [
+      "Webflow",
+      "Next.js + Vercel",
+      "Astro + Tailwind",
+      "Framer"
+    ],
+    "typical_pages": [
+      "Home",
+      "Product / Features",
+      "Pricing",
+      "Case Studies / Customers",
+      "About",
+      "Book a Demo / Contact"
+    ],
+    "common_features": [
+      "CRM / HubSpot lead form",
+      "Interactive pricing toggle",
+      "CMS blog / case studies",
+      "Analytics tracking"
+    ],
+    "standard_missing_questions": [
+      "Which CRM or email marketing tool must capture demo requests?",
+      "What specific SEO deliverables are expected (meta tags/sitemap vs. copywriting)?",
+      "Who manages copywriting, product screenshots, and staging QA sign-off?"
+    ]
+  },
+  {
+    "category": "E-Commerce Storefront",
+    "keywords": [
+      "ecommerce",
+      "e-commerce",
+      "online store",
+      "shop",
+      "checkout",
+      "cart",
+      "products",
+      "shopify"
+    ],
+    "ui_themes": [
+      "Minimal catalog storefront",
+      "Editorial lookbook",
+      "High-speed mobile checkout"
+    ],
+    "languages_and_stacks": [
+      "Shopify",
+      "Next.js + Stripe",
+      "WooCommerce"
+    ],
+    "typical_pages": [
+      "Home",
+      "Shop / Catalog",
+      "Product Detail",
+      "Cart",
+      "Checkout",
+      "Order Tracking / FAQ"
+    ],
+    "common_features": [
+      "Product variants & filters",
+      "Shopping cart",
+      "Stripe/PayPal checkout",
+      "Inventory & shipping rules"
+    ],
+    "standard_missing_questions": [
+      "How many SKUs/products are launching on day one, and do they have size/color variants?",
+      "Which payment gateways, tax rules, and shipping zones must be supported?",
+      "Who provides product photography, descriptions, and return/privacy policies?"
+    ]
+  },
+  {
+    "category": "Two-Sided Marketplace / Booking App",
+    "keywords": [
+      "marketplace",
+      "like airbnb",
+      "booking",
+      "photographers",
+      "tutors",
+      "reviews",
+      "providers"
+    ],
+    "ui_themes": [
+      "Card-grid discovery with map/filters",
+      "Trust-centered profile pages",
+      "Mobile-first booking flow"
+    ],
+    "languages_and_stacks": [
+      "React Native / Flutter",
+      "Next.js + Supabase + Stripe Connect",
+      "Python FastAPI + PostgreSQL"
+    ],
+    "typical_pages": [
+      "Browse / Search",
+      "Provider Profile",
+      "Booking & Checkout",
+      "User & Provider Dashboards",
+      "Reviews & Messaging"
+    ],
+    "common_features": [
+      "Dual roles (buyer & seller)",
+      "Search & availability calendar",
+      "Escrow/split payments",
+      "Ratings & moderation"
+    ],
+    "standard_missing_questions": [
+      "Which platforms are required for v1 (iOS, Android, web, or cross-platform)?",
+      "How do payments and commissions work (manual invoicing vs. Stripe Connect payouts)?",
+      "Which workflows are Phase 1 must-haves versus deferred to Phase 2?"
+    ]
+  },
+  {
+    "category": "Service Business / Agency Portfolio",
+    "keywords": [
+      "portfolio",
+      "agency",
+      "services",
+      "case studies",
+      "consulting",
+      "freelance"
+    ],
+    "ui_themes": [
+      "Bold editorial typography",
+      "Case-study showcase grid",
+      "Minimalist executive layout"
+    ],
+    "languages_and_stacks": [
+      "Next.js + MDX",
+      "Astro",
+      "Webflow",
+      "Framer"
+    ],
+    "typical_pages": [
+      "Home",
+      "Services",
+      "Case Studies",
+      "About",
+      "Contact"
+    ],
+    "common_features": [
+      "Markdown/CMS case studies",
+      "Transactional contact form",
+      "Spam protection",
+      "Calendar booking embed"
+    ],
+    "standard_missing_questions": [
+      "How many case studies or portfolio items need to be published at launch?",
+      "Do you need a CMS to edit case studies yourself, or static code updates?",
+      "What performance or accessibility benchmarks define launch sign-off?"
+    ]
+  },
+  {
+    "category": "Healthcare / Clinic Appointment Portal",
+    "keywords": [
+      "clinic",
+      "doctor",
+      "dentist",
+      "patient",
+      "appointments",
+      "telehealth",
+      "healthcare"
+    ],
+    "ui_themes": [
+      "Calm clinical trust palette",
+      "Accessible large-type forms",
+      "Mobile-friendly booking"
+    ],
+    "languages_and_stacks": [
+      "Next.js + HIPAA-compliant backend",
+      "WordPress + Booking plugin",
+      "React + FastAPI"
+    ],
+    "typical_pages": [
+      "Home",
+      "Treatments / Services",
+      "Doctors / Team",
+      "Book Appointment",
+      "Patient FAQ",
+      "Contact"
+    ],
+    "common_features": [
+      "Appointment scheduling",
+      "Doctor filter",
+      "Intake form",
+      "Compliance & privacy disclaimers"
+    ],
+    "standard_missing_questions": [
+      "Will the site collect protected patient health data (requiring compliance/encryption) or only basic callback requests?",
+      "Does appointment booking integrate with an existing EHR/calendar tool?",
+      "Who supplies practitioner bios, insurance lists, and legal disclaimers?"
+    ]
+  },
+  {
+    "category": "SaaS Internal Admin / Analytics Dashboard",
+    "keywords": [
+      "dashboard",
+      "admin panel",
+      "analytics",
+      "metrics",
+      "charts",
+      "internal tool",
+      "portal"
+    ],
+    "ui_themes": [
+      "Data-dense dark/light workspace",
+      "Clean sidebar + KPI cards",
+      "Filterable table views"
+    ],
+    "languages_and_stacks": [
+      "React + TypeScript + Recharts",
+      "Next.js + PostgreSQL",
+      "Python FastAPI + React"
+    ],
+    "typical_pages": [
+      "Login / SSO",
+      "Overview KPIs",
+      "Detailed Reports Table",
+      "User & Role Management",
+      "Settings"
+    ],
+    "common_features": [
+      "Role-based access control",
+      "CSV/PDF export",
+      "Date-range filtering",
+      "Audit logs"
+    ],
+    "standard_missing_questions": [
+      "Where does the dashboard data come from (existing database, REST API, or CSV uploads)?",
+      "How many user roles and permissions levels are needed?",
+      "What target browser widths (desktop-only vs. tablet/mobile) and load targets apply?"
+    ]
+  },
+  {
+    "category": "Event / Conference Registration Website",
+    "keywords": [
+      "event",
+      "conference",
+      "tickets",
+      "speakers",
+      "schedule",
+      "hackathon",
+      "registration"
+    ],
+    "ui_themes": [
+      "High-energy keynote hero",
+      "Interactive multi-track schedule",
+      "Sponsor & speaker grid"
+    ],
+    "languages_and_stacks": [
+      "Next.js + Stripe",
+      "Astro + Luma/Eventbrite embed",
+      "Webflow"
+    ],
+    "typical_pages": [
+      "Hero & Overview",
+      "Schedule / Agenda",
+      "Speakers",
+      "Tickets / Register",
+      "Sponsors & FAQ"
+    ],
+    "common_features": [
+      "Ticket tiers or RSVP form",
+      "Schedule filtering",
+      "Countdown / announcements",
+      "Confirmation emails"
+    ],
+    "standard_missing_questions": [
+      "Are tickets free RSVPs or paid tiers with promo codes and invoices?",
+      "When must the registration page go live relative to speaker announcements?",
+      "Who updates schedule changes during the event?"
+    ]
+  },
+  {
+    "category": "Real Estate / Property Listing Portal",
+    "keywords": [
+      "real estate",
+      "property",
+      "listings",
+      "apartments",
+      "rent",
+      "buy",
+      "agents"
+    ],
+    "ui_themes": [
+      "Clean map + card split view",
+      "High-res gallery detail pages",
+      "Trust-building agent profiles"
+    ],
+    "languages_and_stacks": [
+      "Next.js + PostgreSQL/PostGIS",
+      "WordPress + IDX",
+      "React + FastAPI"
+    ],
+    "typical_pages": [
+      "Home & Search",
+      "Listings Map/Grid",
+      "Property Detail",
+      "Schedule Viewing",
+      "Agents / Contact"
+    ],
+    "common_features": [
+      "Price/location/bedroom filters",
+      "Interactive map pins",
+      "Photo carousel",
+      "Viewing inquiry form"
+    ],
+    "standard_missing_questions": [
+      "Are listings entered manually in an admin panel or synced from an external MLS/IDX feed?",
+      "Do users save favorites / create accounts or only submit viewing inquiries?",
+      "Who supplies high-resolution property photos and floor plans?"
+    ]
+  }
+]

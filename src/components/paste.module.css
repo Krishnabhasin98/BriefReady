@@ -1,0 +1,512 @@
+.page {
+  min-height: 100vh;
+}
+
+.header {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 32px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.column {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 72px 24px 96px;
+}
+
+.restore {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 24px;
+  padding: 12px 0;
+  margin-bottom: 40px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+}
+
+.restoreActions {
+  display: flex;
+  gap: 20px;
+}
+
+.promise {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.lede {
+  margin: 20px 0 0;
+  max-width: 56ch;
+  color: var(--ink-2);
+  font-size: 17px;
+}
+
+.form {
+  margin-top: 48px;
+}
+
+.boxLabel {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+
+.box {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  padding: 20px 22px;
+  resize: vertical;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  /* Sniglet has no italic cut, so the client's request is set upright. */
+  font-family: var(--font-sniglet), var(--font-quote);
+  font-size: 20px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.box::placeholder {
+  color: var(--ink-3);
+}
+
+.box:focus {
+  outline: none;
+  border-color: var(--ink);
+}
+
+.box:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.boxFoot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 28px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.note {
+  color: var(--ink-3);
+}
+
+.warn {
+  color: var(--unclear);
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+
+.countOver {
+  color: var(--unclear);
+  font-weight: 500;
+}
+
+.types {
+  border: 0;
+  margin: 28px 0 0;
+  padding: 0;
+}
+
+.typesLegend {
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+}
+
+.typeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 4px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.type {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 12px;
+  color: var(--ink-3);
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.35s ease;
+}
+
+.type:first-child {
+  padding-left: 0;
+}
+
+.type:hover {
+  color: var(--ink-2);
+}
+
+.type[data-checked] {
+  color: var(--ink);
+}
+
+/* The selected type gets a small Cosmos Blue dot above its name. */
+.typeName {
+  position: relative;
+  padding-top: 6px;
+}
+
+.typeName::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  background: var(--cosmos);
+  opacity: 0;
+  transform: translateY(4px) scale(0.2);
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.type[data-checked] .typeName::before {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Keyboard focus only (not mouse clicks): a soft ring around the name. */
+.type:has(:focus-visible) .typeName {
+  border-radius: 4px;
+  outline: 2px solid var(--marble);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .type,
+  .typeName::before {
+    transition: none;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 32px;
+}
+
+.actions :global(.btn-primary) {
+  min-height: 48px;
+  padding: 0 24px;
+  font-size: 16px;
+}
+
+.shortcut {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.privacy {
+  margin: 28px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--ink-3);
+  max-width: 60ch;
+}
+
+@media (max-width: 767px) {
+  .header {
+    padding: 0 20px;
+  }
+  .column {
+    padding: 40px 20px 64px;
+  }
+  .box {
+    font-size: 19px;
+  }
+  .shortcut {
+    display: none;
+  }
+}
+
+.mockBar {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  padding: 8px 24px;
+  text-align: center;
+}
+
+/* Optional builder notes and reference site, folded away by default. */
+.extra {
+  margin-top: 28px;
+  padding-top: 4px;
+}
+
+.extraSummary {
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 4px;
+}
+
+.extraSummary:hover {
+  color: var(--ink);
+}
+
+.extra[open] .extraSummary {
+  margin-bottom: 16px;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  resize: vertical;
+}
+
+.field::placeholder {
+  color: var(--ink-3);
+}
+
+.field:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.fieldNote {
+  margin: 6px 0 18px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+.extra .warn {
+  margin: 6px 0 18px;
+  font-size: 13px;
+}
+
+.brandStrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brandChip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--cosmos);
+  color: var(--varden);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.brandLogos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.brandBox {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--rule-strong);
+  background: #ffffff;
+}
+
+.brandLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.tripleBand {
+  margin-top: 36px;
+  padding: 20px;
+  border: 1px solid var(--rule-strong);
+  border-top: 3px solid var(--crimson);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.tripleHead {
+  margin-bottom: 14px;
+}
+
+.tripleKicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--crimson);
+}
+
+.tripleTitle {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.tripleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.engineCard {
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.engineTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.engineNum {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-3);
+}
+
+.adaptionInline {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: #ffffff;
+  border: 1px solid var(--rule);
+}
+
+.engineCard h3 {
+  margin: 6px 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.engineCard p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+@media (max-width: 767px) {
+  .tripleGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.makerFooter {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule-strong);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.makerCard {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 14px 6px 8px;
+  border-radius: var(--radius);
+  border: 1px solid var(--rule-strong);
+  background: #ffffff;
+}
+
+.makerLogoWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.makerKicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.makerName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.makerSub {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "category": "B2B SaaS Marketing Website",
+    "reference_url": "https://linear.app",
+    "fetched_via": "Adaption AI Web Discovery",
+    "markdown_chars": 1365,
+    "observed_headings": [
+      "Where your team plans, builds, and reviews software",
+      "The best place to build with AI. Start, steer, and review agent work.",
+      "Review more than just code. Understand what’s changed and why.",
+      "Self-driving product operations. Automate recurring workstreams.",
+      "A platform you can build on",
+      "Integrations",
+      "Linear MCP",
+      "Developer platform"
+    ],
+    "observed_page_links": [
+      "#skip-nav",
+      "2026",
+      "homepage",
+      "customers",
+      "pricing",
+      "now",
+      "contact",
+      "docs"
+    ],
+    "tbc_note": "Reference signals only — NEVER mark as Confirmed unless explicitly requested by client."
+  },
+  {
+    "category": "EdTech / Climate Learning",
+    "reference_url": "https://climate.nasa.gov",
+    "fetched_via": "Adaption AI Web Discovery",
+    "markdown_chars": 4686,
+    "observed_headings": [
+      "Climate Change",
+      "How Do We Know Climate Change is Real?",
+      "What is causing climate change?",
+      "What are the effects of climate change?",
+      "Feature Stories",
+      "Galleries",
+      "Images of Change",
+      "World of Change"
+    ],
+    "observed_page_links": [
+      "www.nasa.gov",
+      "news",
+      "recently-published",
+      "plus",
+      "podcasts-and-audio",
+      "nasa-blogs",
+      "newsletters",
+      "socialmedia"
+    ],
+    "tbc_note": "Reference signals only — NEVER mark as Confirmed unless explicitly requested by client."
+  },
+  {
+    "category": "E-Commerce / Storefront",
+    "reference_url": "https://www.allbirds.com",
+    "fetched_via": "Adaption AI Web Discovery",
+    "markdown_chars": 699,
+    "observed_headings": [],
+    "observed_page_links": [
+      "bfcm-mens",
+      "bfcm-womens",
+      "shop-all-26",
+      "www.allbirds.com",
+      "search",
+      "bfcm-all",
+      "mens-new-arrivals",
+      "mens-bestsellers"
+    ],
+    "tbc_note": "Reference signals only — NEVER mark as Confirmed unless explicitly requested by client."
+  },
+  {
+    "category": "Developer / Agency Portfolio",
+    "reference_url": "https://astro.build",
+    "fetched_via": "Adaption AI Web Discovery",
+    "markdown_chars": 4662,
+    "observed_headings": [
+      "The web framework for content-driven websites",
+      "Server-First",
+      "Content-Driven",
+      "Customizable",
+      "**Astro Islands**",
+      "**Zero Lock-in**",
+      "**Fully Featured**",
+      "Content Collections"
+    ],
+    "observed_page_links": [
+      "astro.build#main",
+      "astro.build",
+      "docs.astro.build",
+      "blog",
+      "themes",
+      "integrations",
+      "showcase",
+      "play.astro.build"
+    ],
+    "tbc_note": "Reference signals only — NEVER mark as Confirmed unless explicitly requested by client."
+  }
+]

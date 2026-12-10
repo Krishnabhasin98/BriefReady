@@ -1,0 +1,181 @@
+/*
+ * BriefReady design tokens. From the Round 1 mockups (8 Dec):
+ * paper and ink, three highlighter colours used only for meaning,
+ * lines instead of boxes, no shadows.
+ *
+ * Palette (team choice, 10 Dec): Gochujang Red, Crimson Blaze, Varden,
+ * Cosmos Blue, Blue Marble. Paper is Varden, ink is Cosmos Blue, the hero
+ * is Crimson Blaze, and "missing" uses Gochujang Red.
+ */
+:root {
+  --gochujang: #780000;
+  --crimson: #c1121f;
+  --varden: #fdf0d5;
+  --cosmos: #003049;
+  --marble: #669bbc;
+
+  --paper: var(--varden);
+  --paper-hover: #f6e4c0;
+  --surface: #fff8ea; /* inputs and cards, a step lighter than the paper */
+  --ink: var(--cosmos);
+  --ink-hover: #00243a;
+  --ink-2: #2b4d63;
+  --ink-3: #4f6b7e;
+  --rule: #ead9b6;
+  --rule-strong: #d9c193;
+
+  --confirmed: #1f6b43;
+  --confirmed-wash: #d5ebdd;
+  --unclear: #8a5300;
+  --unclear-wash: #f8e3b5;
+  --missing: var(--gochujang);
+  --missing-wash: #f5dcd8;
+
+  --font-ui: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-quote: var(--font-newsreader), Georgia, serif;
+
+  --radius: 6px;
+  --max: 1320px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.5;
+  caret-color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--unclear-wash);
+  color: var(--ink);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--ink);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Buttons: two kinds only. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--rule);
+  background: none;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--ink-3);
+}
+
+.btn-primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--ink-hover);
+  border-color: var(--ink-hover);
+}
+
+.btn-primary:disabled {
+  background: var(--rule-strong);
+  border-color: var(--rule-strong);
+  color: var(--paper);
+}
+
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: 32px;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--rule-strong);
+}
+
+.link-btn:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink);
+}
+
+/* Label colours, always paired with a word and an icon shape. */
+.ink-confirmed {
+  color: var(--confirmed);
+}
+.ink-unclear {
+  color: var(--unclear);
+}
+.ink-missing {
+  color: var(--missing);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

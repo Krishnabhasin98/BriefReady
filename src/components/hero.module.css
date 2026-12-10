@@ -1,0 +1,285 @@
+.hero {
+  --hero-bg: var(--crimson);
+  --hero-cream: var(--varden);
+  --rail: 56px;
+  --line: rgb(253 240 213 / 0.55);
+
+  position: relative;
+  min-height: max(640px, calc(100svh - 33px));
+  overflow: hidden;
+  background: var(--hero-bg);
+  color: var(--hero-cream);
+  isolation: isolate;
+}
+
+/* Frame: top nav bar and two side rails, drawn with thin cream lines. */
+.nav {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 0 48px;
+  height: 56px;
+  padding: 0 calc(var(--rail) + 24px);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.brandSlot {
+  min-width: 0;
+}
+
+/* Pinned: stays in the top-left corner while the page scrolls. Cream over the
+   red hero; Cosmos Blue wipes up through the letters as the hero scrolls away. */
+.brand {
+  position: fixed;
+  top: 0;
+  left: calc(var(--rail) + 24px);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  height: 55px;
+  color: var(--varden);
+  text-decoration: none;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+/* --split (set from scroll in Hero.tsx) is where the red ends, measured from the
+   top of the text: cream above it, Cosmos Blue below, blended over 2 x --blend. */
+.brandText {
+  --split: 200%;
+  --blend: 18px;
+  background: linear-gradient(
+    to bottom,
+    var(--varden) calc(var(--split) - var(--blend)),
+    var(--cosmos) calc(var(--split) + var(--blend))
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav button {
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: 44px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.nav button:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.nav button:focus-visible,
+.cta:focus-visible {
+  outline-color: var(--hero-cream);
+}
+
+.railLeft,
+.railRight {
+  position: absolute;
+  top: 56px;
+  bottom: 0;
+  width: var(--rail);
+  z-index: 4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  writing-mode: vertical-rl;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.railLeft {
+  left: 0;
+  border-right: 1px solid var(--line);
+  transform: rotate(180deg);
+}
+
+.railRight {
+  right: 0;
+  border-left: 1px solid var(--line);
+}
+
+/* Real h1: small, like a caption above the giant words. */
+.title {
+  position: relative;
+  z-index: 3;
+  max-width: 34ch;
+  margin: 28px auto 0;
+  padding: 0 24px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+/* Giant client words, behind the figure. */
+.giant {
+  position: absolute;
+  left: var(--rail);
+  right: var(--rail);
+  top: 150px;
+  z-index: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-anton), var(--font-display), sans-serif;
+  font-size: clamp(88px, 17.5vw, 270px);
+  line-height: 0.86;
+  letter-spacing: -0.01em;
+  color: var(--hero-cream);
+  user-select: none;
+}
+
+.figure {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 0;
+  width: min(760px, 58vw);
+  height: auto;
+  transform: translateX(-50%);
+}
+
+/*
+ * Bottom of the hero dissolves into the paper of the page below. Eased stops
+ * (not a straight 2-stop gradient) avoid a visible band where the fade starts.
+ * Sits above the figure, bubbles and rails, below the CTA.
+ */
+.fade {
+  --paper-rgb: 253 240 213; /* --paper (Varden) */
+  position: absolute;
+  z-index: 4;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(140px, 24%, 260px);
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgb(var(--paper-rgb) / 0) 0%,
+    rgb(var(--paper-rgb) / 0.03) 14%,
+    rgb(var(--paper-rgb) / 0.1) 27%,
+    rgb(var(--paper-rgb) / 0.22) 39%,
+    rgb(var(--paper-rgb) / 0.37) 50%,
+    rgb(var(--paper-rgb) / 0.54) 61%,
+    rgb(var(--paper-rgb) / 0.71) 71%,
+    rgb(var(--paper-rgb) / 0.85) 81%,
+    rgb(var(--paper-rgb) / 0.95) 91%,
+    rgb(var(--paper-rgb) / 1) 100%
+  );
+}
+
+.cta {
+  position: absolute;
+  z-index: 5;
+  right: calc(var(--rail) + 24px);
+  bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  background: var(--cosmos);
+  color: var(--hero-cream);
+  border: 0;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cta:hover {
+  background: var(--gochujang);
+}
+
+.partnerPill {
+  position: absolute;
+  z-index: 5;
+  left: calc(var(--rail) + 24px);
+  bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+.partnerTag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--crimson);
+}
+
+.partnerBadge {
+  display: inline-flex;
+  align-items: center;
+}
+
+.partnerSep {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+@media (max-width: 767px) {
+  .hero {
+    --rail: 0px;
+    min-height: 720px;
+  }
+  .nav {
+    grid-template-columns: 1fr auto;
+    gap: 0 20px;
+    padding: 0 16px;
+    font-size: 12px;
+  }
+  .nav button:first-of-type {
+    display: none;
+  }
+  .railLeft,
+  .railRight {
+    display: none;
+  }
+  .giant {
+    top: 150px;
+    font-size: 26vw;
+  }
+  .figure {
+    width: 112vw;
+    bottom: 88px;
+  }
+  .cta {
+    left: 16px;
+    right: 16px;
+    justify-content: center;
+  }
+  .partnerPill {
+    left: 16px;
+    right: 16px;
+    bottom: 84px;
+    justify-content: center;
+  }
+}
