@@ -18,7 +18,8 @@ import { buildReportMarkdown } from "@/lib/report";
 import { exportWorkspacePdf, sendFeedback, type ServerHealth } from "@/lib/server";
 import { COPY } from "@/lib/strings";
 import type { FeedbackStats } from "@/engine/types";
-import { countByLabel, type Workspace, type WorkspaceAction, type WorkspacePoint, type WorkspaceQuestion } from "@/lib/workspace";
+import { computeBriefReadiness, downloadClientReceiptHtml } from "@/lib/deliverables";
+import { countByLabel, openQuestions, type Workspace, type WorkspaceAction, type WorkspacePoint, type WorkspaceQuestion } from "@/lib/workspace";
 import { BriefTab } from "./BriefTab";
 import { CopyControl } from "./bits";
 import { OriginalRequest } from "./OriginalRequest";
@@ -141,6 +142,8 @@ export function WorkspaceView(props: Props) {
   };
 
   const counts = ws ? countByLabel(ws) : null;
+  const readiness = ws ? computeBriefReadiness(ws) : null;
+  const openQCount = ws ? openQuestions(ws).length : 0;
   const ready = status.kind === "ready" && ws !== null;
   const copyWhat = COPY_WHAT[tab];
   const copyText = (format: "text" | "markdown") => {
@@ -173,20 +176,29 @@ export function WorkspaceView(props: Props) {
           </Link>
           <nav className={styles.tabs} aria-label="Workspace">
             <div role="tablist" className={styles.tabList}>
-              {TABS.map((t) => (
-                <button
-                  key={t.id}
-                  type="button"
-                  role="tab"
-                  id={`tab-${t.id}`}
-                  aria-selected={tab === t.id}
-                  aria-controls="workspace-panel"
-                  className={styles.tab}
-                  onClick={() => setTab(t.id)}
-                >
-                  {t.name}
-                </button>
-              ))}
+              {TABS.map((t) => {
+                const badge =
+                  t.id === "brief" && readiness
+                    ? `${readiness.readinessPct}%`
+                    : t.id === "questions" && openQCount > 0
+                      ? String(openQCount)
+                      : null;
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    role="tab"
+                    id={`tab-${t.id}`}
+                    aria-selected={tab === t.id}
+                    aria-controls="workspace-panel"
+                    className={styles.tab}
+                    onClick={() => setTab(t.id)}
+                  >
+                    {t.name}
+                    {badge && <span className={`${styles.tabBadge} num`}>{badge}</span>}
+                  </button>
+                );
+              })}
             </div>
           </nav>
           {counts && (
@@ -208,18 +220,30 @@ export function WorkspaceView(props: Props) {
             </button>
             {ready && <CopyControl what={copyWhat} getText={copyText} onCopied={(m) => setAnnouncement(m)} />}
             {ready && ws && (
-              <button
-                type="button"
-                className={`btn ${styles.exportPdfBtn}`}
-                onClick={handleExportPdf}
-                disabled={pdfBusy}
-                aria-label="Export branded PDF report"
-              >
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
-                  <path d="M8 2v8M4.5 6.5L8 10l3.5-3.5M3 13.5h10" />
-                </svg>
-                {pdfBusy ? "Exporting PDF…" : "Export PDF"}
-              </button>
+              <>
+                <button
+                  type="button"
+                  className="btn"
+                  onClick={() => {
+                    downloadClientReceiptHtml(ws);
+                    notify("Printable HTML Client Receipt downloaded.");
+                  }}
+                >
+                  HTML Receipt
+                </button>
+                <button
+                  type="button"
+                  className={`btn ${styles.exportPdfBtn}`}
+                  onClick={handleExportPdf}
+                  disabled={pdfBusy}
+                  aria-label="Export branded PDF report"
+                >
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+                    <path d="M8 2v8M4.5 6.5L8 10l3.5-3.5M3 13.5h10" />
+                  </svg>
+                  {pdfBusy ? "Exporting PDF…" : "Export PDF"}
+                </button>
+              </>
             )}
           </div>
         </div>
@@ -280,8 +304,10 @@ export function WorkspaceView(props: Props) {
               activePointId={activePointId}
               onActivate={setActivePointId}
               onDeletePoint={deletePoint}
+              onShowBrief={() => setTab("brief")}
               onShowQuestions={() => setTab("questions")}
               onShowVerdict={() => setTab("verdict")}
+              onAnnounce={notify}
               onEditText={props.onEditText}
             />
           )}

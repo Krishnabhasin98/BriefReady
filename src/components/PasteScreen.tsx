@@ -225,6 +225,31 @@ export function PasteScreen(props: Props) {
             </span>
           </div>
 
+          <section className={styles.featureShowcase} aria-label="Included one-click outputs after analysis">
+            <div className={styles.showcaseHead}>
+              <span className={styles.showcaseKicker}>INSTANT OUTPUTS ON CLICK</span>
+              <span className={styles.showcaseSub}>Every deliverable below opens right on the first screen — zero tab hunting:</span>
+            </div>
+            <div className={styles.showcaseGrid}>
+              <div className={styles.showcasePill}>
+                <strong>WhatsApp &amp; Email Composer</strong>
+                <span>Warm / Formal follow-up with 1-click wa.me &amp; mailto links</span>
+              </div>
+              <div className={styles.showcasePill}>
+                <strong>Live Readiness % + HTML Receipt</strong>
+                <span>Real-time completeness bar &amp; printable client sign-off sheet</span>
+              </div>
+              <div className={styles.showcasePill}>
+                <strong>What-If Simulator &amp; Quote PDF</strong>
+                <span>Deadline/budget recalculation, path recommender &amp; spec PDF</span>
+              </div>
+              <div className={styles.showcasePill}>
+                <strong>1–5★ CSV Feedback + ML Retrain</strong>
+                <span>Appends structured reviews to CSV &amp; mines error lifts live</span>
+              </div>
+            </div>
+          </section>
+
           <section className={styles.tripleBand} aria-label="Quadra Power Verification Engine">
             <div className={styles.tripleHead}>
               <span className={styles.tripleKicker}>QUADRA POWER VERIFICATION ENGINE</span>

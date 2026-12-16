@@ -50,6 +50,26 @@
   font-weight: 600;
   white-space: nowrap;
   color: var(--ink-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tabBadge {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tab[aria-selected="true"] .tabBadge {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
 }
 
 .tab:hover {
@@ -1137,13 +1157,53 @@
 }
 
 .composerBox {
-  margin-top: 26px;
+  margin: 12px 0 22px;
   padding: 14px 16px;
   border: 1px solid var(--rule-strong);
   border-left: 3px solid var(--confirmed);
   border-radius: var(--radius);
   background: var(--surface);
   animation: brFadeSlideUp 0.35s ease both;
+}
+
+.upfrontDeck {
+  margin: 0 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.readinessSpotlight {
+  padding: 14px 16px;
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--cosmos);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.readinessSpotlight .readinessBar {
+  margin: 10px 0 0;
+}
+
+.spotlightKicker {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--cosmos);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.composerCompact {
+  margin: 0;
+}
+
+.composerPreviewCompact {
+  max-height: 170px;
+  overflow-y: auto;
 }
 
 .composerHead {

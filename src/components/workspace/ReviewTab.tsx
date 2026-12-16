@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { GROUPS, type Group, type Label } from "@/lib/contract";
+import { computeBriefReadiness, downloadClientReceiptHtml } from "@/lib/deliverables";
 import { COPY, GROUP_NAMES } from "@/lib/strings";
 import { countByLabel, openQuestions, pointsInGroup, type Workspace, type WorkspaceAction, type WorkspacePoint } from "@/lib/workspace";
 import { InlineEdit, PlusIcon } from "./bits";
+import { FollowUpComposer } from "./FollowUpComposer";
 import { PointRow } from "./PointRow";
 import styles from "./workspace.module.css";
 
@@ -14,15 +16,18 @@ interface Props {
   activePointId: string | null;
   onActivate: (id: string | null) => void;
   onDeletePoint: (point: WorkspacePoint) => void;
+  onShowBrief: () => void;
   onShowQuestions: () => void;
   onShowVerdict?: () => void;
+  onAnnounce: (message: string) => void;
   onEditText: () => void;
 }
 
-export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoint, onShowQuestions, onShowVerdict, onEditText }: Props) {
+export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoint, onShowBrief, onShowQuestions, onShowVerdict, onAnnounce, onEditText }: Props) {
   const [adding, setAdding] = useState<Group | null>(null);
   const [notARequestDismissed, setNotARequestDismissed] = useState(false);
   const counts = countByLabel(ws);
+  const readiness = computeBriefReadiness(ws);
   const blocking = openQuestions(ws).filter((q) => q.priority === "blocking").length;
   const ins = ws.insights;
   const feas = ins?.feasibilitySummary ?? null;
@@ -114,6 +119,40 @@ export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoi
           )}
         </article>
       </div>
+
+      {/* Prominent upfront Client-Ready Pack (Zero Hunting Needed) */}
+      <section className={styles.upfrontDeck} aria-label="Live Scope Readiness and Client Follow-Up Pack">
+        <div className={styles.readinessSpotlight}>
+          <div className={styles.briefHeaderBar}>
+            <div>
+              <span className={styles.spotlightKicker}>LIVE SCOPE READINESS &amp; CLIENT RECEIPT</span>
+              <p className={styles.readinessText}>
+                <strong className="num">{readiness.readinessPct}% ready</strong> ({readiness.resolvedCount}/{readiness.totalFields} items verified)
+              </p>
+            </div>
+            <div className={styles.askActions}>
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  downloadClientReceiptHtml(ws);
+                  onAnnounce("Printable HTML Client Receipt downloaded.");
+                }}
+              >
+                Export Printable HTML Receipt
+              </button>
+              <button type="button" className="link-btn" onClick={onShowBrief}>
+                Checklist ({readiness.totalFields - readiness.resolvedCount} open) →
+              </button>
+            </div>
+          </div>
+          <div className={styles.readinessBar} aria-hidden="true">
+            <div className={styles.readinessFill} style={{ width: `${readiness.readinessPct}%` }} />
+          </div>
+        </div>
+
+        <FollowUpComposer ws={ws} onCopied={onAnnounce} onShowQuestions={onShowQuestions} compact />
+      </section>
 
       {ws.degraded && (
         <div className={styles.banner} role="status">
