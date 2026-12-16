@@ -1,0 +1,94 @@
+--- a/backend/main.py
++++ b/backend/main.py
+@@ -25,6 +25,8 @@
+ 
+ ROOT_DIR = Path(__file__).resolve().parent.parent
+ load_dotenv(ROOT_DIR / ".env")
++
++OPERATOR = len(os.environ.get("BRIEFREADY_OPERATOR_KEY", "")) >= 32
+ 
+ app = FastAPI(
+     title="BriefReady Three-Engine AI API",
+@@ -82,6 +84,8 @@
+     )
+     if p.dl_verifier.loaded:
+         result.analysisId = analysis_id(result.originalRequest, p.dl_verifier.version)
++    if OPERATOR:
++        record("analysis", result.clarityScore)
+     return result
+ 
+ 
+@@ -99,6 +103,8 @@
+     )
+     if p.dl_verifier.loaded:
+         result.analysisId = analysis_id(result.originalRequest, p.dl_verifier.version)
++    if OPERATOR:
++        record("recheck", result.clarityScore)
+     return result
+ 
+ 
+@@ -144,3 +150,10 @@
+ @app.post("/api/recommend", response_model=RecommendationPlanResponse)
+ def recommend_project_plan(payload: RecommendRequestPayload) -> RecommendationPlanResponse:
+     return get_recommender().recommend(payload)
++
++
++# Public synthetic views need no server. Local review tools are opt-in.
++if OPERATOR:
++    from .activity import record
++    from .operator_api import router as operator_router
++    app.include_router(operator_router)
+--- a/next.config.ts
++++ b/next.config.ts
+@@ -11,7 +11,10 @@
+   cacheComponents: true,
+   partialPrefetching: true,
+   async rewrites() {
+-    return [{ source: "/api/:path*", destination: `${BACKEND_URL}/api/:path*` }];
++    return [
++      { source: "/dashboard", destination: "/BriefReady-dashboard.html" },
++      { source: "/api/:path*", destination: `${BACKEND_URL}/api/:path*` },
++    ];
+   },
+ };
+ 
+--- a/src/components/Hero.tsx
++++ b/src/components/Hero.tsx
+@@ -90,6 +90,7 @@
+             </span>
+           </a>
+         </div>
++        <a href="/dashboard" className={styles.analytics}>Analytics</a>
+         <button type="button" onClick={scrollToPaste}>
+           Paste a request
+         </button>
+--- a/src/components/hero.module.css
++++ b/src/components/hero.module.css
+@@ -17,7 +17,7 @@
+   position: relative;
+   z-index: 5;
+   display: grid;
+-  grid-template-columns: 1fr auto auto;
++  grid-template-columns: 1fr auto auto auto;
+   align-items: center;
+   gap: 0 48px;
+   height: 56px;
+@@ -251,7 +251,7 @@
+     min-height: 720px;
+   }
+   .nav {
+-    grid-template-columns: 1fr auto;
++    grid-template-columns: 1fr auto auto;
+     gap: 0 20px;
+     padding: 0 16px;
+     font-size: 12px;
+@@ -283,3 +283,9 @@
+     justify-content: center;
+   }
+ }
++
++.analytics { color: inherit; text-decoration: none; }
++.analytics:hover { text-decoration: underline; text-underline-offset: 6px; }
++@media(max-width: 520px) {
++  .nav { column-gap: 10px; font-size: 10px; }
++}

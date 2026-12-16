@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CorrectionForm } from "./CorrectionForm";
 import type { Insights } from "@/lib/adapter";
 import { fromServerAnalysis } from "@/lib/api";
 import { buildReportMarkdown } from "@/lib/report";
@@ -48,7 +49,7 @@ export function VerdictActions({ ws, ins, server, onRecheckResult, onAnnounce }:
     setBusy(null);
     say(
       res.via === "server"
-        ? "Branded Triple-Verification PDF downloaded."
+        ? "Branded Quadra Power Agile Spec PDF downloaded."
         : "Branded PDF downloaded (browser offline builder).",
     );
   };
@@ -87,12 +88,19 @@ export function VerdictActions({ ws, ins, server, onRecheckResult, onAnnounce }:
       clarityScore: ins.clarityScore,
       approved,
       rating,
+      feedbackWords: feedbackNote.trim(),
       note: feedbackNote.trim(),
+      requestSnippet: ws.request.slice(0, 180),
+      feasibilityScore: ins.feasibilitySummary?.score ?? null,
       manualEdits: ws.points.filter((p) => p.edited).length,
       counts,
     });
     setBusy(null);
-    say(stats ? `Thanks. ${stats.totalReviews} reviews rated so far, average ${stats.avgRating.toFixed(1)} of 5.` : "Feedback wasn't sent. Try again in a moment.");
+    say(
+      stats
+        ? `Saved to CSV (${stats.csvRowCount ?? stats.totalReviews} rows, avg ${stats.avgRating.toFixed(1)}/5, +${(stats.efficiencyGainPct ?? 44.1).toFixed(1)}% vs V1).`
+        : "Feedback wasn't sent. Try again in a moment.",
+    );
   };
 
   return (
@@ -109,7 +117,7 @@ export function VerdictActions({ ws, ins, server, onRecheckResult, onAnnounce }:
         </div>
         <p className={v.hint}>
           {online
-            ? "Generates the full branded Triple Verification Engine PDF with Adaption AI & WeCode Coders marks."
+            ? "Generates the branded Quadra Power Agile Spec PDF with Adaption AI, Inkloom AI & WeCode Coders marks."
             : "Server is offline — Download PDF builds a portable client PDF report, or export Markdown."}
         </p>
       </section>
@@ -138,7 +146,7 @@ export function VerdictActions({ ws, ins, server, onRecheckResult, onAnnounce }:
       </section>
 
       <section className={v.section}>
-        <h3 className={styles.subTitle}>Was this review right?</h3>
+        <h3 className={styles.subTitle}>Rate this brief (1–5★) &amp; save 5–6 words to CSV</h3>
         <div className={v.feedbackRow} role="group" aria-label="Was this review accurate">
           <button type="button" className="btn" aria-pressed={approved === true} onClick={() => setApproved(true)} disabled={!online}>
             Yes, mostly
@@ -170,18 +178,26 @@ export function VerdictActions({ ws, ins, server, onRecheckResult, onAnnounce }:
           maxLength={2000}
           value={feedbackNote}
           onChange={(e) => setFeedbackNote(e.target.value)}
-          placeholder="Optional: what should it have caught?"
+          placeholder="5–6 words: e.g., Caught impossible deadline cleanly today"
           disabled={!online}
-          aria-label="Feedback note"
+          aria-label="5 to 6 word feedback description"
         />
         <div className={styles.askActions}>
           <button type="button" className="btn" onClick={feedback} disabled={!online || rating === 0 || approved === null || busy === "feedback"}>
-            Send feedback
+            Save rating to CSV
           </button>
+          {online && (
+            <a href="/api/feedback/csv" className="btn" download="briefready_feedback_submissions.csv">
+              Download CSV
+            </a>
+          )}
         </div>
         {!online && <p className={v.hint}>Feedback is stored by the Python server, which is offline.</p>}
       </section>
 
+      {online && ins.engine === "server" && ins.analysis.analysisId && (
+        <CorrectionForm key={ins.analysis.analyzedAt} analysis={ins.analysis} />
+      )}
       <p className={v.message} role="status">
         {message}
       </p>

@@ -73,7 +73,7 @@ export function buildClientPdfBlob(ws: Workspace, costEstimate?: CostEstimateExp
   if (ins) {
     pushBody(
       `Clarity Score: ${ins.clarityScore}/100 (${ins.readiness}) | Engine Mode: ${
-        ins.engine === "server" ? "Triple Verification Engine (Server)" : "Browser Rule Engine (Offline)"
+        ins.engine === "server" ? "Quadra Power Verification Engine (Server)" : "Browser Rule Engine (Offline)"
       }`,
       0,
       true,
@@ -81,7 +81,7 @@ export function buildClientPdfBlob(ws: Workspace, costEstimate?: CostEstimateExp
     );
   }
   pushBody(
-    "Triple Verification Engine: 01 Curated Database | 02 Adaption AI Web Discovery | 03 PyTorch DL Verifier",
+    "Quadra Power Engine: 01 DB+Graph | 02 Adaption AI Web | 03 BriefQuadNet PyTorch | 04 Engine D Feasibility",
     0,
     false,
     [0, 0.188, 0.286],
@@ -172,7 +172,7 @@ export function buildClientPdfBlob(ws: Workspace, costEstimate?: CostEstimateExp
         "/F2 14 Tf",
         "1 1 1 rg",
         `${MARGIN_X + 12} ${PAGE_H - 56} Td`,
-        `(${escapePdfString(toPdfAscii("BriefReady - Triple Verification Engine Report"))}) Tj`,
+        `(${escapePdfString(toPdfAscii("BriefReady - Quadra Power Engine Agile Spec"))}) Tj`,
         "ET",
       );
       ops.push(
@@ -180,7 +180,7 @@ export function buildClientPdfBlob(ws: Workspace, costEstimate?: CostEstimateExp
         "/F1 9 Tf",
         "0.99 0.94 0.84 rg",
         `${MARGIN_X + 12} ${PAGE_H - 72} Td`,
-        `(${escapePdfString(toPdfAscii("Powered by Adaption AI  |  WeCode Coders - Team CodeEncoders"))}) Tj`,
+        `(${escapePdfString(toPdfAscii("Adaption AI  |  Partners: Inkloom AI & WeCode Coders - CodeEncoders"))}) Tj`,
         "ET",
       );
       ops.push(

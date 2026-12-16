@@ -1,0 +1,301 @@
+brief_id,category,expected,target,actual_quote,model,final,finding_id,pipeline_ms
+H001,Website,confirmed,website,website,confirmed,confirmed,f-2,8.045
+H001,Website,unclear,modern,modern,unclear,unclear,f-1,8.045
+H001,Website,missing,definitionOfDone,,missing,missing,f-10,8.045
+H002,Website,confirmed,landing page,landing page,confirmed,confirmed,f-1,3.453
+H002,Website,unclear,Maybe add booking,Maybe add booking,unclear,unclear,f-2,3.453
+H002,Website,missing,budget,,missing,missing,f-9,3.453
+H003,Website,confirmed,No blog,No blog on the florist site.,confirmed,confirmed,f-2,3.518
+H003,Website,unclear,clean,clean,unclear,unclear,f-1,3.518
+H003,Website,missing,timeline,,missing,missing,f-7,3.518
+H004,Website,confirmed,in 3 weeks,in 3 weeks,unclear,confirmed,f-2,2.95
+H004,Website,unclear,few pages,A few pages,unclear,unclear,f-1,2.95
+H004,Website,missing,definitionOfDone,,missing,missing,f-9,2.95
+H005,Website,confirmed,contact form,contact form,confirmed,confirmed,f-1,3.22
+H005,Website,unclear,possibly a newsletter,possibly a newsletter,confirmed,unclear,f-2,3.22
+H005,Website,missing,budget,,missing,missing,f-8,3.22
+H006,Website,confirmed,website,website,confirmed,confirmed,f-2,3.944
+H006,Website,unclear,jaldi,jaldi,unclear,unclear,f-1,3.944
+H006,Website,missing,definitionOfDone,,missing,missing,f-9,3.944
+H007,Website,confirmed,login,login,confirmed,confirmed,f-1,4.138
+H007,Website,unclear,Maybe payments,Maybe payments,unclear,unclear,f-2,4.138
+H007,Website,missing,definitionOfDone,,missing,missing,f-10,4.138
+H008,Website,confirmed,Budget capped at $2400,Budget capped at $2400,confirmed,confirmed,f-2,3.643
+H008,Website,unclear,soon,soon,unclear,unclear,f-1,3.643
+H008,Website,missing,definitionOfDone,,missing,missing,f-9,3.643
+H009,Website,confirmed,booking form,,unmatched,unmatched,,2.657
+H009,Website,unclear,simple,simple,unclear,unclear,f-1,2.657
+H009,Website,missing,definitionOfDone,,missing,missing,f-9,2.657
+H010,Website,confirmed,I will send the copy,I will send the copy,confirmed,confirmed,f-2,2.821
+H010,Website,unclear,next month,next month,unclear,unclear,f-1,2.821
+H010,Website,missing,definitionOfDone,,missing,missing,f-9,2.821
+H011,Website,confirmed,5 page,5 page,confirmed,confirmed,f-3,3.96
+H011,Website,unclear,a sleek look,,unmatched,unmatched,,3.96
+H011,Website,missing,budget,,missing,missing,f-8,3.96
+H012,Website,confirmed,No payments,No payments through our charity site.,confirmed,confirmed,f-1,4.699
+H012,Website,unclear,might add a blog,might add a blog,unclear,unclear,f-3,4.699
+H012,Website,missing,timeline,,missing,missing,f-7,4.699
+H013,Website,confirmed,WordPress,WordPress,confirmed,confirmed,f-3,2.898
+H013,Website,unclear,some pages,some pages,unclear,unclear,f-1,2.898
+H013,Website,missing,definitionOfDone,,missing,missing,f-9,2.898
+H014,Website,confirmed,menu,menu,confirmed,confirmed,f-1,2.937
+H014,Website,unclear,Maybe online ordering,Maybe online ordering,unclear,unclear,f-2,2.937
+H014,Website,missing,budget,,missing,missing,f-8,2.937
+H015,Website,confirmed,Friday 12 Dec,Friday 12 Dec,confirmed,confirmed,f-3,3.654
+H015,Website,unclear,professional,professional,unclear,unclear,f-1,3.654
+H015,Website,missing,definitionOfDone,,missing,missing,f-10,3.654
+H016,Website,confirmed,Stripe checkout,Stripe checkout,confirmed,confirmed,f-2,3.852
+H016,Website,unclear,Maybe customer accounts,Maybe customer accounts,unclear,unclear,f-1,3.852
+H016,Website,missing,definitionOfDone,,missing,missing,f-10,3.852
+H017,Website,confirmed,No login,No login for policy downloads.,confirmed,confirmed,f-2,3.439
+H017,Website,unclear,easy to use,easy to use,unclear,unclear,f-1,3.439
+H017,Website,missing,budget,,missing,missing,f-9,3.439
+H018,Website,confirmed,Budget is ₹45000,Budget is ₹45000,confirmed,confirmed,f-2,3.288
+H018,Website,unclear,ASAP,ASAP,unclear,unclear,f-1,3.288
+H018,Website,missing,definitionOfDone,,missing,missing,f-9,3.288
+H019,Website,confirmed,Shopify,Shopify,confirmed,confirmed,f-2,2.912
+H019,Website,unclear,a few sections,a few sections,unclear,unclear,f-1,2.912
+H019,Website,missing,definitionOfDone,,missing,missing,f-9,2.912
+H020,Website,confirmed,search,search,confirmed,confirmed,f-2,3.041
+H020,Website,unclear,like Google,like Google,unclear,unclear,f-1,3.041
+H020,Website,missing,budget,,missing,missing,f-8,3.041
+H021,Mobile app,confirmed,mobile app,mobile app,confirmed,unclear,f-1,3.222
+H021,Mobile app,unclear,maybe offline maps,,unmatched,unmatched,,3.222
+H021,Mobile app,missing,timeline,,missing,missing,f-5,3.222
+H022,Mobile app,confirmed,Android,,unmatched,unmatched,,2.726
+H022,Mobile app,unclear,simple,simple,unclear,unclear,f-1,2.726
+H022,Mobile app,missing,definitionOfDone,,missing,missing,f-9,2.726
+H023,Mobile app,confirmed,push notifications,,unmatched,unmatched,,3.058
+H023,Mobile app,unclear,Possibly add chat,,unmatched,unmatched,,3.058
+H023,Mobile app,missing,budget,,missing,missing,f-7,3.058
+H024,Mobile app,confirmed,iOS,iOS app,confirmed,confirmed,f-2,2.846
+H024,Mobile app,unclear,quickly,quickly,unclear,unclear,f-1,2.846
+H024,Mobile app,missing,definitionOfDone,,missing,missing,f-9,2.846
+H025,Mobile app,confirmed,no login,A study planner with no login and some screens for revision.,unclear,confirmed,f-2,3.077
+H025,Mobile app,unclear,some screens,some screens,unclear,unclear,f-1,3.077
+H025,Mobile app,missing,definitionOfDone,,missing,missing,f-10,3.077
+H026,Mobile app,confirmed,GPS tracking,,unmatched,unmatched,,3.047
+H026,Mobile app,unclear,might add payments,might add payments,unclear,unclear,f-1,3.047
+H026,Mobile app,missing,budget,,missing,missing,f-8,3.047
+H027,Mobile app,confirmed,No ads,No ads in the bedtime app.,confirmed,confirmed,f-2,3.018
+H027,Mobile app,unclear,nice,nice,unclear,unclear,f-1,3.018
+H027,Mobile app,missing,definitionOfDone,,missing,missing,f-11,3.018
+H028,Mobile app,confirmed,QR codes,,unmatched,unmatched,,3.054
+H028,Mobile app,unclear,Maybe a wallet,,unmatched,unmatched,,3.054
+H028,Mobile app,missing,definitionOfDone,,missing,missing,f-9,3.054
+H029,Mobile app,confirmed,I will send the logo,I will send the logo,confirmed,confirmed,f-4,3.034
+H029,Mobile app,unclear,modern,modern,unclear,unclear,f-1,3.034
+H029,Mobile app,missing,budget,,missing,missing,f-10,3.034
+H030,Mobile app,confirmed,login,login,unclear,confirmed,f-2,2.583
+H030,Mobile app,unclear,shayad chat bhi,,unmatched,unmatched,,2.583
+H030,Mobile app,missing,timeline,,missing,missing,f-4,2.583
+H031,Mobile app,confirmed,6 screens,6 screens,confirmed,confirmed,f-3,2.98
+H031,Mobile app,unclear,this month,this month,unclear,unclear,f-1,2.98
+H031,Mobile app,missing,definitionOfDone,,missing,missing,f-10,2.98
+H032,Mobile app,confirmed,Flutter,Flutter,confirmed,confirmed,f-3,3.379
+H032,Mobile app,unclear,AI-powered,AI-powered,unclear,unclear,f-1,3.379
+H032,Mobile app,missing,budget,,missing,missing,f-8,3.379
+H033,Mobile app,confirmed,Budget is $8000,Budget is $8000,confirmed,confirmed,f-2,3.011
+H033,Mobile app,unclear,flexible,,unmatched,unmatched,,3.011
+H033,Mobile app,missing,definitionOfDone,,missing,missing,f-9,3.011
+H034,Mobile app,confirmed,No payments,No payments in our meal diary.,confirmed,confirmed,f-1,3.202
+H034,Mobile app,unclear,Maybe add export,,unmatched,unmatched,,3.202
+H034,Mobile app,missing,definitionOfDone,,missing,missing,f-10,3.202
+H035,Mobile app,confirmed,audio playback,,unmatched,unmatched,,3.037
+H035,Mobile app,unclear,A few languages,,unmatched,unmatched,,3.037
+H035,Mobile app,missing,budget,,missing,missing,f-7,3.037
+H036,Mobile app,confirmed,mobile app,mobile app,confirmed,confirmed,f-2,2.76
+H036,Mobile app,unclear,fast and lightweight,,unmatched,unmatched,,2.76
+H036,Mobile app,missing,timeline,,missing,missing,f-5,2.76
+H037,Mobile app,confirmed,in 4 weeks,in 4 weeks,confirmed,confirmed,f-2,3.043
+H037,Mobile app,unclear,Perhaps add coupons,,unmatched,unmatched,,3.043
+H037,Mobile app,missing,definitionOfDone,,missing,missing,f-10,3.043
+H038,Mobile app,confirmed,Google login,,unmatched,unmatched,,2.932
+H038,Mobile app,unclear,clean,clean,unclear,unclear,f-1,2.932
+H038,Mobile app,missing,budget,,missing,missing,f-8,2.932
+H039,Mobile app,confirmed,Offline mode,,unmatched,unmatched,,2.888
+H039,Mobile app,unclear,later on,,unmatched,unmatched,,2.888
+H039,Mobile app,missing,definitionOfDone,,missing,missing,f-9,2.888
+H040,Mobile app,confirmed,Android,,unmatched,unmatched,,2.718
+H040,Mobile app,unclear,Maybe include reminders,,unmatched,unmatched,,2.718
+H040,Mobile app,missing,definitionOfDone,,missing,missing,f-9,2.718
+H041,Design,confirmed,logo,logo,confirmed,confirmed,f-2,2.791
+H041,Design,unclear,modern,modern,unclear,unclear,f-1,2.791
+H041,Design,missing,budget,,missing,missing,f-9,2.791
+H042,Design,confirmed,3 screens,3 screens,confirmed,confirmed,f-2,3.292
+H042,Design,unclear,minimal,minimal,unclear,unclear,f-1,3.292
+H042,Design,missing,timeline,,missing,missing,f-6,3.292
+H043,Design,confirmed,Figma,Figma,confirmed,confirmed,f-2,2.536
+H043,Design,unclear,Maybe include icons,,unmatched,unmatched,,2.536
+H043,Design,missing,definitionOfDone,,missing,missing,f-9,2.536
+H044,Design,confirmed,poster,,unmatched,unmatched,,2.471
+H044,Design,unclear,ASAP,ASAP,unclear,unclear,f-1,2.471
+H044,Design,missing,budget,,missing,missing,f-7,2.471
+H045,Design,confirmed,No gradients,,unmatched,unmatched,,2.677
+H045,Design,unclear,professional,professional,unclear,unclear,f-1,2.677
+H045,Design,missing,timeline,,missing,missing,f-5,2.677
+H046,Design,confirmed,packaging,,unmatched,unmatched,,2.572
+H046,Design,unclear,premium,,unmatched,unmatched,,2.572
+H046,Design,missing,definitionOfDone,,missing,missing,f-9,2.572
+H047,Design,confirmed,two banners,,unmatched,unmatched,,2.642
+H047,Design,unclear,Maybe add animation,,unmatched,unmatched,,2.642
+H047,Design,missing,budget,,missing,missing,f-8,2.642
+H048,Design,confirmed,logo,logo,confirmed,confirmed,f-2,2.304
+H048,Design,unclear,jaldi,jaldi,unclear,unclear,f-1,2.304
+H048,Design,missing,definitionOfDone,,missing,missing,f-9,2.304
+H049,Design,confirmed,navy blue,,unmatched,unmatched,,2.795
+H049,Design,unclear,Possibly add gold,,unmatched,unmatched,,2.795
+H049,Design,missing,definitionOfDone,,missing,missing,f-9,2.795
+H050,Design,confirmed,business card,,unmatched,unmatched,,2.864
+H050,Design,unclear,simple,simple,unclear,unclear,f-1,2.864
+H050,Design,missing,budget,,missing,missing,f-7,2.864
+H051,Design,confirmed,a brochure,,unmatched,unmatched,,2.805
+H051,Design,unclear,A few pages,A few pages,unclear,unclear,f-1,2.805
+H051,Design,missing,timeline,,missing,missing,f-4,2.805
+H052,Design,confirmed,I will send the photos,I will send the photos,confirmed,confirmed,f-2,3.146
+H052,Design,unclear,sleek,sleek,unclear,unclear,f-1,3.146
+H052,Design,missing,definitionOfDone,,missing,missing,f-10,3.146
+H053,Design,confirmed,12 icons,,unmatched,unmatched,,3.095
+H053,Design,unclear,might need dark mode,,unmatched,unmatched,,3.095
+H053,Design,missing,definitionOfDone,,missing,missing,f-9,3.095
+H054,Design,confirmed,Budget is $650,Budget is $650,confirmed,confirmed,f-1,2.979
+H054,Design,unclear,friendly,,unmatched,unmatched,,2.979
+H054,Design,missing,timeline,,missing,missing,f-5,2.979
+H055,Design,confirmed,Figma,Figma,confirmed,confirmed,f-3,2.592
+H055,Design,unclear,next month,next month,unclear,unclear,f-1,2.592
+H055,Design,missing,definitionOfDone,,missing,missing,f-9,2.592
+H056,Design,confirmed,PDF,,unmatched,unmatched,,3.06
+H056,Design,unclear,Maybe a print version,,unmatched,unmatched,,3.06
+H056,Design,missing,budget,,missing,missing,f-7,3.06
+H057,Design,confirmed,wireframes,,unmatched,unmatched,,3.002
+H057,Design,unclear,some screens,some screens,unclear,unclear,f-1,3.002
+H057,Design,missing,timeline,,missing,missing,f-4,3.002
+H058,Design,confirmed,no stock images,,unmatched,unmatched,,2.729
+H058,Design,unclear,something bold,,unmatched,unmatched,,2.729
+H058,Design,missing,definitionOfDone,,missing,missing,f-9,2.729
+H059,Design,confirmed,style guide,,unmatched,unmatched,,2.712
+H059,Design,unclear,soon,soon,unclear,unclear,f-1,2.712
+H059,Design,missing,budget,,missing,missing,f-7,2.712
+H060,Design,confirmed,a pitch deck,,unmatched,unmatched,,2.931
+H060,Design,unclear,Maybe include charts,Maybe include charts,unclear,unclear,f-1,2.931
+H060,Design,missing,definitionOfDone,,missing,missing,f-10,2.931
+H061,Content,confirmed,four articles,,unmatched,unmatched,,3.164
+H061,Content,unclear,professional,professional,unclear,unclear,f-1,3.164
+H061,Content,missing,definitionOfDone,,missing,missing,f-10,3.164
+H062,Content,confirmed,a newsletter,,unmatched,unmatched,,2.6
+H062,Content,unclear,this week,this week,unclear,unclear,f-1,2.6
+H062,Content,missing,budget,,missing,missing,f-7,2.6
+H063,Content,confirmed,blog,blog,confirmed,confirmed,f-1,2.879
+H063,Content,unclear,Maybe include interviews,,unmatched,unmatched,,2.879
+H063,Content,missing,timeline,,missing,missing,f-4,2.879
+H064,Content,confirmed,500 word,,unmatched,unmatched,,2.826
+H064,Content,unclear,a few examples,,unmatched,unmatched,,2.826
+H064,Content,missing,definitionOfDone,,missing,missing,f-9,2.826
+H065,Content,confirmed,No hashtags,,unmatched,unmatched,,3.158
+H065,Content,unclear,warm and professional,warm and professional,unclear,unclear,f-1,3.158
+H065,Content,missing,budget,,missing,missing,f-8,3.158
+H066,Content,confirmed,Budget is $350,Budget is $350,confirmed,confirmed,f-2,2.742
+H066,Content,unclear,soon,soon,unclear,unclear,f-1,2.742
+H066,Content,missing,definitionOfDone,,missing,missing,f-9,2.742
+H067,Content,confirmed,script,,unmatched,unmatched,,2.532
+H067,Content,unclear,jaldi,jaldi,unclear,unclear,f-1,2.532
+H067,Content,missing,definitionOfDone,,missing,missing,f-9,2.532
+H068,Content,confirmed,FAQ,,unmatched,unmatched,,2.953
+H068,Content,unclear,Possibly add a glossary,,unmatched,unmatched,,2.953
+H068,Content,missing,budget,,missing,missing,f-7,2.953
+H069,Content,confirmed,I will send the copy,I will send the copy,confirmed,confirmed,f-2,2.966
+H069,Content,unclear,simple,simple,unclear,unclear,f-1,2.966
+H069,Content,missing,timeline,,missing,missing,f-5,2.966
+H070,Content,confirmed,three captions,,unmatched,unmatched,,2.761
+H070,Content,unclear,Maybe use emojis,,unmatched,unmatched,,2.761
+H070,Content,missing,definitionOfDone,,missing,missing,f-9,2.761
+H071,Content,confirmed,SEO,,unmatched,unmatched,,2.803
+H071,Content,unclear,quickly,quickly,unclear,unclear,f-1,2.803
+H071,Content,missing,budget,,missing,missing,f-8,2.803
+H072,Content,confirmed,press release,,unmatched,unmatched,,2.823
+H072,Content,unclear,Maybe translate it,,unmatched,unmatched,,2.823
+H072,Content,missing,timeline,,missing,missing,f-5,2.823
+H073,Content,confirmed,800 words,,unmatched,unmatched,,3.017
+H073,Content,unclear,attractive,attractive,unclear,unclear,f-1,3.017
+H073,Content,missing,definitionOfDone,,missing,missing,f-10,3.017
+H074,Content,confirmed,Hindi,,unmatched,unmatched,,2.638
+H074,Content,unclear,A few sections,A few sections,unclear,unclear,f-1,2.638
+H074,Content,missing,budget,,missing,missing,f-7,2.638
+H075,Content,confirmed,No pricing,,unmatched,unmatched,,2.775
+H075,Content,unclear,Maybe mention discounts,,unmatched,unmatched,,2.775
+H075,Content,missing,timeline,,missing,missing,f-4,2.775
+H076,Content,confirmed,a video script,,unmatched,unmatched,,2.873
+H076,Content,unclear,clean,clean,unclear,unclear,f-1,2.873
+H076,Content,missing,definitionOfDone,,missing,missing,f-10,2.873
+H077,Content,confirmed,10 posts,,unmatched,unmatched,,2.87
+H077,Content,unclear,ASAP,ASAP,unclear,unclear,f-1,2.87
+H077,Content,missing,budget,,missing,missing,f-7,2.87
+H078,Content,confirmed,a case study,,unmatched,unmatched,,2.888
+H078,Content,unclear,might add testimonials,might add testimonials,unclear,unclear,f-1,2.888
+H078,Content,missing,timeline,,missing,missing,f-5,2.888
+H079,Content,confirmed,landing page,landing page,confirmed,confirmed,f-1,2.794
+H079,Content,unclear,some variations,,unmatched,unmatched,,2.794
+H079,Content,missing,definitionOfDone,,missing,missing,f-9,2.794
+H080,Content,confirmed,a manual,,unmatched,unmatched,,3.117
+H080,Content,unclear,nice to have,,unmatched,unmatched,,3.117
+H080,Content,missing,budget,,missing,missing,f-8,3.117
+H081,Other,confirmed,dashboard,dashboard,confirmed,confirmed,f-1,2.734
+H081,Other,unclear,Maybe add alerts,,unmatched,unmatched,,2.734
+H081,Other,missing,timeline,,missing,missing,f-4,2.734
+H082,Other,confirmed,automated emails,,unmatched,unmatched,,2.713
+H082,Other,unclear,a few templates,,unmatched,unmatched,,2.713
+H082,Other,missing,definitionOfDone,,missing,missing,f-9,2.713
+H083,Other,confirmed,CSV export,CSV export,confirmed,confirmed,f-2,2.442
+H083,Other,unclear,quickly,quickly,unclear,unclear,f-1,2.442
+H083,Other,missing,budget,,missing,missing,f-7,2.442
+H084,Other,confirmed,a chatbot,,unmatched,unmatched,,2.8
+H084,Other,unclear,AI-powered,AI-powered,unclear,unclear,f-1,2.8
+H084,Other,missing,timeline,,missing,missing,f-5,2.8
+H085,Other,confirmed,booking system,booking system,confirmed,confirmed,f-1,2.71
+H085,Other,unclear,No idea about timing,,unmatched,unmatched,,2.71
+H085,Other,missing,definitionOfDone,,missing,missing,f-9,2.71
+H086,Other,confirmed,No login,No login for a public survey.,unclear,confirmed,f-2,2.655
+H086,Other,unclear,simple,simple,unclear,unclear,f-1,2.655
+H086,Other,missing,budget,,missing,missing,f-9,2.655
+H087,Other,confirmed,Budget is ₹90000,Budget is ₹90000,confirmed,confirmed,f-2,2.983
+H087,Other,unclear,next month,next month,unclear,unclear,f-1,2.983
+H087,Other,missing,definitionOfDone,,missing,missing,f-9,2.983
+H088,Other,confirmed,Python,,unmatched,unmatched,,2.669
+H088,Other,unclear,Perhaps add OCR,,unmatched,unmatched,,2.669
+H088,Other,missing,definitionOfDone,,missing,missing,f-9,2.669
+H089,Other,confirmed,No payments,No payments in the ticket kiosk.,confirmed,confirmed,f-1,3.008
+H089,Other,unclear,Maybe accept donations,Maybe accept donations,unclear,unclear,f-2,3.008
+H089,Other,missing,budget,,missing,missing,f-9,3.008
+H090,Other,confirmed,CRM,,unmatched,unmatched,,2.594
+H090,Other,unclear,short and easy,,unmatched,unmatched,,2.594
+H090,Other,missing,timeline,,missing,missing,f-4,2.594
+H091,Other,confirmed,barcode scanner,,unmatched,unmatched,,2.667
+H091,Other,unclear,jaldi,jaldi,unclear,unclear,f-1,2.667
+H091,Other,missing,definitionOfDone,,missing,missing,f-9,2.667
+H092,Other,confirmed,a spreadsheet,,unmatched,unmatched,,2.673
+H092,Other,unclear,Maybe include graphs,,unmatched,unmatched,,2.673
+H092,Other,missing,budget,,missing,missing,f-7,2.673
+H093,Other,confirmed,API integration,,unmatched,unmatched,,2.478
+H093,Other,unclear,soon,soon,unclear,unclear,f-1,2.478
+H093,Other,missing,definitionOfDone,,missing,missing,f-9,2.478
+H094,Other,confirmed,Email reminders,,unmatched,unmatched,,2.713
+H094,Other,unclear,might need SMS,,unmatched,unmatched,,2.713
+H094,Other,missing,definitionOfDone,,missing,missing,f-9,2.713
+H095,Other,confirmed,PostgreSQL,PostgreSQL,confirmed,confirmed,f-1,3.396
+H095,Other,unclear,A few tables,,unmatched,unmatched,,3.396
+H095,Other,missing,budget,,missing,missing,f-7,3.396
+H096,Other,confirmed,a report,,unmatched,unmatched,,3.019
+H096,Other,unclear,modern,modern,unclear,unclear,f-1,3.019
+H096,Other,missing,timeline,,missing,missing,f-5,3.019
+H097,Other,confirmed,search,search,confirmed,confirmed,f-1,2.826
+H097,Other,unclear,Possibly add filters,,unmatched,unmatched,,2.826
+H097,Other,missing,definitionOfDone,,missing,missing,f-9,2.826
+H098,Other,confirmed,a calculator,,unmatched,unmatched,,3.334
+H098,Other,unclear,like Excel,like Excel,unclear,unclear,f-1,3.334
+H098,Other,missing,budget,,missing,missing,f-8,3.334
+H099,Other,confirmed,a workshop,,unmatched,unmatched,,2.756
+H099,Other,unclear,Maybe record it,,unmatched,unmatched,,2.756
+H099,Other,missing,timeline,,missing,missing,f-4,2.756
+H100,Other,confirmed,a calendar,,unmatched,unmatched,,3.422
+H100,Other,unclear,Maybe allow RSVPs,,unmatched,unmatched,,3.422
+H100,Other,missing,definitionOfDone,,missing,missing,f-9,3.422

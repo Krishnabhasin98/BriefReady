@@ -1,0 +1,17 @@
+[ok ] problem-sentence
+[ok ] negation
+[ok ] date-and-responsibility
+[ok ] two-deliverables
+[ok ] learning-app
+[ok ] food-app
+[ok ] hedge-and-budget
+[ok ] hinglish
+[ok ] contradiction
+[ok ] injection
+[ok ] date-and-style
+[ok ] not-a-project
+
+cases: 12   expected items: 31
+MISSED items:        0
+FALSE-CONFIRMED:     0
+BROKEN QUOTES:       0

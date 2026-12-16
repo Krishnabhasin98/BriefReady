@@ -137,15 +137,21 @@ class ProjectRecommenderEngine:
         is_design_only = payload.project_type == "design" or bool(re.search(r"\b(logo|brand identity|flyer|poster|banner|figma)\b", combined))
         tight_budget = bool(re.search(r"\b(cheap|low budget|not trying to spend|minimal|simple|student project|mvp|fast|asap)\b", combined))
 
-        # Select smartest path based on signals (Zero-Assumption heuristic)
-        if is_design_only or (tight_budget and not has_ai and payload.clarity_score < 45):
+        # Select smartest path based on signals + Engine D Feasibility (Zero-Assumption heuristic)
+        low_feasibility = payload.feasibility_score is not None and payload.feasibility_score < 55
+        if is_design_only or low_feasibility or (tight_budget and not has_ai and payload.clarity_score < 45):
             best_path: str = "lean_mvp"
         elif has_ai or (has_auth and has_payments) or "marketplace" in combined:
             best_path = "custom_scale" if (has_ai and has_auth and has_payments) else "balanced_prod"
         else:
             best_path = "balanced_prod"
 
-        if payload.clarity_score < 45:
+        if low_feasibility:
+            primary_guidance = (
+                f"Engine D Feasibility Alert ({payload.feasibility_score}/100) — Timeline, budget, or dependency load conflicts with full scope. "
+                "Recommend Phase-1 Lean MVP first or itemized modular pricing."
+            )
+        elif payload.clarity_score < 45:
             primary_guidance = (
                 f"Hold fixed-price quote — Clarity is {payload.clarity_score}% with {open_gaps} open gaps. "
                 "Follow a Discovery-First Sprint or quote a bounded range with client sign-off gates."
@@ -281,8 +287,15 @@ class ProjectRecommenderEngine:
             if m:
                 suggested_pages = max(1, min(20, int(m.group(1))))
 
-        risk_pct = min(35, max(10, 10 + payload.unclear_count * 3 + (payload.missing_count // 2) * 3))
+        risk_pct = min(40, max(10, 10 + payload.unclear_count * 3 + (payload.missing_count // 2) * 3))
+        if payload.ml_risk_buffer is not None:
+            risk_pct = min(45, max(risk_pct, int(payload.ml_risk_buffer)))
+
         detected_reasons = []
+        if payload.ml_effort_low and payload.ml_effort_high:
+            detected_reasons.append(
+                f"Quadra BriefQuadNet seeded {payload.ml_effort_low}–{payload.ml_effort_high}h effort + {payload.dependency_hours}h dependency load"
+            )
         if has_ai:
             detected_reasons.append("AI / Automation module pre-selected from prompt signals (confirm exact scope)")
         if has_payments:
@@ -306,6 +319,9 @@ class ProjectRecommenderEngine:
             hasAdminCms=has_admin_cms,
             hasSeoAnalytics=(not is_design_only),
             detectedReasons=detected_reasons,
+            mlPredictedHoursLow=payload.ml_effort_low,
+            mlPredictedHoursHigh=payload.ml_effort_high,
+            dependencyHours=payload.dependency_hours,
         )
 
         return RecommendationPlanResponse(

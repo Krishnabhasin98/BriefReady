@@ -127,7 +127,7 @@ export function PlannerTab({
     setPdfBusy(true);
     const res = await exportWorkspacePdf(ws);
     setPdfBusy(false);
-    onAnnounce(res.via === "server" ? "Branded Triple-Verification PDF downloaded." : "PDF downloaded.");
+    onAnnounce(res.via === "server" ? "Branded Quadra Power Agile Spec PDF downloaded." : "PDF downloaded.");
   };
 
   const cur = activeInputs.currency;
@@ -285,6 +285,17 @@ export function PlannerTab({
             ))}
           </div>
         </div>
+
+        {ws.insights?.feasibilitySummary && (
+          <div className={p.mlForecastStrip} data-tier={ws.insights.feasibilitySummary.riskTier}>
+            <span>
+              <strong>Engine D BriefQuadNet Forecast:</strong> Feasibility {ws.insights.feasibilitySummary.score}/100 ({ws.insights.feasibilitySummary.riskTier}) · Predicted ML Effort {ws.insights.feasibilitySummary.mlEffortHoursLow}–{ws.insights.feasibilitySummary.mlEffortHoursHigh} hrs
+            </span>
+            <span>
+              +{ws.insights.feasibilitySummary.hiddenDependencyHours}h hidden deps · Recommended Risk Buffer +{ws.insights.feasibilitySummary.mlRiskBufferPct}%
+            </span>
+          </div>
+        )}
 
         <div className={p.calcGrid}>
           {/* Left Inputs Column */}
@@ -492,6 +503,36 @@ export function PlannerTab({
               </button>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Third Improvement: Freelance Security & IP Delivery Guide */}
+      <section className={p.section} aria-label="Third Improvement Freelance Security & Client IP Maintenance Guide">
+        <div className={p.sectionHead}>
+          <h3 className={styles.subTitle}>3. Freelance Security &amp; Client IP Protection Guide</h3>
+          <span className={p.secBadgePill}>ZERO-LEAK CLIENT HANDOFF</span>
+        </div>
+        <div className={p.securityGrid}>
+          <article className={p.securityCard}>
+            <span className={p.secTag}>01 · SECRETS VAULT</span>
+            <h4>Zero Hardcoded Keys &amp; .env Isolation</h4>
+            <p>Never commit client Stripe, OpenAI, or database keys to Git. Use separate contractor dev sandboxes locally and store client prod keys solely in Render/Vercel secret vaults.</p>
+          </article>
+          <article className={p.securityCard}>
+            <span className={p.secTag}>02 · LEAST PRIVILEGE</span>
+            <h4>Scoped Access &amp; Staging Guardrails</h4>
+            <p>Request scoped collaborator roles (never root billing or primary admin ownership). Require 2FA on client cloud dashboards and rotate/revoke temporary tokens at launch.</p>
+          </article>
+          <article className={p.securityCard}>
+            <span className={p.secTag}>03 · OWASP API HARDENING</span>
+            <h4>Strict Validation, RBAC &amp; Webhooks</h4>
+            <p>Validate every payload with Zod/Pydantic, verify Stripe/Razorpay HMAC webhook signatures server-side, apply rate limits on AI routes, and enforce CORS allowlists.</p>
+          </article>
+          <article className={p.securityCard}>
+            <span className={p.secTag}>04 · CLEAN IP HANDOFF</span>
+            <h4>Dependency Audit &amp; Signed Transfer</h4>
+            <p>Run npm audit &amp; pip-audit before UAT sign-off, sanitize test dumps, transfer repository ownership + deployment docs upon milestone settlement, and export BriefReady Agile Spec PDF.</p>
+          </article>
         </div>
       </section>
     </div>

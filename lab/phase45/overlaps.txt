@@ -1,0 +1,2 @@
+Counter({('confirmed', 'no_overlap'): 3733, ('unclear', 'no_overlap'): 2176, ('unclear', 'overlap_only'): 1478, ('confirmed', 'overlap_only'): 603})
+Counter({('Design', 'no_overlap'): 939, ('Content', 'no_overlap'): 935, ('Mobile app', 'no_overlap'): 726, ('Other', 'no_overlap'): 723, ('Website', 'no_overlap'): 410, ('Website', 'overlap_only'): 201, ('Other', 'overlap_only'): 155, ('Mobile app', 'overlap_only'): 121, ('Content', 'overlap_only'): 65, ('Design', 'overlap_only'): 61})

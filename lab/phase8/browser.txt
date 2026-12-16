@@ -1,0 +1,8 @@
+PASS: navigation, filters, chart, confusion matrix, search, pagination, pop-up, CSV, empty state, mobile and desktop
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:3188
+- Network:       http://127.0.0.1:3188
+✓ Ready in 113ms
+✓ Running next.config.ts took 42ms
+PASS: navigation from home, authenticated review, rejection and approval
+PASS: training, registry, restore and lock in temporary storage

@@ -42,6 +42,9 @@ export interface EstimatorSeed {
   hasAdminCms: boolean;
   hasSeoAnalytics: boolean;
   detectedReasons: string[];
+  mlPredictedHoursLow?: number | null;
+  mlPredictedHoursHigh?: number | null;
+  dependencyHours?: number;
 }
 
 export interface RecommendationPlan {

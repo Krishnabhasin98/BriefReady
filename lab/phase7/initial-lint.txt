@@ -1,0 +1,11 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> briefready@0.1.0 lint
+> eslint
+
+
+/workspace/scratch/e8635de31599/BriefReady-phase7/src/components/workspace/VerdictActions.tsx
+  4:10  warning  'CorrectionForm' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (0 errors, 1 warning)
+

@@ -15,14 +15,20 @@ interface Props {
   onActivate: (id: string | null) => void;
   onDeletePoint: (point: WorkspacePoint) => void;
   onShowQuestions: () => void;
+  onShowVerdict?: () => void;
   onEditText: () => void;
 }
 
-export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoint, onShowQuestions, onEditText }: Props) {
+export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoint, onShowQuestions, onShowVerdict, onEditText }: Props) {
   const [adding, setAdding] = useState<Group | null>(null);
   const [notARequestDismissed, setNotARequestDismissed] = useState(false);
   const counts = countByLabel(ws);
   const blocking = openQuestions(ws).filter((q) => q.priority === "blocking").length;
+  const ins = ws.insights;
+  const feas = ins?.feasibilitySummary ?? null;
+  const topConflict = feas?.conflicts?.[0] ?? null;
+  const confirmedList = ws.points.filter((p) => p.label === "confirmed").slice(0, 4);
+  const missingList = ws.points.filter((p) => p.label === "missing").slice(0, 4);
 
   if (ws.notARequest && !notARequestDismissed) {
     return (
@@ -48,18 +54,65 @@ export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoi
     <>
       <div className={styles.verdict}>
         <div>
-          <h2 className={styles.verdictTitle}>{blocking > 0 ? "Not ready to quote yet" : "No blocking questions left"}</h2>
+          <h2 className={styles.verdictTitle}>{blocking > 0 ? "Hold Quote — Clarify Scope First" : "Scope Clear — Ready for Quote"}</h2>
           <p className={styles.verdictText}>
             {blocking > 0
-              ? `${counts.confirmed} of ${ws.points.length} points are confirmed. ${blocking === 1 ? "One blocking question settles" : `${blocking} blocking questions settle`} what's still open.`
-              : "Check the brief, then send any remaining questions."}
+              ? `We locked ${counts.confirmed} confirmed quotes, flagged ${counts.unclear} unclear wording traps, and found ${counts.missing} missing details (${blocking} blocking question${blocking === 1 ? "" : "s"}).`
+              : `All ${counts.confirmed} scope points are grounded in the client's exact words with zero open blockers.`}
           </p>
         </div>
-        {blocking > 0 && (
-          <button type="button" className="btn" onClick={onShowQuestions}>
-            See the {blocking} blocking question{blocking === 1 ? "" : "s"}
-          </button>
-        )}
+        <div className={styles.askActions}>
+          {blocking > 0 && (
+            <button type="button" className="btn" onClick={onShowQuestions}>
+              Ask {blocking} blocking question{blocking === 1 ? "" : "s"}
+            </button>
+          )}
+          {onShowVerdict && (
+            <button type="button" className="btn btn-primary" onClick={onShowVerdict}>
+              Graphs &amp; Simulator →
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* Crystal-Clear Plain Summary Cards right after clicking Analyse */}
+      <div className={styles.claritySummaryGrid} aria-label="Clear breakdown of client brief">
+        <article className={styles.summaryCard} data-tone="confirmed">
+          <span className={styles.summaryKicker}>1. WHAT CLIENT ACTUALLY CONFIRMED ({counts.confirmed})</span>
+          {confirmedList.length > 0 ? (
+            <ul>
+              {confirmedList.map((pt) => (
+                <li key={pt.id}>
+                  <strong>{pt.text}</strong>
+                  {pt.quote ? ` — “${pt.quote}”` : ""}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p>No concrete deliverables or dates were explicitly confirmed yet.</p>
+          )}
+        </article>
+
+        <article className={styles.summaryCard} data-tone={topConflict ? "danger" : "missing"}>
+          <span className={styles.summaryKicker}>
+            2. {topConflict ? `REALITY ALERT · ${feas?.riskTier.toUpperCase()}` : `MISSING / TO BE CONFIRMED (${counts.missing})`}
+          </span>
+          {topConflict ? (
+            <>
+              <p className={styles.summaryAlertTitle}>{topConflict.title}</p>
+              <p>{topConflict.detail}</p>
+              <p className={styles.summaryAction}>Fix: {topConflict.mitigation}</p>
+            </>
+          ) : missingList.length > 0 ? (
+            <ul>
+              {missingList.map((pt) => (
+                <li key={pt.id}>{pt.text}</li>
+              ))}
+            </ul>
+          ) : (
+            <p>Zero feasibility traps or unstated blocking gaps found.</p>
+          )}
+        </article>
       </div>
 
       {ws.degraded && (
@@ -143,6 +196,12 @@ export function ReviewTab({ ws, dispatch, activePointId, onActivate, onDeletePoi
 }
 
 export function ReviewSkeleton({ step, slow, onCancel }: { step: string; slow: boolean; onCancel: () => void }) {
+  const stages = [
+    { id: "01", title: "Engine A+ · 10k DB & Graph", desc: "Matching 110 domain benchmarks & hidden dependencies" },
+    { id: "02", title: "Engine B · Adaption AI Web", desc: "Checking reference site structure (isolated to TBC)" },
+    { id: "03", title: "Engine C · BriefVerifierNet", desc: "Verifying verbatim [start..end] offsets & Hinglish traps" },
+    { id: "04", title: "Engine D · Feasibility Guard", desc: "Computing ML hours, timeline overload & budget floor" },
+  ];
   return (
     <div aria-busy="true">
       <p className={styles.stepLine} role="status" aria-live="polite">
@@ -157,6 +216,17 @@ export function ReviewSkeleton({ step, slow, onCancel }: { step: string; slow: b
           </>
         )}
       </p>
+      <div className={styles.scanGrid} aria-hidden="true">
+        {stages.map((st, idx) => (
+          <div key={st.id} className={styles.scanNode} style={{ animationDelay: `${idx * 0.35}s` }}>
+            <span className={styles.scanTag}>{st.id}</span>
+            <div>
+              <strong>{st.title}</strong>
+              <p>{st.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
       {GROUPS.map((group, i) => (
         <section key={group} className={styles.group}>
           <h3 className={styles.groupTitle}>{GROUP_NAMES[group]}</h3>

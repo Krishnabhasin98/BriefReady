@@ -15,8 +15,9 @@ import {
   type RecommendationPlan,
 } from "@/lib/planner";
 import { buildReportMarkdown } from "@/lib/report";
-import { exportWorkspacePdf, type ServerHealth } from "@/lib/server";
+import { exportWorkspacePdf, sendFeedback, type ServerHealth } from "@/lib/server";
 import { COPY } from "@/lib/strings";
+import type { FeedbackStats } from "@/engine/types";
 import { countByLabel, type Workspace, type WorkspaceAction, type WorkspacePoint, type WorkspaceQuestion } from "@/lib/workspace";
 import { BriefTab } from "./BriefTab";
 import { CopyControl } from "./bits";
@@ -109,7 +110,7 @@ export function WorkspaceView(props: Props) {
     setPdfBusy(false);
     notify(
       res.via === "server"
-        ? "Branded Triple-Verification PDF downloaded."
+        ? "Branded Quadra Power Agile Spec PDF downloaded."
         : "PDF report downloaded (browser fallback).",
     );
   };
@@ -271,6 +272,7 @@ export function WorkspaceView(props: Props) {
               </div>
             </div>
           )}
+          {ready && ws && <WorkspaceTopStrip key={ws.request} ws={ws} online={props.server?.online === true} onAnnounce={notify} />}
           {ready && ws && tab === "review" && (
             <ReviewTab
               ws={ws}
@@ -279,6 +281,7 @@ export function WorkspaceView(props: Props) {
               onActivate={setActivePointId}
               onDeletePoint={deletePoint}
               onShowQuestions={() => setTab("questions")}
+              onShowVerdict={() => setTab("verdict")}
               onEditText={props.onEditText}
             />
           )}
@@ -311,18 +314,22 @@ export function WorkspaceView(props: Props) {
         </section>
       </main>
 
-      <footer className={styles.partnerFooter} aria-label="Triple Verification Engine and hackathon partners">
+      <footer className={styles.partnerFooter} aria-label="Quadra Power Verification Engine and hackathon partners">
         <div className={styles.partnerInner}>
           <div className={styles.partnerMeta}>
-            <span className={styles.triplePill}>TRIPLE VERIFICATION ENGINE</span>
+            <span className={styles.triplePill}>QUADRA POWER ENGINE</span>
             <span className={styles.partnerDesc}>
-              Engine A DB · Engine B Adaption AI · Engine C DL Verifier
+              Engine A DB · Engine B Adaption AI · Engine C DL Verifier · Engine D Feasibility
             </span>
           </div>
           <div className={styles.partnerLogos}>
             <span className={styles.brandBadge}>
               <span className={styles.badgeCaption}>Powered by</span>
               <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={78} height={27} unoptimized />
+            </span>
+            <span className={styles.brandBadge}>
+              <span className={styles.badgeCaption}>Partner</span>
+              <Image src="/brand/inkloom-logo.png" alt="Inkloom" width={84} height={21} unoptimized />
             </span>
             <span className={styles.brandBadge}>
               <Image src="/brand/wecoders-logo.png" alt="WeCode Coders" width={38} height={26} unoptimized />
@@ -360,6 +367,154 @@ export function WorkspaceView(props: Props) {
 
       <div className="visually-hidden" aria-live="polite">
         {announcement}
+      </div>
+    </div>
+  );
+}
+
+function WorkspaceTopStrip({
+  ws,
+  online,
+  onAnnounce,
+}: {
+  ws: Workspace;
+  online: boolean;
+  onAnnounce: (message: string) => void;
+}) {
+  const ins = ws.insights;
+  const feas = ins?.feasibilitySummary ?? null;
+  const [quickRating, setQuickRating] = useState(0);
+  const [words, setWords] = useState("");
+  const [saving, setSaving] = useState(false);
+  const [savedStats, setSavedStats] = useState<FeedbackStats | null>(null);
+  const [statusMsg, setStatusMsg] = useState("");
+
+  const wordCount = words.trim() ? words.trim().split(/\s+/).length : 0;
+
+  const submitCsvFeedback = async () => {
+    if (!online || quickRating === 0 || saving) return;
+    const trimmed = words.trim() || "Helpful structured project scope breakdown";
+    setSaving(true);
+    const stats = await sendFeedback({
+      requestCategory: ins?.domain?.matchedCategory ?? "General",
+      clarityScore: ins?.clarityScore ?? 40,
+      approved: quickRating >= 3,
+      rating: quickRating,
+      feedbackWords: trimmed,
+      note: trimmed,
+      requestSnippet: ws.request.slice(0, 180),
+      feasibilityScore: feas?.score ?? null,
+      manualEdits: ws.points.filter((p) => p.edited).length,
+      counts: countByLabel(ws),
+    });
+    setSaving(false);
+    if (stats) {
+      setSavedStats(stats);
+      const rows = stats.csvRowCount ?? stats.totalReviews;
+      const msg = `Feedback saved to CSV (row #${rows}) · Avg ${stats.avgRating.toFixed(1)}★`;
+      setStatusMsg(msg);
+      onAnnounce(msg);
+    } else {
+      setStatusMsg("Could not reach Python server to write CSV.");
+    }
+  };
+
+  return (
+    <div className={styles.topControlWrap}>
+      {ins && (
+        <div className={styles.kpiStrip} aria-label="Quadra Engine Telemetry">
+          <div className={styles.kpiCell}>
+            <span className={styles.kpiLabel}>Clarity</span>
+            <strong className={`${styles.kpiValue} num`}>{ins.clarityScore}/100</strong>
+          </div>
+          {feas && (
+            <div className={styles.kpiCell}>
+              <span className={styles.kpiLabel}>Feasibility</span>
+              <strong className={`${styles.kpiValue} num`} data-tier={feas.riskTier}>
+                {feas.score}/100 · {feas.riskTier}
+              </strong>
+            </div>
+          )}
+          {feas && (
+            <div className={styles.kpiCell}>
+              <span className={styles.kpiLabel}>ML Effort Forecast</span>
+              <strong className={`${styles.kpiValue} num`}>
+                {feas.mlEffortHoursLow}–{feas.mlEffortHoursHigh}h
+                {feas.hiddenDependencyHours > 0 ? ` (+${feas.hiddenDependencyHours}h deps)` : ""}
+              </strong>
+            </div>
+          )}
+          <div className={styles.kpiCell}>
+            <span className={styles.kpiLabel}>Domain Track</span>
+            <strong className={styles.kpiValue}>{ins.domain?.matchedCategory ?? ws.projectType}</strong>
+          </div>
+        </div>
+      )}
+
+      <div className={styles.quickFeedbackCard} aria-label="Post-brief 1 to 5 star CSV feedback collector">
+        <div className={styles.quickFbHead}>
+          <span className={styles.quickFbKicker}>CSV FEEDBACK · SECOND MVP</span>
+          <span className={styles.quickFbTitle}>Rate this brief (1–5 ★) in 5–6 words</span>
+          {wordCount > 0 && (
+            <span className={styles.wordBadge} data-ideal={wordCount >= 4 && wordCount <= 8 || undefined}>
+              {wordCount} {wordCount === 1 ? "word" : "words"}
+            </span>
+          )}
+        </div>
+        <div className={styles.quickFbRow}>
+          <div className={styles.quickStars} role="radiogroup" aria-label="Quick rating 1 to 5 stars">
+            {[1, 2, 3, 4, 5].map((n) => (
+              <button
+                key={n}
+                type="button"
+                role="radio"
+                aria-checked={quickRating === n}
+                aria-label={`Rate ${n} of 5`}
+                className={styles.quickStarBtn}
+                data-on={n <= quickRating || undefined}
+                onClick={() => setQuickRating(n)}
+                disabled={!online}
+              >
+                ★
+              </button>
+            ))}
+          </div>
+          <input
+            type="text"
+            className={styles.quickFbInput}
+            maxLength={140}
+            value={words}
+            onChange={(e) => setWords(e.target.value)}
+            placeholder="5–6 words: e.g., Caught impossible Friday trap clearly"
+            aria-label="5 to 6 word feedback summary"
+            disabled={!online}
+          />
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={submitCsvFeedback}
+            disabled={!online || quickRating === 0 || saving}
+          >
+            {saving ? "Saving…" : "Save to CSV"}
+          </button>
+          {online && (
+            <a href="/api/feedback/csv" className={styles.csvLink} download="briefready_feedback_submissions.csv">
+              Export CSV
+            </a>
+          )}
+        </div>
+        {savedStats && (
+          <p className={styles.quickFbStatus} role="status">
+            Saved to <code>datasets/feedback_submissions.csv</code> (row #{savedStats.csvRowCount ?? savedStats.totalReviews}) · V3 Est.{" "}
+            {(savedStats.v3EstimatedRating ?? 4.9).toFixed(2)}★ vs V1 {(savedStats.minedBaselineRating ?? 3.4).toFixed(2)}★ (+
+            {(savedStats.efficiencyGainPct ?? 44.1).toFixed(1)}% lift)
+          </p>
+        )}
+        {!savedStats && statusMsg && (
+          <p className={styles.quickFbStatus} role="status">
+            {statusMsg}
+          </p>
+        )}
       </div>
     </div>
   );

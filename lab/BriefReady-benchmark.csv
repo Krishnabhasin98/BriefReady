@@ -1,0 +1,101 @@
+brief_id,category,source,split,request,confirmed,unclear,missing_field,review
+H001,Website,synthetic,evaluation_only,Our ceramics studio needs a website with a modern feel.,website,modern,definitionOfDone,author_labelled_pending_human_review
+H002,Website,synthetic,evaluation_only,Please build a landing page for a jazz festival. Maybe add booking if time permits.,landing page,Maybe add booking,budget,author_labelled_pending_human_review
+H003,Website,synthetic,evaluation_only,No blog on the florist site. Keep the layout clean.,No blog,clean,timeline,author_labelled_pending_human_review
+H004,Website,synthetic,evaluation_only,Launch our archive in 3 weeks. A few pages will do.,in 3 weeks,few pages,definitionOfDone,author_labelled_pending_human_review
+H005,Website,synthetic,evaluation_only,We want a contact form and possibly a newsletter for the gallery.,contact form,possibly a newsletter,budget,author_labelled_pending_human_review
+H006,Website,synthetic,evaluation_only,Meri tuition website ko jaldi launch karna hai.,website,jaldi,definitionOfDone,author_labelled_pending_human_review
+H007,Website,synthetic,evaluation_only,Our members need login. Maybe payments in phase two.,login,Maybe payments,definitionOfDone,author_labelled_pending_human_review
+H008,Website,synthetic,evaluation_only,Budget capped at $2400 for the repair portal. Go live soon.,Budget capped at $2400,soon,definitionOfDone,author_labelled_pending_human_review
+H009,Website,synthetic,evaluation_only,Make the hostel booking form simple for first time visitors.,booking form,simple,definitionOfDone,author_labelled_pending_human_review
+H010,Website,synthetic,evaluation_only,For the museum I will send the copy. Can we go live next month?,I will send the copy,next month,definitionOfDone,author_labelled_pending_human_review
+H011,Website,synthetic,evaluation_only,A 5 page workshop site with a sleek look please.,5 page,a sleek look,budget,author_labelled_pending_human_review
+H012,Website,synthetic,evaluation_only,No payments through our charity site. We might add a blog.,No payments,might add a blog,timeline,author_labelled_pending_human_review
+H013,Website,synthetic,evaluation_only,Our landscaping firm needs WordPress and some pages for case studies.,WordPress,some pages,definitionOfDone,author_labelled_pending_human_review
+H014,Website,synthetic,evaluation_only,The menu must show allergens. Maybe online ordering after launch.,menu,Maybe online ordering,budget,author_labelled_pending_human_review
+H015,Website,synthetic,evaluation_only,Ship the optician site by Friday 12 Dec. A professional finish matters.,Friday 12 Dec,professional,definitionOfDone,author_labelled_pending_human_review
+H016,Website,synthetic,evaluation_only,Sell prints with Stripe checkout. Maybe customer accounts too.,Stripe checkout,Maybe customer accounts,definitionOfDone,author_labelled_pending_human_review
+H017,Website,synthetic,evaluation_only,No login for policy downloads. Make the government portal easy to use.,No login,easy to use,budget,author_labelled_pending_human_review
+H018,Website,synthetic,evaluation_only,Budget is ₹45000. We need a cooperative homepage ASAP.,Budget is ₹45000,ASAP,definitionOfDone,author_labelled_pending_human_review
+H019,Website,synthetic,evaluation_only,Rebuild our Shopify storefront with a few sections on the homepage.,Shopify,a few sections,definitionOfDone,author_labelled_pending_human_review
+H020,Website,synthetic,evaluation_only,Add search to the journal archive. It should feel like Google.,search,like Google,budget,author_labelled_pending_human_review
+H021,Mobile app,synthetic,evaluation_only,A hiking mobile app with maybe offline maps for remote walks.,mobile app,maybe offline maps,timeline,author_labelled_pending_human_review
+H022,Mobile app,synthetic,evaluation_only,Ship an Android expense tracker with a simple interface.,Android,simple,definitionOfDone,author_labelled_pending_human_review
+H023,Mobile app,synthetic,evaluation_only,We require push notifications for bus delays. Possibly add chat.,push notifications,Possibly add chat,budget,author_labelled_pending_human_review
+H024,Mobile app,synthetic,evaluation_only,Build an iOS app to scan receipts. Need it quickly.,iOS,quickly,definitionOfDone,author_labelled_pending_human_review
+H025,Mobile app,synthetic,evaluation_only,A study planner with no login and some screens for revision.,no login,some screens,definitionOfDone,author_labelled_pending_human_review
+H026,Mobile app,synthetic,evaluation_only,My dog walkers need GPS tracking. We might add payments.,GPS tracking,might add payments,budget,author_labelled_pending_human_review
+H027,Mobile app,synthetic,evaluation_only,No ads in the bedtime app. Needs a nice theme.,No ads,nice,definitionOfDone,author_labelled_pending_human_review
+H028,Mobile app,synthetic,evaluation_only,Train tickets must support QR codes. Maybe a wallet later.,QR codes,Maybe a wallet,definitionOfDone,author_labelled_pending_human_review
+H029,Mobile app,synthetic,evaluation_only,For our mobility app I will send the logo. Use a modern style.,I will send the logo,modern,budget,author_labelled_pending_human_review
+H030,Mobile app,synthetic,evaluation_only,"App mein login chahiye, shayad chat bhi.",login,shayad chat bhi,timeline,author_labelled_pending_human_review
+H031,Mobile app,synthetic,evaluation_only,We have 6 screens for the physiotherapy app. Launch this month.,6 screens,this month,definitionOfDone,author_labelled_pending_human_review
+H032,Mobile app,synthetic,evaluation_only,A Flutter app for gardeners with AI-powered disease detection.,Flutter,AI-powered,budget,author_labelled_pending_human_review
+H033,Mobile app,synthetic,evaluation_only,Budget is $8000 for a driver app. Timing is flexible.,Budget is $8000,flexible,definitionOfDone,author_labelled_pending_human_review
+H034,Mobile app,synthetic,evaluation_only,No payments in our meal diary. Maybe add export for coaches.,No payments,Maybe add export,definitionOfDone,author_labelled_pending_human_review
+H035,Mobile app,synthetic,evaluation_only,Our museum guide must include audio playback. A few languages should work.,audio playback,A few languages,budget,author_labelled_pending_human_review
+H036,Mobile app,synthetic,evaluation_only,Build a mobile app for exam results. Keep it fast and lightweight.,mobile app,fast and lightweight,timeline,author_labelled_pending_human_review
+H037,Mobile app,synthetic,evaluation_only,Deliver a bike rental app in 4 weeks. Perhaps add coupons.,in 4 weeks,Perhaps add coupons,definitionOfDone,author_labelled_pending_human_review
+H038,Mobile app,synthetic,evaluation_only,Support Google login in the mentoring app. Make onboarding clean.,Google login,clean,budget,author_labelled_pending_human_review
+H039,Mobile app,synthetic,evaluation_only,Offline mode is required at sea. Sync can come later on.,Offline mode,later on,definitionOfDone,author_labelled_pending_human_review
+H040,Mobile app,synthetic,evaluation_only,Create an Android queue manager for barbers. Maybe include reminders.,Android,Maybe include reminders,definitionOfDone,author_labelled_pending_human_review
+H041,Design,synthetic,evaluation_only,We need a logo for a local choir. Make it modern.,logo,modern,budget,author_labelled_pending_human_review
+H042,Design,synthetic,evaluation_only,Design 3 screens for a self checkout kiosk. Keep things minimal.,3 screens,minimal,timeline,author_labelled_pending_human_review
+H043,Design,synthetic,evaluation_only,Supply Figma files for a courier dashboard. Maybe include icons.,Figma,Maybe include icons,definitionOfDone,author_labelled_pending_human_review
+H044,Design,synthetic,evaluation_only,Our runner club needs a poster ASAP.,poster,ASAP,budget,author_labelled_pending_human_review
+H045,Design,synthetic,evaluation_only,No gradients in the badge. It should look professional.,No gradients,professional,timeline,author_labelled_pending_human_review
+H046,Design,synthetic,evaluation_only,A tea shop needs packaging with a premium finish.,packaging,premium,definitionOfDone,author_labelled_pending_human_review
+H047,Design,synthetic,evaluation_only,Please design two banners for our clinic. Maybe add animation.,two banners,Maybe add animation,budget,author_labelled_pending_human_review
+H048,Design,synthetic,evaluation_only,College fest ka logo jaldi bana do.,logo,jaldi,definitionOfDone,author_labelled_pending_human_review
+H049,Design,synthetic,evaluation_only,Our brand kit must use navy blue. Possibly add gold.,navy blue,Possibly add gold,definitionOfDone,author_labelled_pending_human_review
+H050,Design,synthetic,evaluation_only,"A business card for the founder, simple and readable.",business card,simple,budget,author_labelled_pending_human_review
+H051,Design,synthetic,evaluation_only,Design a brochure on recycling. A few pages should suffice.,a brochure,A few pages,timeline,author_labelled_pending_human_review
+H052,Design,synthetic,evaluation_only,For our trade fair stand I will send the photos. Make it sleek.,I will send the photos,sleek,definitionOfDone,author_labelled_pending_human_review
+H053,Design,synthetic,evaluation_only,Design 12 icons for a budgeting tool. We might need dark mode.,12 icons,might need dark mode,definitionOfDone,author_labelled_pending_human_review
+H054,Design,synthetic,evaluation_only,Budget is $650 for the mascot. It should feel friendly.,Budget is $650,friendly,timeline,author_labelled_pending_human_review
+H055,Design,synthetic,evaluation_only,Redesign the pricing table in Figma next month.,Figma,next month,definitionOfDone,author_labelled_pending_human_review
+H056,Design,synthetic,evaluation_only,Deliver a PDF invitation. Maybe a print version as well.,PDF,Maybe a print version,budget,author_labelled_pending_human_review
+H057,Design,synthetic,evaluation_only,Create wireframes for tutor onboarding with some screens for parents.,wireframes,some screens,timeline,author_labelled_pending_human_review
+H058,Design,synthetic,evaluation_only,Use no stock images for the album cover. Aim for something bold.,no stock images,something bold,definitionOfDone,author_labelled_pending_human_review
+H059,Design,synthetic,evaluation_only,We need a style guide for an indie game soon.,style guide,soon,budget,author_labelled_pending_human_review
+H060,Design,synthetic,evaluation_only,Prepare a pitch deck for investors. Maybe include charts.,a pitch deck,Maybe include charts,definitionOfDone,author_labelled_pending_human_review
+H061,Content,synthetic,evaluation_only,Write four articles on sustainable homes in a professional tone.,four articles,professional,definitionOfDone,author_labelled_pending_human_review
+H062,Content,synthetic,evaluation_only,Our college needs a newsletter this week.,a newsletter,this week,budget,author_labelled_pending_human_review
+H063,Content,synthetic,evaluation_only,Write a blog for travellers. Maybe include interviews.,blog,Maybe include interviews,timeline,author_labelled_pending_human_review
+H064,Content,synthetic,evaluation_only,A 500 word product guide with a few examples.,500 word,a few examples,definitionOfDone,author_labelled_pending_human_review
+H065,Content,synthetic,evaluation_only,No hashtags in our product posts. Keep the voice warm and professional.,No hashtags,warm and professional,budget,author_labelled_pending_human_review
+H066,Content,synthetic,evaluation_only,Budget is $350 for a launch email. Can you start soon?,Budget is $350,soon,definitionOfDone,author_labelled_pending_human_review
+H067,Content,synthetic,evaluation_only,Podcast ke liye script jaldi chahiye.,script,jaldi,definitionOfDone,author_labelled_pending_human_review
+H068,Content,synthetic,evaluation_only,Write FAQ copy for solar buyers. Possibly add a glossary.,FAQ,Possibly add a glossary,budget,author_labelled_pending_human_review
+H069,Content,synthetic,evaluation_only,For the apprenticeship guide I will send the copy. Make it simple.,I will send the copy,simple,timeline,author_labelled_pending_human_review
+H070,Content,synthetic,evaluation_only,Prepare three captions for a bakery. Maybe use emojis.,three captions,Maybe use emojis,definitionOfDone,author_labelled_pending_human_review
+H071,Content,synthetic,evaluation_only,Write SEO titles for a furniture catalogue. Need results quickly.,SEO,quickly,budget,author_labelled_pending_human_review
+H072,Content,synthetic,evaluation_only,We need a press release for our new branch. Maybe translate it.,press release,Maybe translate it,timeline,author_labelled_pending_human_review
+H073,Content,synthetic,evaluation_only,Edit the cycling story to 800 words. Make the opening attractive.,800 words,attractive,definitionOfDone,author_labelled_pending_human_review
+H074,Content,synthetic,evaluation_only,Summarize our annual report in Hindi. A few sections need charts.,Hindi,A few sections,budget,author_labelled_pending_human_review
+H075,Content,synthetic,evaluation_only,No pricing in the welcome email. Maybe mention discounts.,No pricing,Maybe mention discounts,timeline,author_labelled_pending_human_review
+H076,Content,synthetic,evaluation_only,We need a video script for dentists with a clean opening.,a video script,clean,definitionOfDone,author_labelled_pending_human_review
+H077,Content,synthetic,evaluation_only,Write 10 posts for the science fair ASAP.,10 posts,ASAP,budget,author_labelled_pending_human_review
+H078,Content,synthetic,evaluation_only,Draft a case study about logistics. We might add testimonials.,a case study,might add testimonials,timeline,author_labelled_pending_human_review
+H079,Content,synthetic,evaluation_only,A landing page headline for chess players with some variations.,landing page,some variations,definitionOfDone,author_labelled_pending_human_review
+H080,Content,synthetic,evaluation_only,Write a manual for the new scanner. Diagrams are nice to have.,a manual,nice to have,budget,author_labelled_pending_human_review
+H081,Other,synthetic,evaluation_only,Build a dashboard for warehouse stock. Maybe add alerts.,dashboard,Maybe add alerts,timeline,author_labelled_pending_human_review
+H082,Other,synthetic,evaluation_only,Set up automated emails for volunteers with a few templates.,automated emails,a few templates,definitionOfDone,author_labelled_pending_human_review
+H083,Other,synthetic,evaluation_only,We need CSV export from payroll quickly.,CSV export,quickly,budget,author_labelled_pending_human_review
+H084,Other,synthetic,evaluation_only,Configure a chatbot for admissions. It should be AI-powered.,a chatbot,AI-powered,timeline,author_labelled_pending_human_review
+H085,Other,synthetic,evaluation_only,Build a booking system for badminton courts. No idea about timing.,booking system,No idea about timing,definitionOfDone,author_labelled_pending_human_review
+H086,Other,synthetic,evaluation_only,No login for a public survey. It needs a simple flow.,No login,simple,budget,author_labelled_pending_human_review
+H087,Other,synthetic,evaluation_only,Budget is ₹90000 for inventory migration. Finish next month.,Budget is ₹90000,next month,definitionOfDone,author_labelled_pending_human_review
+H088,Other,synthetic,evaluation_only,Create a Python script to organize invoices. Perhaps add OCR.,Python,Perhaps add OCR,definitionOfDone,author_labelled_pending_human_review
+H089,Other,synthetic,evaluation_only,No payments in the ticket kiosk. Maybe accept donations elsewhere.,No payments,Maybe accept donations,budget,author_labelled_pending_human_review
+H090,Other,synthetic,evaluation_only,Set up a CRM for estate agents. Keep onboarding short and easy.,CRM,short and easy,timeline,author_labelled_pending_human_review
+H091,Other,synthetic,evaluation_only,Warehouse mein barcode scanner chahiye jaldi.,barcode scanner,jaldi,definitionOfDone,author_labelled_pending_human_review
+H092,Other,synthetic,evaluation_only,Prepare a spreadsheet for monthly rent. Maybe include graphs.,a spreadsheet,Maybe include graphs,budget,author_labelled_pending_human_review
+H093,Other,synthetic,evaluation_only,We need API integration for parcel tracking soon.,API integration,soon,definitionOfDone,author_labelled_pending_human_review
+H094,Other,synthetic,evaluation_only,Email reminders are required for appointments. We might need SMS.,Email reminders,might need SMS,definitionOfDone,author_labelled_pending_human_review
+H095,Other,synthetic,evaluation_only,Migrate the alumni database to PostgreSQL. A few tables need cleanup.,PostgreSQL,A few tables,budget,author_labelled_pending_human_review
+H096,Other,synthetic,evaluation_only,Create a report of daily orders with a modern layout.,a report,modern,timeline,author_labelled_pending_human_review
+H097,Other,synthetic,evaluation_only,Add search to the internal help desk. Possibly add filters.,search,Possibly add filters,definitionOfDone,author_labelled_pending_human_review
+H098,Other,synthetic,evaluation_only,Build a calculator for solar savings. Make it like Excel.,a calculator,like Excel,budget,author_labelled_pending_human_review
+H099,Other,synthetic,evaluation_only,Plan a workshop about online teaching. Maybe record it.,a workshop,Maybe record it,timeline,author_labelled_pending_human_review
+H100,Other,synthetic,evaluation_only,Set up a calendar for community events. Maybe allow RSVPs.,a calendar,Maybe allow RSVPs,definitionOfDone,author_labelled_pending_human_review

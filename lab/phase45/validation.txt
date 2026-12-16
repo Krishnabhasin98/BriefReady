@@ -1,0 +1,10 @@
+PASS: counts, generated labels, disjoint banks, text and span integrity, IDs, model hash, task joins, scoring, sessions, summary
+Users, sessions, tasks, checks: 1000 3741 10000 30000
+User activity range: 2 18
+Scenarios by frequency: [(1, 1855), (2, 1806), (3, 935), (4, 310), (5, 78), (6, 14), (7, 2)]
+Stable status and rating across repeats: 5000
+Unmatched targets: Counter({'confirmed': 8695, 'unclear': 7306})
+Median and p95 in ms: 3.142 4.387
+Exclusions: Counter({'required': 3750, 'excluded': 1250})
+{'basis': 'unique', 'dimension': 'all', 'segment': 'all', 'brief_runs': 5000, 'total_checks': 15000, 'passed': 7010, 'all_three_passed': 184, 'confirmed_passed': 664, 'unclear_passed': 1346, 'missing_passed': 5000, 'mean_rating': 3.402, 'stars_1': 0, 'stars_2': 0, 'stars_3': 3174, 'stars_4': 1642, 'stars_5': 184}
+{'basis': 'interactions', 'dimension': 'all', 'segment': 'all', 'brief_runs': 10000, 'total_checks': 30000, 'passed': 13999, 'all_three_passed': 374, 'confirmed_passed': 1305, 'unclear_passed': 2694, 'missing_passed': 10000, 'mean_rating': 3.3999, 'stars_1': 0, 'stars_2': 0, 'stars_3': 6375, 'stars_4': 3251, 'stars_5': 374}

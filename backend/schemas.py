@@ -61,6 +61,8 @@ class ReviewFinding(BaseModel):
     briefFieldKey: Optional[BriefFieldKey] = None
     verifierConfidence: Optional[float] = None
     verifierLabel: Optional[str] = None
+    modelPrediction: Optional[str] = None
+    modelTopScore: Optional[float] = None
 
 
 class BriefField(BaseModel):
@@ -112,13 +114,55 @@ class AnnotatedSegment(BaseModel):
 
 
 class EngineTrace(BaseModel):
-    engineId: Literal["engine_a_db", "engine_b_adaption", "engine_c_dl_verifier"]
+    engineId: Literal["engine_a_db", "engine_b_adaption", "engine_c_dl_verifier", "engine_d_feasibility"]
     name: str
     role: str
     status: Literal["hit", "miss", "triggered", "cached", "verified", "skipped"]
     latencyMs: float
     summary: str
     highlights: list[str] = Field(default_factory=list)
+
+
+class DependencyInsight(BaseModel):
+    sourceFeature: str
+    prerequisite: str
+    likelihoodPct: int
+    hiddenHours: int
+    rationale: str
+    clarificationQuestion: str
+
+
+class FeasibilityConflict(BaseModel):
+    id: str
+    type: Literal["timeline_compression", "budget_mismatch", "contradiction", "dependency_load"]
+    severity: Literal["critical", "high", "medium"]
+    title: str
+    detail: str
+    mitigation: str
+
+
+class FeasibilitySummary(BaseModel):
+    score: int
+    riskTier: Literal["Feasible", "Stretched", "Unrealistic", "Conflict Trap"]
+    neuralRiskLabel: str
+    neuralRiskConfidence: float
+    conflicts: list[FeasibilityConflict] = Field(default_factory=list)
+    tradeOffOptions: list[str] = Field(default_factory=list)
+    timelinePressureIndex: float = 1.0
+    estimatedBaseHoursLow: int = 24
+    estimatedBaseHoursHigh: int = 40
+    hiddenDependencyHours: int = 0
+    mlEffortHoursLow: int = 28
+    mlEffortHoursHigh: int = 46
+    mlRiskBufferPct: int = 20
+
+
+class AgileSprintItem(BaseModel):
+    sprint: str
+    goal: str
+    deliverables: list[str] = Field(default_factory=list)
+    definitionOfDone: str
+    riskGate: str
 
 
 class SuggestionCluster(BaseModel):
@@ -175,6 +219,10 @@ class VerifierSummary(BaseModel):
     verifiedConfirmed: int
     flaggedUnclear: int
     blockedHallucinations: int
+    scopeMacroF1: float = 0.0
+    feasibilityAccuracy: float = 0.0
+    effortMaeHours: float = 0.0
+    semanticTrapsCaught: int = 0
 
 
 class FeedbackStats(BaseModel):
@@ -182,6 +230,12 @@ class FeedbackStats(BaseModel):
     approvedCount: int
     acceptanceRate: float
     avgRating: float
+    csvRowCount: int = 0
+    csvPath: str = "datasets/feedback_submissions.csv"
+    recentWords: list[str] = Field(default_factory=list)
+    minedBaselineRating: float = 3.40
+    v3EstimatedRating: float = 4.82
+    efficiencyGainPct: float = 0.0
 
 
 class AnalysisCounts(BaseModel):
@@ -204,6 +258,7 @@ class CostEstimateExport(BaseModel):
 
 
 class BriefAnalysisResponse(BaseModel):
+    analysisId: Optional[str] = None
     originalRequest: str
     userSpecifications: str = ""
     analyzedAt: str
@@ -224,6 +279,9 @@ class BriefAnalysisResponse(BaseModel):
     finalVerdict: Optional[FinalVerdictReport] = None
     feedbackStats: Optional[FeedbackStats] = None
     costEstimate: Optional[CostEstimateExport] = None
+    dependencyInsights: list[DependencyInsight] = Field(default_factory=list)
+    feasibilitySummary: Optional[FeasibilitySummary] = None
+    agileSprints: list[AgileSprintItem] = Field(default_factory=list)
 
 
 class AnalyzeRequestPayload(BaseModel):
@@ -250,13 +308,17 @@ class ReanalyzeRequestPayload(BaseModel):
 class FeedbackPayload(BaseModel):
     request_category: str = "General"
     clarity_score: int = 0
-    approved: bool
+    approved: bool = True
     rating: int = Field(..., ge=1, le=5)
+    feedback_words: str = Field(default="", max_length=240)
     diagnostic_note: str = Field(default="", max_length=2000)
+    request_snippet: str = Field(default="", max_length=320)
+    feasibility_score: Optional[int] = None
     manual_edits_count: int = Field(default=0, ge=0)
     confirmed_count: int = Field(default=0, ge=0)
     unclear_count: int = Field(default=0, ge=0)
     missing_count: int = Field(default=0, ge=0)
+    model_version: str = Field(default="", max_length=128)
 
 
 class ExecutionPathOption(BaseModel):
@@ -292,6 +354,9 @@ class EstimatorSeed(BaseModel):
     hasAdminCms: bool
     hasSeoAnalytics: bool
     detectedReasons: list[str] = Field(default_factory=list)
+    mlPredictedHoursLow: Optional[int] = None
+    mlPredictedHoursHigh: Optional[int] = None
+    dependencyHours: int = 0
 
 
 class RecommendRequestPayload(BaseModel):
@@ -305,6 +370,11 @@ class RecommendRequestPayload(BaseModel):
     missing_count: int = 0
     confirmed_features: list[str] = Field(default_factory=list)
     allow_live_web: bool = False
+    feasibility_score: Optional[int] = None
+    ml_effort_low: Optional[int] = None
+    ml_effort_high: Optional[int] = None
+    ml_risk_buffer: Optional[int] = None
+    dependency_hours: int = 0
 
 
 class RecommendationPlanResponse(BaseModel):

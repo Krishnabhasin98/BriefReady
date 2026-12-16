@@ -5,11 +5,14 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from .combined_analyzer import merge_candidates
+from .dependency_graph import infer_dependency_insights
 from .dl_verifier import DLVerifierEngine
 from .domain_discovery import DomainDiscoveryEngine
 from .extractor import CandidateExtraction, extract_candidates
+from .feasibility_engine import evaluate_feasibility
 from .feedback_store import FeedbackStore
 from .schemas import (
+    AgileSprintItem,
     AnalysisCounts,
     AnnotatedSegment,
     BriefAnalysisResponse,
@@ -18,6 +21,8 @@ from .schemas import (
     ClarificationItem,
     ClientQuestion,
     EngineTrace,
+    FeasibilitySummary,
+    DependencyInsight,
     PillarScore,
     QuoteSpan,
     ReviewFinding,
@@ -186,18 +191,31 @@ class BriefReadyPipeline:
         # Merge client extractions + missing checks + domain candidates
         combined = merge_candidates(raw_candidates, domain_ctx, request_text)
 
-        # Engine C: PyTorch Basic DL Verifier Engine (MOST IMPORTANT ENGINE)
+        # Merge client extractions + missing checks + domain candidates + Dependency Knowledge Graph
+        combined = merge_candidates(raw_candidates, domain_ctx, request_text)
+        dependency_insights, dep_hours = infer_dependency_insights(request_text, user_specifications, combined)
+
+        # Engine C: PyTorch BriefVerifierNet + Quadra Semantic Trap Verifier
         t0 = time.perf_counter()
         findings: list[ReviewFinding] = []
         confidences: list[float] = []
         blocked_count = 0
+        semantic_traps_caught = 0
         id_map: dict[str, str] = {}
 
         for idx, cand in enumerate(combined, start=1):
-            final_status, conf, blocked = self.dl_verifier.verify_candidate(request_text, cand)
-            confidences.append(conf)
+            decision = self.dl_verifier.inspect_candidate(request_text, cand)
+            final_status, conf, blocked = decision["final"], decision["final_score"], decision["blocked"]
+            sem_tag = decision.get("semantic_tag", "QUOTE-VERIFIED")
+            if conf is not None:
+                confidences.append(conf)
             if blocked:
                 blocked_count += 1
+            if "TRAP" in sem_tag or sem_tag == "SEMANTIC-HEDGE":
+                semantic_traps_caught += 1
+            clar_text = cand.clarification_needed
+            if final_status == "unclear" and not clar_text:
+                clar_text = f'Client used an implicit phrase ("{cand.quote or cand.title}"); confirm exact v1 inclusion boundaries and billing before quoting.'
             fid = f"f-{idx}"
             id_map[cand.candidate_id] = fid
             span = QuoteSpan(start=cand.start, end=cand.end, quote=cand.quote) if (cand.start is not None and cand.end is not None and cand.quote is not None) else None
@@ -210,11 +228,13 @@ class BriefReadyPipeline:
                 quote=cand.quote,
                 span=span,
                 vagueTerms=cand.vague_terms,
-                clarificationNeeded=cand.clarification_needed,
+                clarificationNeeded=clar_text,
                 source="quoted",
                 briefFieldKey=cand.brief_field_key,  # type: ignore[arg-type]
                 verifierConfidence=conf,
-                verifierLabel=f"DL:{final_status.upper()} ({int(conf * 100)}%)",
+                verifierLabel=f"Rules:{sem_tag} | Model:{decision['raw'] or 'off'}",
+                modelPrediction=decision["raw"],
+                modelTopScore=decision["raw_score"],
             ))
 
         t_c = round((time.perf_counter() - t0) * 1000.0, 2)
@@ -222,14 +242,19 @@ class BriefReadyPipeline:
 
         trace_c = EngineTrace(
             engineId="engine_c_dl_verifier",
-            name="Engine C · PyTorch DL Verifier",
-            role="Verifies client quotes vs. internet suggestions & compiles Final Verdict",
+            name="Engine C · BriefQuadNet + Truth Gate" if self.dl_verifier.loaded else "Engine C · Rules only",
+            role="Verifies client quotes, detects semantic traps & blocks unquoted assumptions",
             status="verified",
             latencyMs=t_c,
-            summary=f"Verified {len(findings)} signals (avg confidence {avg_conf}%, blocked {blocked_count} unquoted guesses from Confirmed).",
+            summary=(
+                f"Verified {len(findings)} signals (mean conf {avg_conf}%, caught {semantic_traps_caught} trap/hedge signals, "
+                f"blocked {blocked_count} unsupported confirmations)."
+                if confidences
+                else f"Rule checks on {len(findings)} signals (Model offline)."
+            ),
             highlights=[
                 f"Confirmed: {sum(1 for f in findings if f.status == 'confirmed')}",
-                f"Unclear: {sum(1 for f in findings if f.status == 'unclear')}",
+                f"Unclear / Traps: {sum(1 for f in findings if f.status == 'unclear')}",
                 f"Missing / TBC: {sum(1 for f in findings if f.status == 'missing')}",
             ],
         )
@@ -268,6 +293,8 @@ class BriefReadyPipeline:
                 f.status = "confirmed"
                 f.source = "manual_clarification"
                 f.resolvedAnswer = ans
+                f.verifierConfidence = None
+                f.verifierLabel = "USER-VERIFIED"
                 f.summary = f"Clarified manually: {ans}"
                 f.clarificationNeeded = None
 
@@ -293,16 +320,59 @@ class BriefReadyPipeline:
         questions = self._build_questions(findings)
         annotated = self._build_annotated_segments(request_text, findings, vague_hits)
         clarity, readiness, pillars = self._compute_clarity(findings)
-        final_verdict = build_final_verdict(request_text, user_specifications, findings, domain_ctx)
+
+        # Engine D: Feasibility, Iron-Triangle Guard & ML Effort Predictor
+        ml_pred = self.dl_verifier.predict_project_intelligence(request_text)
+        feasibility_summary, trace_d = evaluate_feasibility(
+            request_text=request_text,
+            user_specifications=user_specifications,
+            findings=findings,
+            dependency_insights=dependency_insights,
+            dependency_hours=dep_hours,
+            ml_pred=ml_pred,
+        )
+
+        # Append top unstated dependency prerequisite questions cleanly
+        seen_q = {q.question.lower() for q in questions}
+        next_q_idx = len(questions) + 1
+        for dep in dependency_insights:
+            dq = dep.clarificationQuestion.strip()
+            if dq and dq.lower() not in seen_q:
+                seen_q.add(dq.lower())
+                questions.append(ClientQuestion(
+                    id=f"q-{next_q_idx}",
+                    priority="P2",
+                    priorityLabel="Important",
+                    question=dq,
+                    reason=f"Dependency Graph: {dep.sourceFeature} -> {dep.prerequisite} (+{dep.hiddenHours}h hidden scope)",
+                    triggeredByQuote=None,
+                    dimension="features",
+                    included=sum(1 for q in questions if q.included) < 6,
+                ))
+                next_q_idx += 1
+
+        agile_sprints = self._build_agile_sprints(findings, dependency_insights, feasibility_summary)
+        final_verdict = build_final_verdict(
+            request_text,
+            user_specifications,
+            findings,
+            domain_ctx,
+            feasibility_summary=feasibility_summary,
+            dependency_insights=dependency_insights,
+        )
         fb_stats = self.feedback_store.get_stats()
 
         verifier_sum = VerifierSummary(
-            modelName="BriefVerifierNet (PyTorch)",
+            modelName="Quadra BriefQuadNet (PyTorch + Rules)" if self.dl_verifier.loaded else "Rules only (no model)",
             validationAccuracy=round(self.dl_verifier.validation_accuracy * 100.0, 1),
             avgConfidence=avg_conf,
             verifiedConfirmed=sum(1 for f in findings if f.status == "confirmed" and not f.dismissed),
             flaggedUnclear=sum(1 for f in findings if f.status == "unclear" and not f.dismissed),
             blockedHallucinations=blocked_count,
+            scopeMacroF1=round(self.dl_verifier.scope_macro_f1 * 100.0, 1),
+            feasibilityAccuracy=round(self.dl_verifier.feasibility_accuracy * 100.0, 1),
+            effortMaeHours=round(self.dl_verifier.effort_mae_hours, 2),
+            semanticTrapsCaught=semantic_traps_caught,
         )
 
         return BriefAnalysisResponse(
@@ -325,12 +395,63 @@ class BriefReadyPipeline:
                 missing=sum(1 for f in findings if f.status == "missing" and not f.dismissed),
                 vagueTerms=sum(1 for f in findings if f.status == "unclear" and not f.dismissed and len(f.vagueTerms) > 0),
             ),
-            engineTraces=[trace_a, trace_b, trace_c],
+            engineTraces=[trace_a, trace_b, trace_c, trace_d],
             domainContext=domain_ctx,
             verifierSummary=verifier_sum,
             finalVerdict=final_verdict,
             feedbackStats=fb_stats,
+            dependencyInsights=dependency_insights,
+            feasibilitySummary=feasibility_summary,
+            agileSprints=agile_sprints,
         )
+
+    def _build_agile_sprints(
+        self,
+        findings: list[ReviewFinding],
+        deps: list[DependencyInsight],
+        feas: FeasibilitySummary,
+    ) -> list[AgileSprintItem]:
+        conf_feats = [f.title.replace("Feature: ", "").replace("Requested item: ", "") for f in findings if f.status == "confirmed" and f.dimension == "features" and not f.dismissed]
+        unclear_titles = [f.quote or f.title for f in findings if f.status == "unclear" and not f.dismissed]
+        dep_names = [d.prerequisite for d in deps[:3]]
+        return [
+            AgileSprintItem(
+                sprint="Sprint 0 · Discovery & Scope Lock (Days 1–3)",
+                goal="Resolve all P1 blockers and eliminate ambiguity before engineering starts.",
+                deliverables=[
+                    f"Written answers to P1 questions ({', '.join(unclear_titles[:2]) or 'open scope items'})",
+                    "Signed Confirmed vs. Excluded Deliverables Ledger",
+                    "API keys, merchant KYC, and brand assets collected from client",
+                ],
+                definitionOfDone="100% P1 questions answered in writing; TBC buffer agreed.",
+                riskGate=f"Engine D Feasibility: {feas.score}/100 ({feas.riskTier})",
+            ),
+            AgileSprintItem(
+                sprint="Sprint 1 · Architecture, Schema & Prototype (Week 1)",
+                goal="Validate visual direction and system contracts early with zero rework.",
+                deliverables=[
+                    "Clickable Figma / Staging UI prototype",
+                    "Data schema, API contract & Auth/Role boundaries",
+                    "Component sign-off replacing vague styling adjectives",
+                ],
+                definitionOfDone="Client approves clickable wireframe + responsiveness on desktop/mobile.",
+                riskGate="Zero unapproved visual assumptions carried into Sprint 2.",
+            ),
+            AgileSprintItem(
+                sprint="Sprint 2 · Core Confirmed Feature Build (Week 2)",
+                goal="Ship confirmed v1 workflows cleanly within ML effort forecast.",
+                deliverables=conf_feats[:3] or ["Confirmed core user workflows & landing pages", "Form/action state & error handling"],
+                definitionOfDone="All confirmed features pass automated Vitest/Pytest + staging walkthrough.",
+                riskGate=f"ML Effort Track: {feas.mlEffortHoursLow}–{feas.mlEffortHoursHigh} hrs",
+            ),
+            AgileSprintItem(
+                sprint="Sprint 3 · Prerequisite Hardenings, UAT & Launch (Week 3–4)",
+                goal="Harden hidden dependency edges and execute formal client UAT.",
+                deliverables=dep_names or ["Staging security, webhooks & backup verification", "Client UAT checklist sign-off", "Production DNS & rollout"],
+                definitionOfDone="Zero P1 bugs open; written UAT sign-off & handover doc complete.",
+                riskGate="Protected by change-request clause for out-of-scope additions.",
+            ),
+        ]
 
     def _compile_brief_and_checklist(
         self,

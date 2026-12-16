@@ -1,0 +1,277 @@
+--- a/.gitignore
++++ b/.gitignore
+@@ -53,3 +53,6 @@
+ # model weights (rebuild with python -m backend.train_models)
+ *.pt
+ *.pth
++
++# Phase 7 private local corrections and model registry
++.learning/
+--- a/backend/dl_verifier.py
++++ b/backend/dl_verifier.py
+@@ -1,6 +1,7 @@
+ from __future__ import annotations
+ 
+ import hashlib
++import logging
+ import json
+ import re
+ from pathlib import Path
+@@ -131,22 +132,37 @@
+ 
+ 
+ class DLVerifierEngine:
+-    def __init__(self) -> None:
++    def __init__(self, folder=None) -> None:
++        from .learning import HOME
++        pointer = HOME / "active"
++        if folder is None and pointer.exists():
++            key = pointer.read_text().strip()
++            if re.fullmatch(r"[0-9a-f]{32}", key):
++                folder = HOME / "models" / key
++        self.version = "rules-only"
+         self.model = BriefVerifierNet()
+         self.validation_accuracy = 0.0
+         self.loaded = False
+-        self._load_if_available()
++        if folder is not None:
++            try:
++                self._load_if_available(folder / MODEL_PATH.name, folder / METRICS_PATH.name)
++            except (OSError, ValueError, TypeError, AttributeError, KeyError, RuntimeError):
++                logging.getLogger(__name__).warning("Cannot read selected model. Using baseline.")
++                self.loaded = False
++        if not self.loaded:
++            self._load_if_available(MODEL_PATH, METRICS_PATH)
+ 
+-    def _load_if_available(self) -> None:
+-        if not (MODEL_PATH.exists() and METRICS_PATH.exists()):
++    def _load_if_available(self, weights, metrics) -> None:
++        if not (weights.exists() and metrics.exists()):
+             return
+-        meta = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
++        meta = json.loads(metrics.read_text(encoding="utf-8"))
+         if (meta.get("feature_version") != FEATURE_VERSION or
+-                meta.get("weights_sha256") != hashlib.sha256(MODEL_PATH.read_bytes()).hexdigest()):
++                meta.get("weights_sha256") != hashlib.sha256(weights.read_bytes()).hexdigest()):
+             return
+-        state = torch.load(MODEL_PATH, map_location="cpu", weights_only=True)
++        state = torch.load(weights, map_location="cpu", weights_only=True)
+         self.model.load_state_dict(state)
+         self.model.eval()
++        self.version = meta["weights_sha256"]
+         self.loaded = True
+         self.validation_accuracy = float(meta["val_accuracy"])
+ 
+--- a/backend/main.py
++++ b/backend/main.py
+@@ -5,7 +5,8 @@
+ from typing import Optional
+ 
+ from dotenv import load_dotenv
+-from fastapi import FastAPI
++from fastapi import FastAPI, HTTPException
++from .learning import Correction, analysis_id, submit
+ from fastapi.middleware.cors import CORSMiddleware
+ from fastapi.responses import Response
+ 
+@@ -62,6 +63,7 @@
+     p = get_pipeline()
+     return {
+         "status": "ok",
++        "model_version": p.dl_verifier.version,
+         "dl_verifier_loaded": p.dl_verifier.loaded,
+         "dl_validation_accuracy": round(p.dl_verifier.validation_accuracy * 100.0, 1),
+         "adaption_web_configured": bool(os.getenv("ADAPTION_WEB_API_KEY") or os.getenv("TINYFISH_API_KEY")),
+@@ -72,18 +74,21 @@
+ @app.post("/api/analyze", response_model=BriefAnalysisResponse)
+ def analyze_request(payload: AnalyzeRequestPayload) -> BriefAnalysisResponse:
+     p = get_pipeline()
+-    return p.analyze(
++    result = p.analyze(
+         request_text=payload.request_text,
+         user_specifications=payload.user_specifications,
+         reference_url=payload.reference_url,
+         allow_adaption_web=payload.allow_adaption_web,
+     )
++    if p.dl_verifier.loaded:
++        result.analysisId = analysis_id(result.originalRequest, p.dl_verifier.version)
++    return result
+ 
+ 
+ @app.post("/api/reanalyze", response_model=BriefAnalysisResponse)
+ def reanalyze_request(payload: ReanalyzeRequestPayload) -> BriefAnalysisResponse:
+     p = get_pipeline()
+-    return p.analyze(
++    result = p.analyze(
+         request_text=payload.original_request,
+         user_specifications=payload.user_specifications,
+         reference_url=payload.reference_url,
+@@ -92,6 +97,9 @@
+         clarifications=payload.clarifications,
+         dismissed_ids=payload.dismissed_ids,
+     )
++    if p.dl_verifier.loaded:
++        result.analysisId = analysis_id(result.originalRequest, p.dl_verifier.version)
++    return result
+ 
+ 
+ @app.post("/api/report/pdf")
+@@ -108,6 +116,14 @@
+ def submit_feedback(payload: FeedbackPayload) -> FeedbackStats:
+     p = get_pipeline()
+     return p.feedback_store.log_feedback(payload)
++
++
++@app.post("/api/feedback/corrections")
++def add_correction(payload: Correction):
++    try:
++        return submit(get_pipeline(), payload)
++    except ValueError as exc:
++        raise HTTPException(status_code=422, detail=str(exc)) from exc
+ 
+ 
+ @app.get("/api/feedback/stats", response_model=FeedbackStats)
+--- a/backend/schemas.py
++++ b/backend/schemas.py
+@@ -206,6 +206,7 @@
+ 
+ 
+ class BriefAnalysisResponse(BaseModel):
++    analysisId: Optional[str] = None
+     originalRequest: str
+     userSpecifications: str = ""
+     analyzedAt: str
+--- a/backend/train_models.py
++++ b/backend/train_models.py
+@@ -55,20 +55,23 @@
+     return np.stack(rows), np.asarray(labels, dtype=np.int64), groups
+ 
+ 
+-def train_dl_verifier(epochs: int = 10, seed: int = 42) -> dict:
++def train_dl_verifier(epochs: int = 10, seed: int = 42, *, corrections=(), output=None) -> dict:
+     random.seed(seed)
+     np.random.seed(seed)
+     torch.manual_seed(seed)
+ 
+     data = records() + list(reviewed())
+-    X, y, groups = build_training_pairs(data)
+-    unique_groups = sorted(set(groups))
++    unique_groups = sorted({group(r) for r in data})
+     rng = random.Random(seed)
+     train_groups = set()
+     for prefix in sorted({g.rsplit("-", 1)[0] for g in unique_groups}):
+         block = [g for g in unique_groups if g.rsplit("-", 1)[0] == prefix]
+         rng.shuffle(block)
+         train_groups.update(block[:int(len(block)*0.8)])
++    # Preserve the exact base split. Reviewed additions belong only to training.
++    train_groups.update(group(r) for r in corrections)
++    data.extend(corrections)
++    X, y, groups = build_training_pairs(data)
+     train_mask = np.array([g in train_groups for g in groups])
+     val_mask = ~train_mask
+ 
+@@ -118,12 +121,14 @@
+         f1s.append(f1)
+     macro_f1 = float(sum(f1s) / 3.0)
+ 
+-    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
+-    torch.save(model.state_dict(), MODEL_PATH)
++    output = output or ARTIFACTS_DIR
++    weights_path = output / MODEL_PATH.name
++    output.mkdir(parents=True, exist_ok=True)
++    torch.save(model.state_dict(), weights_path)
+ 
+     metrics = {
+         "feature_version": FEATURE_VERSION,
+-        "weights_sha256": hashlib.sha256(MODEL_PATH.read_bytes()).hexdigest(),
++        "weights_sha256": hashlib.sha256(weights_path.read_bytes()).hexdigest(),
+         "dataset_sha256": hashlib.sha256(DATASET_PATH.read_bytes()).hexdigest(),
+         "seed": seed,
+         "train_groups": sorted(train_groups),
+@@ -139,7 +144,7 @@
+         "val_macro_f1": round(macro_f1, 4),
+         "epochs": epochs,
+     }
+-    METRICS_PATH.write_text(json.dumps(metrics, indent=2), encoding="utf-8")
++    (output / METRICS_PATH.name).write_text(json.dumps(metrics, indent=2), encoding="utf-8")
+     return metrics
+ 
+ 
+--- a/src/components/workspace/VerdictActions.tsx
++++ b/src/components/workspace/VerdictActions.tsx
+@@ -1,6 +1,7 @@
+ "use client";
+ 
+ import { useState } from "react";
++import { CorrectionForm } from "./CorrectionForm";
+ import type { Insights } from "@/lib/adapter";
+ import { fromServerAnalysis } from "@/lib/api";
+ import { buildReportMarkdown } from "@/lib/report";
+@@ -182,6 +183,9 @@
+         {!online && <p className={v.hint}>Feedback is stored by the Python server, which is offline.</p>}
+       </section>
+ 
++      {online && ins.engine === "server" && ins.analysis.analysisId && (
++        <CorrectionForm key={ins.analysis.analyzedAt} analysis={ins.analysis} />
++      )}
+       <p className={v.message} role="status">
+         {message}
+       </p>
+--- a/src/components/workspace/verdict.module.css
++++ b/src/components/workspace/verdict.module.css
+@@ -389,3 +389,17 @@
+   font-size: 14px;
+   color: var(--ink-2);
+ }
++
++.correction {
++  display: grid;
++  gap: 14px;
++  min-width: 0;
++  margin: 16px 0 0;
++  border: 0;
++  padding: 0;
++  font-size: 14px;
++}
++.correction label { min-width: 0; }
++.correction button { justify-self: start; }
++.permission { display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
++.change { margin: 0; overflow-wrap: anywhere; line-height: 1.6; }
+--- a/src/engine/types.ts
++++ b/src/engine/types.ts
+@@ -199,6 +199,7 @@
+ }
+ 
+ export interface BriefAnalysis {
++  analysisId?: string | null;
+   originalRequest: string;
+   userSpecifications?: string;
+   analyzedAt: string;
+--- a/src/lib/server.ts
++++ b/src/lib/server.ts
+@@ -269,3 +269,25 @@
+     return null;
+   }
+ }
++
++export async function sendCorrection(input: {
++  request: string;
++  analysis_id: string;
++  finding_id: string;
++  quote: string;
++  corrected: "confirmed" | "unclear";
++  reason: string;
++  consent: boolean;
++}): Promise<{ ok: boolean; message: string }> {
++  try {
++    const response = await request("/api/feedback/corrections", json(input), ANALYSE_TIMEOUT_MS);
++    const result = await response.json();
++    if (response.ok && typeof result.accepted === "boolean") {
++      return { ok: true, message: result.accepted
++        ? "Correction queued for review. Your current brief stays unchanged."
++        : "This correction has already been received." };
++    }
++    if (typeof result.detail === "string") return { ok: false, message: result.detail };
++  } catch { /* Preserve the form for a retry. */ }
++  return { ok: false, message: "Could not save the correction. Check the server and try again." };
++}

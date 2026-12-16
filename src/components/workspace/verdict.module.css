@@ -389,3 +389,252 @@
   font-size: 14px;
   color: var(--ink-2);
 }
+
+.correction {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  margin: 16px 0 0;
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+}
+.correction label { min-width: 0; }
+.correction button { justify-self: start; }
+.permission { display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
+.change { margin: 0; overflow-wrap: anywhere; line-height: 1.6; }
+
+/* ---------- Quadra Dual Score, Engine D, Graph, Sprints & CSV Mining ---------- */
+.dualScoreRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin: 8px 0 14px;
+}
+
+.feasBadge {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  font-size: 12.5px;
+}
+
+.feasBadge[data-tier="Conflict Trap"],
+.feasBadge[data-tier="Unrealistic"] {
+  border-color: var(--missing);
+  background: var(--missing-wash);
+}
+
+.feasBadge[data-tier="Stretched"] {
+  border-color: var(--unclear);
+  background: var(--unclear-wash);
+}
+
+.feasBadge[data-tier="Feasible"] {
+  border-color: var(--confirmed);
+  background: var(--confirmed-wash);
+}
+
+.feasNum {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.feasLabel {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.feasHours {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.conflictList {
+  display: grid;
+  gap: 10px;
+}
+
+.conflictCard {
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--unclear);
+  border-radius: var(--radius);
+  background: var(--surface);
+  animation: brFadeSlideUp 0.4s ease both;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.conflictCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 48, 73, 0.06);
+}
+
+.conflictCard[data-severity="critical"] {
+  border-left-color: var(--crimson);
+}
+
+.conflictTop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.conflictTag {
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.conflictDetail {
+  margin: 0 0 4px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.conflictMitigation {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tradeList {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  display: grid;
+  gap: 4px;
+}
+
+.depGrid,
+.sprintGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.depCard,
+.sprintCard {
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  animation: brFadeSlideUp 0.45s ease both;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.depCard:hover,
+.sprintCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--ink-3);
+}
+
+.depTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.depEdge {
+  color: var(--ink);
+}
+
+.depMeta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--crimson);
+  white-space: nowrap;
+}
+
+.depRationale {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.depQ,
+.sprintDod {
+  margin: 0 0 4px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.sprintCard h4 {
+  margin: 4px 0 8px;
+  font-size: 14.5px;
+}
+
+.sprintCard ul {
+  margin: 0 0 8px;
+  padding-left: 16px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.miningCard {
+  padding: 14px 16px;
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--confirmed);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.miningHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.miningHead h4 {
+  margin: 6px 0 0;
+  font-size: 15px;
+}
+
+.miningStats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.miningStats > div {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.miningStats span {
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+.miningStats b {
+  font-size: 13.5px;
+  color: var(--ink);
+}

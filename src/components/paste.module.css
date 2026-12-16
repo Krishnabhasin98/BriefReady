@@ -225,6 +225,52 @@
   margin-top: 32px;
 }
 
+.presetBand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  animation: brFadeSlideUp 0.45s ease both;
+}
+
+.presetKicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--crimson);
+  margin-right: 4px;
+}
+
+.presetChip {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  font-size: 12.2px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.presetChip:hover {
+  transform: translateY(-1px);
+  border-color: var(--ink);
+  background: var(--paper-hover);
+}
+
+.presetChip[data-active] {
+  border-color: var(--crimson);
+  background: rgba(193, 18, 31, 0.1);
+  color: var(--crimson);
+  font-weight: 600;
+}
+
 .actions :global(.btn-primary) {
   min-height: 48px;
   padding: 0 24px;
@@ -405,7 +451,7 @@
 
 .tripleGrid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -414,6 +460,14 @@
   border: 1px solid var(--rule);
   border-radius: var(--radius);
   background: var(--paper);
+  animation: brFadeSlideUp 0.45s ease both;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.engineCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--ink-3);
+  box-shadow: 0 6px 16px rgba(0, 48, 73, 0.06);
 }
 
 .engineTopRow {

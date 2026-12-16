@@ -177,13 +177,14 @@ describe("copy formats", () => {
     expect(text.split("\n")[2]).toMatch(/^1\. Does the site need to be live/);
   });
 
-  it("builds a client PDF blob with Triple Verification Engine, Adaption AI, and WeCode Coders branding", async () => {
+  it("builds a client PDF blob with Quadra Power Engine, Adaption AI, Inkloom AI, and WeCode Coders branding", async () => {
     const blob = buildClientPdfBlob(cafe());
     expect(blob.type).toBe("application/pdf");
     const raw = await blob.text();
     expect(raw.startsWith("%PDF-1.4")).toBe(true);
-    expect(raw).toContain("Triple Verification Engine");
+    expect(raw).toContain("Quadra Power Engine");
     expect(raw).toContain("Adaption AI");
+    expect(raw).toContain("Inkloom AI");
     expect(raw).toContain("WeCode Coders");
     expect(raw).toContain("Made by CodeArceus");
     expect(raw).toContain("%%EOF");

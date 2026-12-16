@@ -1,0 +1,306 @@
+--- a/backend/artifacts/dl_metrics.json
++++ b/backend/artifacts/dl_metrics.json
+@@ -1,39 +1,140 @@
+ {
+-  "feature_version": "text-v2",
+-  "weights_sha256": "d2c60f5e26934dcba7ec7030f50b777c4a2f1101f3220b8cd921e3f1902ec9cf",
++  "feature_version": "text-v3",
++  "weights_sha256": "68d1a7715549d348e31cefa784e1dc97ad79d1b9dca4eb4ff4ef3c1296d13bc4",
+   "dataset_sha256": "5873bb32028b3329e8eb8817a3cbe7b3d9bd22f6c30c54ef79c818df0e52988b",
+   "seed": 42,
+   "train_groups": [
++    "S-Con-02",
++    "S-Con-03",
++    "S-Con-05",
++    "S-Con-06",
++    "S-Con-07",
++    "S-Con-10",
++    "S-Con-11",
++    "S-Con-12",
++    "S-Con-13",
++    "S-Con-14",
++    "S-Con-15",
++    "S-Con-16",
++    "S-Con-17",
++    "S-Con-18",
++    "S-Con-19",
++    "S-Con-20",
++    "S-Des-01",
++    "S-Des-02",
++    "S-Des-03",
++    "S-Des-04",
++    "S-Des-05",
++    "S-Des-06",
++    "S-Des-08",
++    "S-Des-09",
++    "S-Des-10",
++    "S-Des-11",
++    "S-Des-12",
++    "S-Des-13",
++    "S-Des-15",
++    "S-Des-16",
++    "S-Des-17",
++    "S-Des-19",
++    "S-Mob-01",
++    "S-Mob-02",
++    "S-Mob-03",
++    "S-Mob-05",
++    "S-Mob-06",
++    "S-Mob-07",
++    "S-Mob-08",
++    "S-Mob-10",
++    "S-Mob-11",
++    "S-Mob-13",
++    "S-Mob-14",
++    "S-Mob-15",
++    "S-Mob-16",
++    "S-Mob-17",
++    "S-Mob-18",
++    "S-Mob-20",
++    "S-Oth-01",
++    "S-Oth-04",
++    "S-Oth-05",
++    "S-Oth-06",
++    "S-Oth-07",
++    "S-Oth-09",
++    "S-Oth-11",
++    "S-Oth-12",
++    "S-Oth-13",
++    "S-Oth-14",
++    "S-Oth-15",
++    "S-Oth-16",
++    "S-Oth-17",
++    "S-Oth-18",
++    "S-Oth-19",
++    "S-Oth-20",
++    "S-Web-01",
++    "S-Web-02",
++    "S-Web-03",
++    "S-Web-04",
++    "S-Web-05",
++    "S-Web-07",
++    "S-Web-09",
++    "S-Web-10",
++    "S-Web-11",
++    "S-Web-12",
++    "S-Web-13",
++    "S-Web-14",
++    "S-Web-15",
++    "S-Web-16",
++    "S-Web-17",
++    "S-Web-19",
++    "br-001",
+     "br-002",
+     "br-003",
++    "br-004",
+     "br-005",
+     "br-006",
+-    "br-007",
++    "br-008",
++    "br-009",
+     "br-010",
+-    "br-011",
+     "br-012",
+     "br-013",
+     "br-014",
+     "br-015",
+     "br-016",
+     "br-017",
+-    "br-018",
++    "br-018"
++  ],
++  "validation_groups": [
++    "S-Con-01",
++    "S-Con-04",
++    "S-Con-08",
++    "S-Con-09",
++    "S-Des-07",
++    "S-Des-14",
++    "S-Des-18",
++    "S-Des-20",
++    "S-Mob-04",
++    "S-Mob-09",
++    "S-Mob-12",
++    "S-Mob-19",
++    "S-Oth-02",
++    "S-Oth-03",
++    "S-Oth-08",
++    "S-Oth-10",
++    "S-Web-06",
++    "S-Web-08",
++    "S-Web-18",
++    "S-Web-20",
++    "br-007",
++    "br-011",
+     "br-019",
+     "br-020"
+   ],
+-  "validation_groups": [
+-    "br-001",
+-    "br-004",
+-    "br-008",
+-    "br-009"
+-  ],
+   "model": "BriefVerifierNet (PyTorch MLP + LayerNorm)",
+-  "train_samples": 153,
+-  "val_samples": 39,
+-  "train_requests": 16,
+-  "val_requests": 4,
++  "train_samples": 12156,
++  "val_samples": 3036,
++  "development_sha256": "f28fa0fd86ac43b73287b381a853de7cecb75545ff0688704dcaa49fb443d334",
++  "train_requests": 4016,
++  "val_requests": 1004,
+   "train_accuracy": 1.0,
+-  "val_accuracy": 1.0,
+-  "val_macro_f1": 1.0,
+-  "epochs": 45
++  "val_accuracy": 0.9993,
++  "val_macro_f1": 0.9993,
++  "epochs": 10
+ }
+\ No newline at end of file
+--- a/backend/dl_verifier.py
++++ b/backend/dl_verifier.py
+@@ -10,6 +10,7 @@
+ import torch
+ import torch.nn as nn
+ 
++from .scope_signals import HEDGE, SUBJECTIVE, conflict
+ from .extractor import CandidateExtraction, HEDGE_CUE_RE, NEGATION_CUE_RE, VAGUE_RULES
+ 
+ ROOT_DIR = Path(__file__).resolve().parent.parent
+@@ -85,7 +86,7 @@
+     return np.concatenate([u, v, diff, prod, struct], axis=0)
+ 
+ 
+-FEATURE_VERSION = "text-v2"
++FEATURE_VERSION = "text-v3"
+ 
+ 
+ def observed_features(request: str, quote: str | None, candidate: str) -> np.ndarray:
+@@ -93,10 +94,10 @@
+     text = quote or re.sub(r"^Missing:\s*", "", candidate, flags=re.I)
+     return encode_pair_features(
+         request, text, quote,
+-        any(rule[1].search(text) for rule in VAGUE_RULES),
+-        bool(HEDGE_CUE_RE.search(text)),
++        bool(SUBJECTIVE.search(text)) or any(rule[1].search(text) for rule in VAGUE_RULES),
++        bool(HEDGE_CUE_RE.search(text) or HEDGE.search(text)),
+         bool(NEGATION_CUE_RE.search(text)),
+-        False,  # reserved slot to preserve input dimensions
++        bool(conflict(text)),
+         bool(re.search(r"\d|[$₹€£]", text)),
+     )
+ 
+--- a/backend/extractor.py
++++ b/backend/extractor.py
+@@ -223,7 +223,7 @@
+     # Also check trailing "maybe" / "if possible" right after the match within the same short sub-clause
+     after = clause_text[match_idx : match_idx + 40]
+     trailing = re.search(r"^\s*[^,.;\n]{0,25}\b(maybe|if possible)\b", after, re.I)
+-    if trailing:
++    if trailing and not re.search(r"\b(?:and|but|with|plus)\b", trailing.group(0), re.I):
+         return True, trailing.group(1)
+     return False, None
+ 
+@@ -441,15 +441,18 @@
+             hedged, cue = is_hedged_in_clause(cl.text, lidx) if cl else (False, None)
+             mq = fm.group(0)
+             if neg:
++                before=original_request[cl.start:s] if cl else ""
++                neg_cues=list(NEGATION_CUE_RE.finditer(before))
++                ex_start=cl.start+neg_cues[-1].start() if cl and neg_cues else s
+                 candidates.append(CandidateExtraction(
+                     candidate_id=next_cid("cand"),
+                     dimension="features",
+                     brief_field_key="features",
+                     title=f"Explicit exclusion: {label}",
+                     summary=f'Client explicitly excluded "{label}" from scope.',
+-                    quote=cl.text if cl else mq,
+-                    start=cl.start if cl else s,
+-                    end=cl.end if cl else e,
++                    quote=original_request[ex_start:e],
++                    start=ex_start,
++                    end=e,
+                     vague_terms=[],
+                     clarification_needed=None,
+                     source_origin="client",
+@@ -820,4 +823,6 @@
+             proposed_status="confirmed",
+         ))
+ 
++    from .scope_review import refine
++    refine(original_request, clauses, candidates, vague_hits, CandidateExtraction, next_cid)
+     return candidates, vague_hits
+--- a/backend/train_models.py
++++ b/backend/train_models.py
+@@ -12,6 +12,7 @@
+ import torch.nn as nn
+ from torch.utils.data import DataLoader, TensorDataset
+ 
++from .development import PATH, reviewed
+ from .dl_verifier import (
+     ARTIFACTS_DIR,
+     INPUT_DIM,
+@@ -34,10 +35,10 @@
+     return str(rec.get("family_id") or rec["id"])
+ 
+ 
+-def build_training_pairs():
++def build_training_pairs(data=None):
+     rows, labels, groups = [], [], []
+     seen = {}
+-    for rec in records():
++    for rec in records() if data is None else data:
+         req, gid = rec["original_request"], group(rec)
+         key = re.sub(r"\W+", "", req.casefold())
+         if seen.setdefault(key, gid) != gid:
+@@ -54,18 +55,20 @@
+     return np.stack(rows), np.asarray(labels, dtype=np.int64), groups
+ 
+ 
+-def train_dl_verifier(epochs: int = 45, seed: int = 42) -> dict:
++def train_dl_verifier(epochs: int = 10, seed: int = 42) -> dict:
+     random.seed(seed)
+     np.random.seed(seed)
+     torch.manual_seed(seed)
+ 
+-    X, y, groups = build_training_pairs()
++    data = records() + list(reviewed())
++    X, y, groups = build_training_pairs(data)
+     unique_groups = sorted(set(groups))
+     rng = random.Random(seed)
+-    rng.shuffle(unique_groups)
+-
+-    split_idx = max(1, int(len(unique_groups) * 0.8))
+-    train_groups = set(unique_groups[:split_idx])
++    train_groups = set()
++    for prefix in sorted({g.rsplit("-", 1)[0] for g in unique_groups}):
++        block = [g for g in unique_groups if g.rsplit("-", 1)[0] == prefix]
++        rng.shuffle(block)
++        train_groups.update(block[:int(len(block)*0.8)])
+     train_mask = np.array([g in train_groups for g in groups])
+     val_mask = ~train_mask
+ 
+@@ -82,7 +85,7 @@
+ 
+     loader = DataLoader(
+         TensorDataset(torch.from_numpy(X_train), torch.from_numpy(y_train)),
+-        batch_size=32,
++        batch_size=128,
+         shuffle=True,
+     )
+ 
+@@ -128,8 +131,9 @@
+         "model": "BriefVerifierNet (PyTorch MLP + LayerNorm)",
+         "train_samples": int(len(y_train)),
+         "val_samples": int(len(y_val)),
+-        "train_requests": len(train_groups),
+-        "val_requests": len(unique_groups) - len(train_groups),
++        "development_sha256": hashlib.sha256(PATH.read_bytes()).hexdigest(),
++        "train_requests": sum(group(r) in train_groups for r in data),
++        "val_requests": sum(group(r) not in train_groups for r in data),
+         "train_accuracy": round(train_acc, 4),
+         "val_accuracy": round(val_acc, 4),
+         "val_macro_f1": round(macro_f1, 4),

@@ -1,0 +1,1001 @@
+﻿username,persona,category,tasks,sessions,unique_briefs,mean_automated_rating
+sim_0001,Freelancer,Website,14,5,14,3.4286
+sim_0002,Freelancer,Website,9,4,9,3.7778
+sim_0003,Freelancer,Website,16,8,16,3.9375
+sim_0004,Freelancer,Website,3,1,3,4.0
+sim_0005,Business owner,Website,10,4,9,3.6
+sim_0006,Student founder,Website,6,3,6,4.0
+sim_0007,Business owner,Website,11,6,11,3.4545
+sim_0008,Business owner,Website,18,7,18,3.5
+sim_0009,Agency lead,Website,9,3,9,3.2222
+sim_0010,Project manager,Website,8,2,8,3.25
+sim_0011,Freelancer,Website,16,5,16,3.875
+sim_0012,Student founder,Website,11,4,11,3.4545
+sim_0013,Project manager,Website,8,3,8,3.75
+sim_0014,Agency lead,Website,2,1,2,3.5
+sim_0015,Project manager,Website,3,1,3,3.0
+sim_0016,Freelancer,Website,3,1,3,3.3333
+sim_0017,Project manager,Website,10,6,10,3.7
+sim_0018,Business owner,Website,12,4,12,3.5
+sim_0019,Project manager,Website,5,2,5,3.6
+sim_0020,Student founder,Website,10,4,10,3.6
+sim_0021,Project manager,Website,5,1,5,3.6
+sim_0022,Freelancer,Website,18,5,18,3.6667
+sim_0023,Agency lead,Website,11,4,11,3.6364
+sim_0024,Business owner,Website,6,3,6,4.5
+sim_0025,Project manager,Website,11,4,11,3.5455
+sim_0026,Business owner,Website,17,5,17,3.3529
+sim_0027,Student founder,Website,18,6,18,3.7222
+sim_0028,Project manager,Website,3,2,3,3.3333
+sim_0029,Agency lead,Website,9,3,9,4.1111
+sim_0030,Agency lead,Website,16,6,16,3.9375
+sim_0031,Student founder,Website,2,1,2,3.5
+sim_0032,Freelancer,Website,9,5,9,3.5556
+sim_0033,Student founder,Website,15,4,15,3.6
+sim_0034,Student founder,Website,2,2,2,3.5
+sim_0035,Business owner,Website,10,4,10,3.8
+sim_0036,Agency lead,Website,4,2,4,3.75
+sim_0037,Student founder,Website,5,2,5,3.2
+sim_0038,Project manager,Website,18,7,18,3.5
+sim_0039,Agency lead,Website,14,5,14,3.7857
+sim_0040,Freelancer,Website,10,3,10,3.7
+sim_0041,Agency lead,Website,9,3,9,3.3333
+sim_0042,Project manager,Website,6,3,6,3.6667
+sim_0043,Agency lead,Website,7,3,7,3.8571
+sim_0044,Business owner,Website,11,4,11,3.8182
+sim_0045,Business owner,Website,12,4,12,3.5833
+sim_0046,Freelancer,Website,9,5,9,3.7778
+sim_0047,Agency lead,Website,11,4,11,4.0
+sim_0048,Business owner,Website,2,1,2,3.0
+sim_0049,Agency lead,Website,4,1,4,4.0
+sim_0050,Student founder,Website,3,1,3,4.6667
+sim_0051,Student founder,Website,7,3,7,3.8571
+sim_0052,Project manager,Website,13,6,13,3.4615
+sim_0053,Freelancer,Website,6,2,6,3.5
+sim_0054,Project manager,Website,10,5,10,3.4
+sim_0055,Agency lead,Website,14,4,14,3.6429
+sim_0056,Business owner,Website,12,5,12,3.6667
+sim_0057,Freelancer,Website,18,4,18,3.5556
+sim_0058,Agency lead,Website,2,1,2,4.0
+sim_0059,Freelancer,Website,10,3,10,3.7
+sim_0060,Agency lead,Website,2,1,2,3.5
+sim_0061,Project manager,Website,4,1,4,3.5
+sim_0062,Freelancer,Website,16,5,16,3.6875
+sim_0063,Freelancer,Website,10,3,10,3.7
+sim_0064,Freelancer,Website,8,3,8,3.5
+sim_0065,Student founder,Website,6,2,6,3.5
+sim_0066,Agency lead,Website,4,2,4,4.25
+sim_0067,Student founder,Website,8,3,8,3.5
+sim_0068,Freelancer,Website,2,1,2,4.0
+sim_0069,Agency lead,Website,8,3,8,3.625
+sim_0070,Agency lead,Website,11,5,11,3.9091
+sim_0071,Agency lead,Website,12,5,12,3.5
+sim_0072,Student founder,Website,11,5,11,3.9091
+sim_0073,Student founder,Website,9,3,9,3.8889
+sim_0074,Freelancer,Website,18,6,18,3.7222
+sim_0075,Agency lead,Website,3,3,3,4.0
+sim_0076,Project manager,Website,10,4,10,3.7
+sim_0077,Agency lead,Website,17,7,17,4.0
+sim_0078,Project manager,Website,18,6,18,3.6667
+sim_0079,Project manager,Website,9,4,9,3.5556
+sim_0080,Business owner,Website,2,1,2,3.5
+sim_0081,Project manager,Website,9,3,9,3.4444
+sim_0082,Agency lead,Website,12,5,12,3.6667
+sim_0083,Business owner,Website,6,3,6,3.5
+sim_0084,Project manager,Website,7,2,7,3.7143
+sim_0085,Business owner,Website,9,3,9,3.7778
+sim_0086,Student founder,Website,14,3,14,3.7143
+sim_0087,Student founder,Website,13,5,13,3.7692
+sim_0088,Project manager,Website,17,5,17,3.7647
+sim_0089,Freelancer,Website,2,2,2,3.5
+sim_0090,Agency lead,Website,9,4,9,3.4444
+sim_0091,Freelancer,Website,17,5,17,3.8235
+sim_0092,Agency lead,Website,18,5,18,3.7778
+sim_0093,Student founder,Website,2,1,2,4.5
+sim_0094,Business owner,Website,17,5,17,3.5882
+sim_0095,Student founder,Website,18,7,18,3.7222
+sim_0096,Agency lead,Website,12,5,12,3.5
+sim_0097,Project manager,Website,17,7,17,3.4118
+sim_0098,Student founder,Website,4,2,4,3.75
+sim_0099,Freelancer,Website,11,5,11,3.3636
+sim_0100,Agency lead,Website,14,4,14,3.6429
+sim_0101,Project manager,Website,6,3,6,4.3333
+sim_0102,Project manager,Website,6,2,6,3.6667
+sim_0103,Business owner,Website,6,2,6,3.8333
+sim_0104,Student founder,Website,14,5,14,4.0
+sim_0105,Project manager,Website,16,5,15,3.625
+sim_0106,Agency lead,Website,18,7,18,3.4444
+sim_0107,Student founder,Website,10,2,10,3.8
+sim_0108,Student founder,Website,16,5,16,3.4375
+sim_0109,Freelancer,Website,5,3,5,4.0
+sim_0110,Agency lead,Website,13,6,13,4.0
+sim_0111,Agency lead,Website,2,1,2,3.5
+sim_0112,Business owner,Website,10,4,10,3.7
+sim_0113,Business owner,Website,10,5,10,3.6
+sim_0114,Business owner,Website,10,4,10,3.6
+sim_0115,Business owner,Website,18,7,18,3.7222
+sim_0116,Student founder,Website,12,6,12,3.8333
+sim_0117,Business owner,Website,2,2,2,4.5
+sim_0118,Business owner,Website,16,5,16,3.6875
+sim_0119,Business owner,Website,5,3,4,4.4
+sim_0120,Freelancer,Website,2,1,2,4.0
+sim_0121,Freelancer,Website,10,4,10,3.9
+sim_0122,Business owner,Website,13,5,13,3.4615
+sim_0123,Business owner,Website,2,1,2,3.5
+sim_0124,Project manager,Website,4,3,4,4.25
+sim_0125,Agency lead,Website,10,4,9,3.4
+sim_0126,Project manager,Website,2,1,2,3.0
+sim_0127,Business owner,Website,6,3,6,3.6667
+sim_0128,Freelancer,Website,7,2,7,3.7143
+sim_0129,Freelancer,Website,2,1,2,3.5
+sim_0130,Freelancer,Website,4,2,4,4.25
+sim_0131,Agency lead,Website,18,5,18,3.6111
+sim_0132,Project manager,Website,18,7,18,3.6111
+sim_0133,Freelancer,Website,12,4,12,3.4167
+sim_0134,Agency lead,Website,4,1,4,3.5
+sim_0135,Student founder,Website,16,7,16,3.8125
+sim_0136,Freelancer,Website,10,4,10,3.9
+sim_0137,Agency lead,Website,14,5,14,3.6429
+sim_0138,Business owner,Website,18,8,18,3.6667
+sim_0139,Student founder,Website,6,2,6,4.0
+sim_0140,Project manager,Website,18,6,18,3.7222
+sim_0141,Agency lead,Website,15,5,15,3.8
+sim_0142,Agency lead,Website,2,2,2,3.0
+sim_0143,Agency lead,Website,18,6,18,3.5556
+sim_0144,Student founder,Website,4,1,4,4.25
+sim_0145,Student founder,Website,16,7,16,3.75
+sim_0146,Freelancer,Website,3,2,3,3.6667
+sim_0147,Agency lead,Website,2,1,2,4.0
+sim_0148,Business owner,Website,18,5,18,3.5556
+sim_0149,Project manager,Website,2,1,2,5.0
+sim_0150,Student founder,Website,14,6,14,3.7143
+sim_0151,Project manager,Website,14,4,14,3.9286
+sim_0152,Student founder,Website,4,2,4,3.5
+sim_0153,Business owner,Website,17,7,17,3.4706
+sim_0154,Freelancer,Website,18,6,18,3.3333
+sim_0155,Project manager,Website,14,7,14,3.3571
+sim_0156,Agency lead,Website,10,3,10,3.5
+sim_0157,Business owner,Website,10,3,10,3.8
+sim_0158,Agency lead,Website,6,3,6,4.1667
+sim_0159,Freelancer,Website,15,5,15,3.5333
+sim_0160,Student founder,Website,8,2,8,3.625
+sim_0161,Agency lead,Website,16,6,16,3.75
+sim_0162,Project manager,Website,4,2,4,3.75
+sim_0163,Student founder,Website,9,3,9,3.7778
+sim_0164,Agency lead,Website,2,1,2,3.5
+sim_0165,Business owner,Website,11,6,11,3.4545
+sim_0166,Agency lead,Website,16,6,16,3.75
+sim_0167,Agency lead,Website,8,3,8,3.75
+sim_0168,Freelancer,Website,10,3,10,3.3
+sim_0169,Business owner,Website,3,1,3,3.6667
+sim_0170,Project manager,Website,8,2,8,3.375
+sim_0171,Business owner,Website,15,5,15,4.1333
+sim_0172,Agency lead,Website,10,3,10,4.2
+sim_0173,Freelancer,Website,15,4,15,3.7333
+sim_0174,Project manager,Website,10,4,10,3.8
+sim_0175,Project manager,Website,6,3,6,3.8333
+sim_0176,Freelancer,Website,14,5,14,3.3571
+sim_0177,Project manager,Website,17,5,17,3.5882
+sim_0178,Student founder,Website,13,4,13,3.8462
+sim_0179,Agency lead,Website,18,5,18,3.6111
+sim_0180,Agency lead,Website,8,3,7,3.375
+sim_0181,Student founder,Website,7,2,7,3.5714
+sim_0182,Project manager,Website,5,2,5,3.8
+sim_0183,Agency lead,Website,7,2,7,3.7143
+sim_0184,Freelancer,Website,10,3,10,4.1
+sim_0185,Student founder,Website,15,6,14,3.8
+sim_0186,Business owner,Website,18,5,18,3.7778
+sim_0187,Student founder,Website,15,7,14,3.6
+sim_0188,Agency lead,Website,17,4,16,3.4706
+sim_0189,Project manager,Website,11,3,11,3.7273
+sim_0190,Business owner,Website,3,1,3,3.6667
+sim_0191,Freelancer,Website,12,4,12,3.5
+sim_0192,Project manager,Website,13,5,13,3.7692
+sim_0193,Agency lead,Website,17,6,17,3.7647
+sim_0194,Freelancer,Website,14,4,14,3.4286
+sim_0195,Freelancer,Website,5,1,5,4.0
+sim_0196,Student founder,Website,3,2,3,4.0
+sim_0197,Agency lead,Website,11,5,11,3.9091
+sim_0198,Agency lead,Website,18,6,18,3.7222
+sim_0199,Student founder,Website,2,1,2,4.5
+sim_0200,Student founder,Website,14,4,14,3.5714
+sim_0201,Business owner,Mobile app,8,3,8,3.375
+sim_0202,Project manager,Mobile app,16,7,16,3.375
+sim_0203,Student founder,Mobile app,16,4,16,3.3125
+sim_0204,Freelancer,Mobile app,4,3,4,3.5
+sim_0205,Freelancer,Mobile app,18,6,18,3.3333
+sim_0206,Project manager,Mobile app,3,1,3,4.0
+sim_0207,Agency lead,Mobile app,5,2,5,3.4
+sim_0208,Student founder,Mobile app,2,1,2,3.0
+sim_0209,Freelancer,Mobile app,10,3,10,3.1
+sim_0210,Agency lead,Mobile app,13,4,13,3.3846
+sim_0211,Project manager,Mobile app,5,2,5,3.6
+sim_0212,Project manager,Mobile app,4,2,4,3.25
+sim_0213,Student founder,Mobile app,18,7,17,3.3333
+sim_0214,Business owner,Mobile app,9,3,9,3.1111
+sim_0215,Agency lead,Mobile app,11,3,11,3.3636
+sim_0216,Business owner,Mobile app,5,2,5,3.4
+sim_0217,Project manager,Mobile app,11,4,11,3.0909
+sim_0218,Agency lead,Mobile app,15,7,15,3.6667
+sim_0219,Freelancer,Mobile app,5,3,5,3.4
+sim_0220,Business owner,Mobile app,15,6,15,3.7333
+sim_0221,Agency lead,Mobile app,15,6,15,3.6
+sim_0222,Agency lead,Mobile app,16,6,16,3.4375
+sim_0223,Agency lead,Mobile app,12,5,12,3.3333
+sim_0224,Business owner,Mobile app,12,6,12,3.3333
+sim_0225,Freelancer,Mobile app,13,5,13,3.3077
+sim_0226,Agency lead,Mobile app,5,2,5,3.4
+sim_0227,Student founder,Mobile app,8,4,8,3.625
+sim_0228,Business owner,Mobile app,18,5,18,3.3889
+sim_0229,Agency lead,Mobile app,13,4,13,3.6154
+sim_0230,Project manager,Mobile app,12,4,12,3.1667
+sim_0231,Student founder,Mobile app,14,6,14,3.2143
+sim_0232,Business owner,Mobile app,6,3,6,3.1667
+sim_0233,Student founder,Mobile app,10,4,10,3.4
+sim_0234,Project manager,Mobile app,12,5,12,3.4167
+sim_0235,Project manager,Mobile app,3,1,3,3.3333
+sim_0236,Agency lead,Mobile app,13,5,13,3.3077
+sim_0237,Freelancer,Mobile app,13,5,12,3.1538
+sim_0238,Project manager,Mobile app,15,6,15,3.5333
+sim_0239,Student founder,Mobile app,4,2,4,3.25
+sim_0240,Agency lead,Mobile app,11,4,11,3.0909
+sim_0241,Project manager,Mobile app,10,3,10,3.3
+sim_0242,Student founder,Mobile app,14,7,14,3.5714
+sim_0243,Project manager,Mobile app,14,3,14,3.2857
+sim_0244,Student founder,Mobile app,5,3,5,3.0
+sim_0245,Agency lead,Mobile app,12,4,12,3.5833
+sim_0246,Freelancer,Mobile app,2,1,2,3.0
+sim_0247,Agency lead,Mobile app,4,3,4,3.75
+sim_0248,Agency lead,Mobile app,8,3,8,3.125
+sim_0249,Student founder,Mobile app,11,4,11,3.3636
+sim_0250,Freelancer,Mobile app,7,2,7,3.1429
+sim_0251,Freelancer,Mobile app,10,3,10,3.7
+sim_0252,Business owner,Mobile app,16,7,16,3.5
+sim_0253,Freelancer,Mobile app,13,4,13,3.1538
+sim_0254,Agency lead,Mobile app,11,5,11,3.3636
+sim_0255,Project manager,Mobile app,6,2,6,3.5
+sim_0256,Freelancer,Mobile app,16,6,16,3.25
+sim_0257,Student founder,Mobile app,12,5,12,3.4167
+sim_0258,Project manager,Mobile app,7,4,7,3.2857
+sim_0259,Project manager,Mobile app,7,2,7,3.7143
+sim_0260,Project manager,Mobile app,17,6,17,3.5294
+sim_0261,Project manager,Mobile app,15,6,15,3.2
+sim_0262,Agency lead,Mobile app,8,3,8,3.375
+sim_0263,Project manager,Mobile app,15,5,15,3.4
+sim_0264,Student founder,Mobile app,7,3,7,3.1429
+sim_0265,Freelancer,Mobile app,5,1,5,3.2
+sim_0266,Project manager,Mobile app,7,2,7,3.4286
+sim_0267,Agency lead,Mobile app,14,4,13,3.4286
+sim_0268,Student founder,Mobile app,17,6,17,3.2353
+sim_0269,Business owner,Mobile app,15,5,15,3.3333
+sim_0270,Freelancer,Mobile app,8,3,8,3.25
+sim_0271,Agency lead,Mobile app,11,3,11,3.5455
+sim_0272,Student founder,Mobile app,9,3,9,3.6667
+sim_0273,Business owner,Mobile app,2,1,2,3.0
+sim_0274,Agency lead,Mobile app,4,3,4,4.0
+sim_0275,Freelancer,Mobile app,8,3,7,3.625
+sim_0276,Freelancer,Mobile app,5,1,5,3.4
+sim_0277,Business owner,Mobile app,3,1,3,3.0
+sim_0278,Freelancer,Mobile app,5,2,5,3.4
+sim_0279,Agency lead,Mobile app,3,2,3,3.6667
+sim_0280,Agency lead,Mobile app,2,1,2,3.0
+sim_0281,Student founder,Mobile app,9,3,9,3.2222
+sim_0282,Student founder,Mobile app,2,1,2,3.5
+sim_0283,Business owner,Mobile app,8,2,8,3.25
+sim_0284,Student founder,Mobile app,7,2,7,3.4286
+sim_0285,Student founder,Mobile app,6,3,6,3.5
+sim_0286,Agency lead,Mobile app,11,4,11,3.6364
+sim_0287,Freelancer,Mobile app,6,2,6,3.5
+sim_0288,Business owner,Mobile app,17,6,17,3.7059
+sim_0289,Freelancer,Mobile app,6,3,6,3.1667
+sim_0290,Student founder,Mobile app,11,5,11,3.6364
+sim_0291,Agency lead,Mobile app,12,4,12,3.4167
+sim_0292,Student founder,Mobile app,13,4,13,3.1538
+sim_0293,Business owner,Mobile app,16,6,16,3.375
+sim_0294,Agency lead,Mobile app,8,5,8,3.5
+sim_0295,Freelancer,Mobile app,7,2,7,3.1429
+sim_0296,Freelancer,Mobile app,15,6,15,3.2
+sim_0297,Student founder,Mobile app,10,4,10,3.1
+sim_0298,Project manager,Mobile app,4,1,4,4.0
+sim_0299,Freelancer,Mobile app,16,5,16,3.5625
+sim_0300,Student founder,Mobile app,8,2,8,3.375
+sim_0301,Freelancer,Mobile app,12,4,12,3.5
+sim_0302,Freelancer,Mobile app,7,3,7,3.1429
+sim_0303,Student founder,Mobile app,10,3,10,3.2
+sim_0304,Student founder,Mobile app,9,3,9,3.3333
+sim_0305,Freelancer,Mobile app,11,3,11,3.5455
+sim_0306,Project manager,Mobile app,4,2,4,3.25
+sim_0307,Project manager,Mobile app,13,4,13,3.3846
+sim_0308,Freelancer,Mobile app,8,3,8,3.0
+sim_0309,Business owner,Mobile app,12,4,12,3.4167
+sim_0310,Freelancer,Mobile app,5,2,5,3.4
+sim_0311,Student founder,Mobile app,3,2,3,3.3333
+sim_0312,Agency lead,Mobile app,13,4,13,3.3077
+sim_0313,Business owner,Mobile app,11,4,10,3.4545
+sim_0314,Freelancer,Mobile app,2,2,2,3.0
+sim_0315,Freelancer,Mobile app,9,3,9,3.5556
+sim_0316,Student founder,Mobile app,14,4,14,3.4286
+sim_0317,Business owner,Mobile app,14,6,14,3.4286
+sim_0318,Project manager,Mobile app,10,4,10,3.7
+sim_0319,Freelancer,Mobile app,8,5,8,3.125
+sim_0320,Project manager,Mobile app,15,5,15,3.5333
+sim_0321,Freelancer,Mobile app,8,3,8,3.625
+sim_0322,Business owner,Mobile app,9,4,9,3.5556
+sim_0323,Student founder,Mobile app,10,4,10,3.4
+sim_0324,Freelancer,Mobile app,3,1,3,3.3333
+sim_0325,Project manager,Mobile app,9,3,9,3.3333
+sim_0326,Agency lead,Mobile app,6,3,6,3.0
+sim_0327,Student founder,Mobile app,13,4,13,3.3846
+sim_0328,Project manager,Mobile app,17,6,17,3.4118
+sim_0329,Freelancer,Mobile app,11,3,11,3.4545
+sim_0330,Student founder,Mobile app,7,2,7,3.1429
+sim_0331,Agency lead,Mobile app,13,3,13,3.5385
+sim_0332,Freelancer,Mobile app,15,6,15,3.4667
+sim_0333,Student founder,Mobile app,6,3,6,3.6667
+sim_0334,Freelancer,Mobile app,18,7,18,3.4444
+sim_0335,Freelancer,Mobile app,6,2,6,3.3333
+sim_0336,Freelancer,Mobile app,13,4,13,3.3077
+sim_0337,Student founder,Mobile app,14,4,14,3.5714
+sim_0338,Business owner,Mobile app,8,2,8,3.125
+sim_0339,Freelancer,Mobile app,15,6,15,3.1333
+sim_0340,Student founder,Mobile app,17,6,17,3.5882
+sim_0341,Agency lead,Mobile app,7,3,7,3.1429
+sim_0342,Student founder,Mobile app,7,2,7,3.5714
+sim_0343,Agency lead,Mobile app,12,6,12,3.6667
+sim_0344,Agency lead,Mobile app,12,6,12,3.25
+sim_0345,Student founder,Mobile app,10,3,10,3.6
+sim_0346,Agency lead,Mobile app,9,3,9,3.6667
+sim_0347,Business owner,Mobile app,11,3,11,3.1818
+sim_0348,Agency lead,Mobile app,3,1,3,3.6667
+sim_0349,Business owner,Mobile app,8,3,8,3.125
+sim_0350,Student founder,Mobile app,12,6,12,3.6667
+sim_0351,Student founder,Mobile app,10,4,10,3.4
+sim_0352,Freelancer,Mobile app,4,1,4,3.5
+sim_0353,Business owner,Mobile app,10,3,10,3.3
+sim_0354,Agency lead,Mobile app,9,3,9,3.3333
+sim_0355,Project manager,Mobile app,16,5,16,3.6875
+sim_0356,Business owner,Mobile app,2,2,2,4.0
+sim_0357,Student founder,Mobile app,6,2,6,3.5
+sim_0358,Agency lead,Mobile app,9,3,9,3.2222
+sim_0359,Agency lead,Mobile app,10,3,10,3.7
+sim_0360,Project manager,Mobile app,18,5,18,3.5556
+sim_0361,Freelancer,Mobile app,15,6,15,3.3333
+sim_0362,Agency lead,Mobile app,13,6,12,3.3846
+sim_0363,Project manager,Mobile app,10,5,10,3.4
+sim_0364,Agency lead,Mobile app,2,2,2,3.5
+sim_0365,Student founder,Mobile app,16,5,16,3.5
+sim_0366,Business owner,Mobile app,12,4,12,3.1667
+sim_0367,Business owner,Mobile app,15,5,15,3.3333
+sim_0368,Agency lead,Mobile app,8,4,8,3.625
+sim_0369,Agency lead,Mobile app,17,5,17,3.3529
+sim_0370,Business owner,Mobile app,16,4,16,3.3125
+sim_0371,Project manager,Mobile app,5,2,5,3.4
+sim_0372,Business owner,Mobile app,9,3,9,3.1111
+sim_0373,Business owner,Mobile app,18,7,18,3.1667
+sim_0374,Freelancer,Mobile app,13,4,13,3.5385
+sim_0375,Project manager,Mobile app,17,7,17,3.2941
+sim_0376,Business owner,Mobile app,8,3,8,3.375
+sim_0377,Student founder,Mobile app,7,3,7,3.5714
+sim_0378,Student founder,Mobile app,12,5,12,3.4167
+sim_0379,Freelancer,Mobile app,12,4,12,3.4167
+sim_0380,Project manager,Mobile app,9,3,9,3.5556
+sim_0381,Freelancer,Mobile app,9,4,9,3.4444
+sim_0382,Student founder,Mobile app,14,5,14,3.2143
+sim_0383,Agency lead,Mobile app,14,7,14,3.3571
+sim_0384,Freelancer,Mobile app,11,4,11,3.6364
+sim_0385,Agency lead,Mobile app,18,7,18,3.5
+sim_0386,Project manager,Mobile app,5,2,5,3.6
+sim_0387,Project manager,Mobile app,10,3,10,3.6
+sim_0388,Business owner,Mobile app,6,2,6,3.6667
+sim_0389,Business owner,Mobile app,10,3,10,3.3
+sim_0390,Project manager,Mobile app,18,6,18,3.6667
+sim_0391,Freelancer,Mobile app,4,3,4,3.5
+sim_0392,Freelancer,Mobile app,12,7,12,3.5
+sim_0393,Freelancer,Mobile app,7,3,7,3.7143
+sim_0394,Agency lead,Mobile app,12,5,12,3.3333
+sim_0395,Business owner,Mobile app,10,4,10,3.5
+sim_0396,Project manager,Mobile app,4,2,4,4.0
+sim_0397,Freelancer,Mobile app,5,3,5,3.6
+sim_0398,Business owner,Mobile app,8,2,8,3.375
+sim_0399,Student founder,Mobile app,7,3,7,3.4286
+sim_0400,Freelancer,Mobile app,14,6,14,3.6429
+sim_0401,Freelancer,Design,12,5,12,3.1667
+sim_0402,Student founder,Design,10,5,10,3.5
+sim_0403,Business owner,Design,5,2,5,3.0
+sim_0404,Business owner,Design,14,4,13,3.0714
+sim_0405,Project manager,Design,13,6,13,3.0769
+sim_0406,Business owner,Design,17,5,17,3.2353
+sim_0407,Student founder,Design,17,5,17,3.4118
+sim_0408,Business owner,Design,5,2,5,3.4
+sim_0409,Freelancer,Design,14,5,14,3.1429
+sim_0410,Agency lead,Design,2,2,2,3.5
+sim_0411,Agency lead,Design,13,4,13,3.4615
+sim_0412,Project manager,Design,11,3,11,3.3636
+sim_0413,Student founder,Design,15,4,15,3.4667
+sim_0414,Business owner,Design,5,2,5,3.2
+sim_0415,Project manager,Design,4,2,4,3.25
+sim_0416,Project manager,Design,10,4,10,3.2
+sim_0417,Freelancer,Design,4,1,4,3.25
+sim_0418,Business owner,Design,10,5,10,3.2
+sim_0419,Business owner,Design,12,3,11,3.0
+sim_0420,Project manager,Design,11,6,11,3.2727
+sim_0421,Agency lead,Design,9,3,9,3.0
+sim_0422,Freelancer,Design,12,6,11,3.1667
+sim_0423,Business owner,Design,10,4,9,3.6
+sim_0424,Project manager,Design,10,4,10,3.1
+sim_0425,Project manager,Design,9,4,9,3.3333
+sim_0426,Project manager,Design,3,1,3,3.3333
+sim_0427,Project manager,Design,12,3,12,3.25
+sim_0428,Project manager,Design,4,1,4,3.0
+sim_0429,Agency lead,Design,15,5,15,3.1333
+sim_0430,Business owner,Design,14,5,14,3.0714
+sim_0431,Agency lead,Design,2,1,2,4.0
+sim_0432,Agency lead,Design,11,3,11,3.1818
+sim_0433,Project manager,Design,3,1,3,3.3333
+sim_0434,Business owner,Design,13,3,12,3.3077
+sim_0435,Project manager,Design,15,5,15,3.2
+sim_0436,Agency lead,Design,5,3,5,3.2
+sim_0437,Business owner,Design,4,1,4,3.0
+sim_0438,Student founder,Design,6,2,6,3.0
+sim_0439,Business owner,Design,7,3,7,3.0
+sim_0440,Freelancer,Design,17,5,17,3.4118
+sim_0441,Project manager,Design,8,3,8,3.125
+sim_0442,Agency lead,Design,12,5,12,3.25
+sim_0443,Student founder,Design,16,8,16,3.25
+sim_0444,Freelancer,Design,6,2,6,3.0
+sim_0445,Agency lead,Design,6,2,6,3.0
+sim_0446,Agency lead,Design,5,2,5,3.0
+sim_0447,Student founder,Design,11,4,11,3.4545
+sim_0448,Student founder,Design,12,4,12,3.0833
+sim_0449,Freelancer,Design,8,3,8,3.125
+sim_0450,Project manager,Design,17,6,17,3.2353
+sim_0451,Business owner,Design,11,4,11,3.3636
+sim_0452,Project manager,Design,11,3,11,3.3636
+sim_0453,Freelancer,Design,9,3,9,3.2222
+sim_0454,Student founder,Design,9,5,9,3.2222
+sim_0455,Student founder,Design,10,4,10,3.3
+sim_0456,Project manager,Design,4,1,4,3.5
+sim_0457,Freelancer,Design,18,8,18,3.3333
+sim_0458,Freelancer,Design,10,4,10,3.2
+sim_0459,Project manager,Design,7,2,7,3.2857
+sim_0460,Business owner,Design,11,3,11,3.1818
+sim_0461,Project manager,Design,15,7,15,3.2667
+sim_0462,Freelancer,Design,10,3,10,3.2
+sim_0463,Agency lead,Design,8,3,8,3.0
+sim_0464,Agency lead,Design,7,3,7,3.4286
+sim_0465,Project manager,Design,5,2,5,3.2
+sim_0466,Agency lead,Design,17,5,17,3.2941
+sim_0467,Agency lead,Design,9,4,9,3.1111
+sim_0468,Freelancer,Design,8,3,8,3.125
+sim_0469,Agency lead,Design,13,5,13,3.1538
+sim_0470,Freelancer,Design,8,3,8,3.125
+sim_0471,Business owner,Design,10,7,10,3.1
+sim_0472,Student founder,Design,9,3,9,3.1111
+sim_0473,Project manager,Design,4,2,4,3.75
+sim_0474,Student founder,Design,13,4,13,3.0769
+sim_0475,Project manager,Design,16,7,16,3.1875
+sim_0476,Project manager,Design,8,3,8,3.625
+sim_0477,Student founder,Design,10,3,10,3.5
+sim_0478,Student founder,Design,3,2,3,3.3333
+sim_0479,Agency lead,Design,11,4,11,3.0
+sim_0480,Project manager,Design,10,3,9,3.2
+sim_0481,Freelancer,Design,6,2,6,3.3333
+sim_0482,Project manager,Design,4,2,4,3.0
+sim_0483,Agency lead,Design,4,3,4,3.25
+sim_0484,Freelancer,Design,5,1,5,3.0
+sim_0485,Agency lead,Design,7,3,7,3.2857
+sim_0486,Project manager,Design,3,2,3,3.3333
+sim_0487,Project manager,Design,10,3,10,3.5
+sim_0488,Business owner,Design,7,4,7,3.1429
+sim_0489,Agency lead,Design,2,1,2,3.5
+sim_0490,Project manager,Design,17,8,17,3.1176
+sim_0491,Student founder,Design,12,4,12,3.3333
+sim_0492,Project manager,Design,15,6,15,3.2667
+sim_0493,Student founder,Design,3,1,3,3.6667
+sim_0494,Project manager,Design,9,4,9,3.1111
+sim_0495,Freelancer,Design,2,2,2,3.0
+sim_0496,Freelancer,Design,5,2,5,3.2
+sim_0497,Agency lead,Design,10,2,10,3.3
+sim_0498,Student founder,Design,17,6,17,3.2941
+sim_0499,Student founder,Design,14,4,14,3.2857
+sim_0500,Business owner,Design,9,3,9,3.5556
+sim_0501,Agency lead,Design,10,3,10,3.2
+sim_0502,Student founder,Design,3,2,3,3.0
+sim_0503,Business owner,Design,8,2,8,3.25
+sim_0504,Agency lead,Design,8,4,8,3.25
+sim_0505,Freelancer,Design,17,7,17,3.2941
+sim_0506,Project manager,Design,16,5,16,3.125
+sim_0507,Agency lead,Design,9,5,9,3.1111
+sim_0508,Project manager,Design,3,1,3,3.3333
+sim_0509,Business owner,Design,8,2,8,3.375
+sim_0510,Freelancer,Design,17,6,17,3.2353
+sim_0511,Business owner,Design,7,2,7,3.4286
+sim_0512,Project manager,Design,13,5,13,3.1538
+sim_0513,Project manager,Design,5,1,5,3.0
+sim_0514,Student founder,Design,9,4,9,3.3333
+sim_0515,Student founder,Design,17,9,17,3.2941
+sim_0516,Agency lead,Design,18,8,18,3.2222
+sim_0517,Freelancer,Design,16,6,16,3.4375
+sim_0518,Business owner,Design,13,5,13,3.0769
+sim_0519,Freelancer,Design,9,2,9,3.5556
+sim_0520,Agency lead,Design,14,4,14,3.4286
+sim_0521,Freelancer,Design,15,6,15,3.2667
+sim_0522,Agency lead,Design,16,6,16,3.0625
+sim_0523,Student founder,Design,18,6,17,3.2778
+sim_0524,Agency lead,Design,7,3,7,3.1429
+sim_0525,Freelancer,Design,2,1,2,3.5
+sim_0526,Student founder,Design,12,5,12,3.3333
+sim_0527,Student founder,Design,16,6,16,3.4375
+sim_0528,Business owner,Design,15,8,14,3.4
+sim_0529,Business owner,Design,17,7,17,3.1176
+sim_0530,Project manager,Design,3,2,3,3.3333
+sim_0531,Freelancer,Design,18,7,18,3.2778
+sim_0532,Project manager,Design,10,4,10,3.6
+sim_0533,Project manager,Design,15,6,15,3.2667
+sim_0534,Freelancer,Design,2,1,2,3.0
+sim_0535,Project manager,Design,15,4,15,3.2667
+sim_0536,Project manager,Design,5,2,5,3.6
+sim_0537,Freelancer,Design,10,3,10,3.2
+sim_0538,Business owner,Design,9,4,9,3.2222
+sim_0539,Business owner,Design,12,4,12,3.1667
+sim_0540,Freelancer,Design,7,3,7,3.1429
+sim_0541,Business owner,Design,5,2,5,3.2
+sim_0542,Student founder,Design,11,3,11,3.3636
+sim_0543,Freelancer,Design,9,4,9,3.3333
+sim_0544,Freelancer,Design,2,1,2,3.0
+sim_0545,Project manager,Design,3,1,3,3.6667
+sim_0546,Agency lead,Design,3,1,3,3.3333
+sim_0547,Freelancer,Design,12,5,12,3.25
+sim_0548,Business owner,Design,16,9,16,3.125
+sim_0549,Agency lead,Design,12,5,12,3.5
+sim_0550,Agency lead,Design,3,2,3,3.6667
+sim_0551,Freelancer,Design,2,1,2,3.5
+sim_0552,Business owner,Design,18,6,18,3.2222
+sim_0553,Agency lead,Design,9,4,9,3.2222
+sim_0554,Project manager,Design,10,3,10,3.2
+sim_0555,Student founder,Design,11,5,11,3.2727
+sim_0556,Freelancer,Design,10,3,10,3.4
+sim_0557,Freelancer,Design,7,3,7,3.4286
+sim_0558,Student founder,Design,6,3,6,3.3333
+sim_0559,Agency lead,Design,6,2,6,3.1667
+sim_0560,Student founder,Design,5,1,5,3.6
+sim_0561,Freelancer,Design,16,9,16,3.5
+sim_0562,Freelancer,Design,14,5,14,3.3571
+sim_0563,Agency lead,Design,9,3,9,3.1111
+sim_0564,Freelancer,Design,8,3,8,3.25
+sim_0565,Project manager,Design,15,6,15,3.3333
+sim_0566,Business owner,Design,3,1,3,3.0
+sim_0567,Freelancer,Design,18,6,18,3.2778
+sim_0568,Student founder,Design,14,6,14,3.1429
+sim_0569,Freelancer,Design,6,2,6,3.5
+sim_0570,Project manager,Design,18,8,18,3.2778
+sim_0571,Project manager,Design,12,5,12,3.1667
+sim_0572,Project manager,Design,11,3,11,3.0909
+sim_0573,Student founder,Design,5,2,5,3.0
+sim_0574,Project manager,Design,5,2,5,3.2
+sim_0575,Freelancer,Design,11,4,11,3.2727
+sim_0576,Student founder,Design,18,7,18,3.2222
+sim_0577,Freelancer,Design,16,5,16,3.0625
+sim_0578,Project manager,Design,15,7,15,3.2667
+sim_0579,Business owner,Design,11,4,11,3.1818
+sim_0580,Project manager,Design,15,5,15,3.2
+sim_0581,Student founder,Design,16,5,16,3.3125
+sim_0582,Project manager,Design,4,1,4,3.75
+sim_0583,Freelancer,Design,13,6,13,3.1538
+sim_0584,Student founder,Design,6,2,6,3.1667
+sim_0585,Student founder,Design,8,2,8,3.125
+sim_0586,Business owner,Design,13,4,13,3.3077
+sim_0587,Project manager,Design,7,4,7,3.4286
+sim_0588,Project manager,Design,17,8,17,3.0588
+sim_0589,Project manager,Design,10,2,10,3.2
+sim_0590,Business owner,Design,17,5,17,3.1765
+sim_0591,Agency lead,Design,15,4,15,3.2
+sim_0592,Agency lead,Design,8,2,8,3.375
+sim_0593,Project manager,Design,3,2,3,3.3333
+sim_0594,Student founder,Design,11,5,11,3.4545
+sim_0595,Business owner,Design,13,5,13,3.1538
+sim_0596,Student founder,Design,10,4,10,3.3
+sim_0597,Project manager,Design,15,5,15,3.4
+sim_0598,Freelancer,Design,4,2,4,3.25
+sim_0599,Freelancer,Design,11,3,11,3.0909
+sim_0600,Freelancer,Design,14,5,14,3.0714
+sim_0601,Project manager,Content,6,3,6,3.1667
+sim_0602,Business owner,Content,16,6,16,3.1875
+sim_0603,Business owner,Content,10,3,10,3.4
+sim_0604,Business owner,Content,11,3,11,3.3636
+sim_0605,Project manager,Content,17,5,17,3.1176
+sim_0606,Agency lead,Content,4,2,4,3.25
+sim_0607,Student founder,Content,2,1,2,4.0
+sim_0608,Student founder,Content,6,2,6,3.0
+sim_0609,Student founder,Content,10,3,10,3.2
+sim_0610,Project manager,Content,6,4,6,3.3333
+sim_0611,Project manager,Content,11,3,11,3.0909
+sim_0612,Business owner,Content,4,1,4,3.25
+sim_0613,Project manager,Content,7,3,7,3.0
+sim_0614,Business owner,Content,15,5,15,3.4
+sim_0615,Agency lead,Content,15,6,15,3.1333
+sim_0616,Freelancer,Content,2,1,2,3.5
+sim_0617,Business owner,Content,3,2,3,3.3333
+sim_0618,Agency lead,Content,17,6,17,3.4118
+sim_0619,Freelancer,Content,6,4,6,3.1667
+sim_0620,Business owner,Content,11,6,11,3.2727
+sim_0621,Student founder,Content,9,6,9,3.2222
+sim_0622,Freelancer,Content,5,2,5,3.6
+sim_0623,Project manager,Content,8,3,8,3.375
+sim_0624,Project manager,Content,6,2,6,3.1667
+sim_0625,Student founder,Content,6,4,6,3.5
+sim_0626,Agency lead,Content,11,6,11,3.2727
+sim_0627,Freelancer,Content,9,3,9,3.1111
+sim_0628,Student founder,Content,6,2,6,3.5
+sim_0629,Student founder,Content,16,4,16,3.25
+sim_0630,Student founder,Content,11,4,11,3.3636
+sim_0631,Project manager,Content,8,3,8,3.0
+sim_0632,Project manager,Content,15,7,15,3.4
+sim_0633,Project manager,Content,2,1,2,3.0
+sim_0634,Student founder,Content,15,6,15,3.2
+sim_0635,Agency lead,Content,3,2,3,3.3333
+sim_0636,Freelancer,Content,13,5,12,3.2308
+sim_0637,Freelancer,Content,6,2,6,3.0
+sim_0638,Business owner,Content,12,5,12,3.25
+sim_0639,Business owner,Content,13,6,13,3.3846
+sim_0640,Agency lead,Content,16,6,16,3.375
+sim_0641,Freelancer,Content,5,1,5,3.4
+sim_0642,Business owner,Content,11,3,11,3.2727
+sim_0643,Freelancer,Content,10,3,10,3.3
+sim_0644,Business owner,Content,10,3,10,3.4
+sim_0645,Project manager,Content,2,1,2,3.5
+sim_0646,Student founder,Content,17,5,17,3.3529
+sim_0647,Student founder,Content,15,8,15,3.2667
+sim_0648,Student founder,Content,11,4,11,3.2727
+sim_0649,Project manager,Content,10,4,8,3.1
+sim_0650,Business owner,Content,18,6,18,3.0556
+sim_0651,Student founder,Content,8,4,8,3.375
+sim_0652,Business owner,Content,15,5,15,3.4
+sim_0653,Agency lead,Content,10,4,10,3.1
+sim_0654,Student founder,Content,6,2,6,3.1667
+sim_0655,Project manager,Content,9,2,9,3.2222
+sim_0656,Freelancer,Content,7,3,7,3.1429
+sim_0657,Business owner,Content,17,6,17,3.0588
+sim_0658,Freelancer,Content,11,4,11,3.3636
+sim_0659,Freelancer,Content,10,4,10,3.5
+sim_0660,Agency lead,Content,4,2,4,3.25
+sim_0661,Business owner,Content,10,4,10,3.2
+sim_0662,Agency lead,Content,14,5,14,3.0714
+sim_0663,Freelancer,Content,15,5,15,3.4667
+sim_0664,Agency lead,Content,5,3,5,3.4
+sim_0665,Student founder,Content,14,6,14,3.2143
+sim_0666,Student founder,Content,6,2,6,3.3333
+sim_0667,Business owner,Content,11,3,11,3.3636
+sim_0668,Student founder,Content,18,7,18,3.3889
+sim_0669,Freelancer,Content,16,7,16,3.25
+sim_0670,Agency lead,Content,7,4,7,3.4286
+sim_0671,Agency lead,Content,14,5,14,3.3571
+sim_0672,Agency lead,Content,2,1,2,3.5
+sim_0673,Agency lead,Content,5,2,5,3.0
+sim_0674,Freelancer,Content,4,3,4,3.25
+sim_0675,Agency lead,Content,3,1,3,3.0
+sim_0676,Freelancer,Content,4,3,4,3.0
+sim_0677,Agency lead,Content,3,1,3,3.0
+sim_0678,Agency lead,Content,16,5,16,3.4375
+sim_0679,Project manager,Content,9,2,9,3.3333
+sim_0680,Student founder,Content,10,3,10,3.3
+sim_0681,Business owner,Content,5,2,5,3.4
+sim_0682,Project manager,Content,7,2,7,3.4286
+sim_0683,Business owner,Content,10,3,10,3.5
+sim_0684,Freelancer,Content,10,4,10,3.2
+sim_0685,Project manager,Content,10,5,10,3.2
+sim_0686,Agency lead,Content,5,1,5,3.6
+sim_0687,Business owner,Content,15,6,15,3.2667
+sim_0688,Project manager,Content,7,2,7,3.5714
+sim_0689,Business owner,Content,5,2,5,3.4
+sim_0690,Freelancer,Content,9,4,9,3.1111
+sim_0691,Student founder,Content,10,2,10,3.4
+sim_0692,Freelancer,Content,9,3,9,3.3333
+sim_0693,Agency lead,Content,2,1,2,3.0
+sim_0694,Student founder,Content,14,5,14,3.5714
+sim_0695,Agency lead,Content,11,5,11,3.1818
+sim_0696,Freelancer,Content,10,3,10,3.3
+sim_0697,Agency lead,Content,15,4,15,3.2
+sim_0698,Project manager,Content,9,4,9,3.3333
+sim_0699,Freelancer,Content,16,4,16,3.25
+sim_0700,Freelancer,Content,13,5,13,3.1538
+sim_0701,Project manager,Content,10,3,10,3.1
+sim_0702,Business owner,Content,14,6,14,3.1429
+sim_0703,Freelancer,Content,5,2,5,3.4
+sim_0704,Freelancer,Content,10,6,10,3.3
+sim_0705,Agency lead,Content,4,3,4,3.5
+sim_0706,Business owner,Content,13,4,13,3.4615
+sim_0707,Project manager,Content,11,4,10,3.6364
+sim_0708,Freelancer,Content,16,4,16,3.375
+sim_0709,Student founder,Content,18,6,18,3.2222
+sim_0710,Freelancer,Content,5,1,5,3.0
+sim_0711,Project manager,Content,2,1,2,3.0
+sim_0712,Business owner,Content,5,2,5,3.0
+sim_0713,Project manager,Content,13,4,13,3.3077
+sim_0714,Project manager,Content,5,1,5,3.2
+sim_0715,Student founder,Content,13,4,13,3.3077
+sim_0716,Agency lead,Content,2,2,2,3.5
+sim_0717,Agency lead,Content,2,1,2,3.0
+sim_0718,Freelancer,Content,9,3,9,3.3333
+sim_0719,Freelancer,Content,15,7,14,3.2667
+sim_0720,Business owner,Content,14,6,13,3.2143
+sim_0721,Project manager,Content,17,6,17,3.3529
+sim_0722,Freelancer,Content,11,5,11,3.2727
+sim_0723,Project manager,Content,5,1,5,3.6
+sim_0724,Project manager,Content,5,1,5,4.0
+sim_0725,Student founder,Content,9,4,9,3.2222
+sim_0726,Freelancer,Content,17,6,17,3.4706
+sim_0727,Student founder,Content,4,1,4,3.5
+sim_0728,Student founder,Content,10,3,10,3.4
+sim_0729,Agency lead,Content,14,5,14,3.2857
+sim_0730,Freelancer,Content,12,5,12,3.4167
+sim_0731,Freelancer,Content,18,7,18,3.2778
+sim_0732,Student founder,Content,9,5,9,3.2222
+sim_0733,Agency lead,Content,7,3,7,3.4286
+sim_0734,Project manager,Content,15,4,15,3.2
+sim_0735,Business owner,Content,14,4,14,3.2857
+sim_0736,Agency lead,Content,8,3,8,3.25
+sim_0737,Project manager,Content,17,5,16,3.1176
+sim_0738,Freelancer,Content,9,3,9,3.2222
+sim_0739,Student founder,Content,16,5,16,3.25
+sim_0740,Freelancer,Content,11,6,11,3.2727
+sim_0741,Business owner,Content,9,3,9,3.2222
+sim_0742,Freelancer,Content,5,2,5,3.2
+sim_0743,Business owner,Content,14,5,14,3.2143
+sim_0744,Business owner,Content,16,4,16,3.1875
+sim_0745,Agency lead,Content,11,5,11,3.3636
+sim_0746,Project manager,Content,6,2,6,3.1667
+sim_0747,Business owner,Content,12,4,12,3.0833
+sim_0748,Business owner,Content,9,4,9,3.1111
+sim_0749,Project manager,Content,6,3,6,3.1667
+sim_0750,Student founder,Content,10,4,10,3.2
+sim_0751,Business owner,Content,14,6,14,3.2143
+sim_0752,Project manager,Content,18,8,18,3.3333
+sim_0753,Freelancer,Content,11,5,11,3.2727
+sim_0754,Freelancer,Content,10,3,10,3.4
+sim_0755,Business owner,Content,10,5,9,3.0
+sim_0756,Student founder,Content,9,2,9,3.4444
+sim_0757,Business owner,Content,15,5,15,3.2
+sim_0758,Business owner,Content,14,6,14,3.0714
+sim_0759,Project manager,Content,10,3,10,3.0
+sim_0760,Student founder,Content,15,5,15,3.1333
+sim_0761,Freelancer,Content,5,2,5,3.0
+sim_0762,Business owner,Content,6,3,6,3.3333
+sim_0763,Business owner,Content,17,5,17,3.3529
+sim_0764,Agency lead,Content,4,2,4,3.0
+sim_0765,Project manager,Content,5,2,5,3.4
+sim_0766,Student founder,Content,11,5,11,3.1818
+sim_0767,Project manager,Content,10,4,10,3.4
+sim_0768,Student founder,Content,9,3,9,3.3333
+sim_0769,Project manager,Content,18,9,18,3.1667
+sim_0770,Student founder,Content,11,3,11,3.4545
+sim_0771,Freelancer,Content,9,4,9,3.2222
+sim_0772,Agency lead,Content,3,1,3,3.6667
+sim_0773,Student founder,Content,14,5,14,3.3571
+sim_0774,Freelancer,Content,10,3,10,3.2
+sim_0775,Freelancer,Content,18,6,18,3.3333
+sim_0776,Project manager,Content,18,5,18,3.2778
+sim_0777,Agency lead,Content,10,6,10,3.5
+sim_0778,Business owner,Content,4,2,4,3.25
+sim_0779,Student founder,Content,16,6,16,3.25
+sim_0780,Agency lead,Content,9,4,9,3.3333
+sim_0781,Student founder,Content,4,2,4,3.5
+sim_0782,Freelancer,Content,3,1,3,3.3333
+sim_0783,Student founder,Content,13,6,13,3.6923
+sim_0784,Freelancer,Content,3,1,3,3.3333
+sim_0785,Business owner,Content,7,2,7,3.0
+sim_0786,Business owner,Content,15,5,15,3.1333
+sim_0787,Freelancer,Content,9,4,9,3.2222
+sim_0788,Project manager,Content,18,6,17,3.2222
+sim_0789,Business owner,Content,10,3,10,3.5
+sim_0790,Business owner,Content,10,2,10,3.2
+sim_0791,Project manager,Content,10,3,10,3.3
+sim_0792,Project manager,Content,14,4,14,3.2143
+sim_0793,Student founder,Content,10,4,10,3.5
+sim_0794,Business owner,Content,11,3,11,3.0909
+sim_0795,Agency lead,Content,15,5,15,3.2667
+sim_0796,Student founder,Content,15,5,14,3.5333
+sim_0797,Agency lead,Content,3,2,3,3.3333
+sim_0798,Business owner,Content,11,4,11,3.2727
+sim_0799,Student founder,Content,12,5,12,3.3333
+sim_0800,Business owner,Content,9,2,9,3.4444
+sim_0801,Business owner,Other,8,4,8,3.5
+sim_0802,Agency lead,Other,15,6,15,3.1333
+sim_0803,Agency lead,Other,5,1,5,3.8
+sim_0804,Business owner,Other,18,5,18,3.6111
+sim_0805,Project manager,Other,6,2,6,3.1667
+sim_0806,Student founder,Other,9,3,9,3.3333
+sim_0807,Project manager,Other,10,3,10,3.4
+sim_0808,Project manager,Other,6,2,6,3.5
+sim_0809,Freelancer,Other,11,4,11,3.1818
+sim_0810,Freelancer,Other,14,4,14,3.5
+sim_0811,Agency lead,Other,9,4,9,3.5556
+sim_0812,Agency lead,Other,10,3,10,3.2
+sim_0813,Project manager,Other,2,1,2,3.0
+sim_0814,Student founder,Other,13,7,13,3.2308
+sim_0815,Agency lead,Other,18,6,18,3.3889
+sim_0816,Project manager,Other,16,5,16,3.5
+sim_0817,Project manager,Other,7,3,7,3.5714
+sim_0818,Business owner,Other,3,1,3,3.0
+sim_0819,Project manager,Other,10,3,10,3.2
+sim_0820,Business owner,Other,6,3,6,4.0
+sim_0821,Project manager,Other,5,2,5,3.6
+sim_0822,Agency lead,Other,18,6,18,3.5
+sim_0823,Business owner,Other,4,2,4,3.5
+sim_0824,Project manager,Other,2,1,2,3.0
+sim_0825,Project manager,Other,16,7,16,3.5625
+sim_0826,Student founder,Other,13,5,13,3.2308
+sim_0827,Student founder,Other,7,2,7,3.0
+sim_0828,Student founder,Other,14,7,14,3.5
+sim_0829,Agency lead,Other,8,3,8,3.25
+sim_0830,Student founder,Other,4,1,4,3.25
+sim_0831,Freelancer,Other,6,2,6,3.8333
+sim_0832,Business owner,Other,16,5,16,3.375
+sim_0833,Freelancer,Other,16,5,16,3.4375
+sim_0834,Agency lead,Other,14,7,14,3.2857
+sim_0835,Student founder,Other,16,4,16,3.375
+sim_0836,Project manager,Other,17,6,17,3.1176
+sim_0837,Agency lead,Other,11,4,11,3.0909
+sim_0838,Student founder,Other,4,2,4,3.5
+sim_0839,Freelancer,Other,8,3,8,3.375
+sim_0840,Freelancer,Other,6,2,6,3.3333
+sim_0841,Freelancer,Other,12,6,12,3.25
+sim_0842,Agency lead,Other,3,2,3,3.0
+sim_0843,Student founder,Other,14,5,14,3.2857
+sim_0844,Business owner,Other,6,3,6,3.3333
+sim_0845,Business owner,Other,17,7,17,3.4118
+sim_0846,Business owner,Other,4,2,4,3.25
+sim_0847,Business owner,Other,10,4,10,3.6
+sim_0848,Freelancer,Other,11,5,11,3.4545
+sim_0849,Business owner,Other,6,2,6,3.5
+sim_0850,Freelancer,Other,11,4,11,3.4545
+sim_0851,Agency lead,Other,14,5,14,3.2143
+sim_0852,Project manager,Other,15,7,15,3.5333
+sim_0853,Student founder,Other,17,6,17,3.1765
+sim_0854,Project manager,Other,6,2,6,3.5
+sim_0855,Agency lead,Other,16,8,16,3.3125
+sim_0856,Freelancer,Other,9,5,9,3.6667
+sim_0857,Freelancer,Other,14,7,13,3.3571
+sim_0858,Freelancer,Other,17,5,17,3.5294
+sim_0859,Agency lead,Other,9,3,9,3.4444
+sim_0860,Agency lead,Other,12,4,12,3.3333
+sim_0861,Business owner,Other,12,3,12,3.25
+sim_0862,Freelancer,Other,11,4,11,3.2727
+sim_0863,Agency lead,Other,15,9,15,3.4667
+sim_0864,Freelancer,Other,18,5,18,3.3333
+sim_0865,Student founder,Other,8,3,8,3.5
+sim_0866,Freelancer,Other,5,1,5,3.6
+sim_0867,Freelancer,Other,10,2,10,3.2
+sim_0868,Freelancer,Other,8,4,8,3.25
+sim_0869,Freelancer,Other,18,6,17,3.1667
+sim_0870,Freelancer,Other,5,2,5,3.6
+sim_0871,Student founder,Other,6,3,6,3.1667
+sim_0872,Student founder,Other,10,3,10,3.3
+sim_0873,Agency lead,Other,12,6,12,3.4167
+sim_0874,Freelancer,Other,4,2,4,3.0
+sim_0875,Agency lead,Other,11,4,11,3.1818
+sim_0876,Agency lead,Other,14,4,14,3.6429
+sim_0877,Freelancer,Other,10,3,10,3.4
+sim_0878,Project manager,Other,13,6,13,3.2308
+sim_0879,Freelancer,Other,11,5,11,3.5455
+sim_0880,Business owner,Other,3,1,3,3.6667
+sim_0881,Freelancer,Other,5,1,5,3.6
+sim_0882,Freelancer,Other,2,1,2,3.5
+sim_0883,Project manager,Other,6,3,6,3.5
+sim_0884,Agency lead,Other,9,3,9,3.0
+sim_0885,Business owner,Other,4,1,4,3.0
+sim_0886,Agency lead,Other,7,2,7,3.1429
+sim_0887,Project manager,Other,10,4,10,3.4
+sim_0888,Student founder,Other,16,6,16,3.5
+sim_0889,Business owner,Other,7,2,7,3.2857
+sim_0890,Business owner,Other,5,2,5,3.4
+sim_0891,Freelancer,Other,11,4,11,3.1818
+sim_0892,Student founder,Other,18,5,18,3.3889
+sim_0893,Business owner,Other,3,1,3,3.3333
+sim_0894,Agency lead,Other,15,5,15,3.6
+sim_0895,Agency lead,Other,5,1,5,3.2
+sim_0896,Freelancer,Other,11,5,11,3.3636
+sim_0897,Project manager,Other,18,6,18,3.2778
+sim_0898,Business owner,Other,16,6,16,3.625
+sim_0899,Agency lead,Other,11,4,11,3.2727
+sim_0900,Business owner,Other,7,3,7,3.5714
+sim_0901,Student founder,Other,14,6,14,3.1429
+sim_0902,Project manager,Other,9,2,9,3.6667
+sim_0903,Business owner,Other,15,8,15,3.4667
+sim_0904,Agency lead,Other,11,5,11,3.3636
+sim_0905,Business owner,Other,2,1,2,3.5
+sim_0906,Freelancer,Other,14,6,13,3.3571
+sim_0907,Student founder,Other,2,1,2,3.0
+sim_0908,Business owner,Other,12,4,12,3.75
+sim_0909,Agency lead,Other,14,4,14,3.5
+sim_0910,Business owner,Other,11,4,10,3.3636
+sim_0911,Project manager,Other,13,4,13,3.4615
+sim_0912,Student founder,Other,9,4,9,3.4444
+sim_0913,Agency lead,Other,14,5,14,3.5
+sim_0914,Agency lead,Other,9,2,9,3.2222
+sim_0915,Agency lead,Other,12,4,12,3.3333
+sim_0916,Freelancer,Other,16,5,16,3.375
+sim_0917,Project manager,Other,12,5,12,3.3333
+sim_0918,Project manager,Other,16,6,16,3.3125
+sim_0919,Freelancer,Other,3,1,3,3.6667
+sim_0920,Project manager,Other,2,2,2,3.0
+sim_0921,Freelancer,Other,4,1,4,3.25
+sim_0922,Agency lead,Other,13,5,13,3.3846
+sim_0923,Freelancer,Other,8,3,8,3.25
+sim_0924,Project manager,Other,2,1,2,3.0
+sim_0925,Business owner,Other,3,1,3,3.0
+sim_0926,Agency lead,Other,12,4,12,3.25
+sim_0927,Agency lead,Other,14,4,14,3.2857
+sim_0928,Project manager,Other,13,3,13,3.3846
+sim_0929,Student founder,Other,7,3,7,3.2857
+sim_0930,Business owner,Other,12,4,12,3.4167
+sim_0931,Student founder,Other,14,6,14,3.5
+sim_0932,Business owner,Other,15,7,15,3.4667
+sim_0933,Freelancer,Other,4,1,4,3.5
+sim_0934,Freelancer,Other,15,7,15,3.6667
+sim_0935,Student founder,Other,4,2,4,3.25
+sim_0936,Student founder,Other,17,4,17,3.3529
+sim_0937,Freelancer,Other,15,4,15,3.4
+sim_0938,Project manager,Other,4,1,4,3.25
+sim_0939,Agency lead,Other,12,5,12,3.4167
+sim_0940,Agency lead,Other,16,5,16,3.3125
+sim_0941,Student founder,Other,4,2,4,3.0
+sim_0942,Freelancer,Other,3,2,3,3.0
+sim_0943,Freelancer,Other,10,4,10,3.5
+sim_0944,Student founder,Other,9,2,9,3.2222
+sim_0945,Business owner,Other,8,2,8,3.375
+sim_0946,Student founder,Other,7,3,7,3.5714
+sim_0947,Business owner,Other,12,5,12,3.25
+sim_0948,Freelancer,Other,16,6,16,3.5
+sim_0949,Agency lead,Other,6,3,6,3.3333
+sim_0950,Freelancer,Other,18,7,18,3.6111
+sim_0951,Project manager,Other,3,1,3,3.3333
+sim_0952,Project manager,Other,10,4,10,3.2
+sim_0953,Project manager,Other,17,7,17,3.4118
+sim_0954,Agency lead,Other,10,5,10,3.6
+sim_0955,Business owner,Other,6,2,6,3.5
+sim_0956,Agency lead,Other,8,3,8,3.375
+sim_0957,Student founder,Other,14,6,14,3.4286
+sim_0958,Project manager,Other,6,2,6,3.8333
+sim_0959,Agency lead,Other,4,1,4,3.75
+sim_0960,Agency lead,Other,18,7,18,3.4444
+sim_0961,Business owner,Other,6,2,6,3.1667
+sim_0962,Agency lead,Other,9,4,9,3.3333
+sim_0963,Business owner,Other,12,5,12,3.4167
+sim_0964,Project manager,Other,9,3,9,3.6667
+sim_0965,Student founder,Other,18,6,18,3.3889
+sim_0966,Freelancer,Other,8,3,8,3.625
+sim_0967,Freelancer,Other,10,6,10,3.5
+sim_0968,Agency lead,Other,15,7,15,3.4667
+sim_0969,Freelancer,Other,5,2,5,3.4
+sim_0970,Project manager,Other,2,1,2,4.0
+sim_0971,Business owner,Other,17,7,17,3.4706
+sim_0972,Agency lead,Other,2,1,2,3.0
+sim_0973,Business owner,Other,14,7,13,3.2143
+sim_0974,Agency lead,Other,9,2,9,3.1111
+sim_0975,Freelancer,Other,16,7,16,3.625
+sim_0976,Student founder,Other,10,3,10,3.5
+sim_0977,Freelancer,Other,11,3,11,3.4545
+sim_0978,Freelancer,Other,10,4,10,3.4
+sim_0979,Project manager,Other,10,3,10,3.4
+sim_0980,Freelancer,Other,10,3,10,3.2
+sim_0981,Student founder,Other,10,4,10,3.2
+sim_0982,Agency lead,Other,8,2,8,3.625
+sim_0983,Business owner,Other,4,1,4,4.0
+sim_0984,Business owner,Other,10,3,10,3.2
+sim_0985,Project manager,Other,5,1,5,3.2
+sim_0986,Student founder,Other,8,4,8,3.25
+sim_0987,Student founder,Other,6,3,6,3.1667
+sim_0988,Agency lead,Other,7,3,7,3.0
+sim_0989,Business owner,Other,2,1,2,3.5
+sim_0990,Project manager,Other,15,6,15,3.4
+sim_0991,Project manager,Other,10,4,10,3.2
+sim_0992,Project manager,Other,5,1,5,3.2
+sim_0993,Project manager,Other,17,5,17,3.2941
+sim_0994,Agency lead,Other,8,3,8,3.5
+sim_0995,Project manager,Other,5,3,5,3.6
+sim_0996,Student founder,Other,13,4,13,3.3846
+sim_0997,Business owner,Other,15,6,15,3.2667
+sim_0998,Freelancer,Other,9,4,9,3.3333
+sim_0999,Student founder,Other,10,4,10,3.5
+sim_1000,Business owner,Other,13,5,13,3.2308

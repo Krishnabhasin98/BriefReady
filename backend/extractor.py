@@ -223,7 +223,7 @@ def is_hedged_in_clause(clause_text: str, match_idx: int) -> tuple[bool, Optiona
     # Also check trailing "maybe" / "if possible" right after the match within the same short sub-clause
     after = clause_text[match_idx : match_idx + 40]
     trailing = re.search(r"^\s*[^,.;\n]{0,25}\b(maybe|if possible)\b", after, re.I)
-    if trailing:
+    if trailing and not re.search(r"\b(?:and|but|with|plus)\b", trailing.group(0), re.I):
         return True, trailing.group(1)
     return False, None
 
@@ -441,15 +441,18 @@ def extract_candidates(original_request: str) -> tuple[list[CandidateExtraction]
             hedged, cue = is_hedged_in_clause(cl.text, lidx) if cl else (False, None)
             mq = fm.group(0)
             if neg:
+                before=original_request[cl.start:s] if cl else ""
+                neg_cues=list(NEGATION_CUE_RE.finditer(before))
+                ex_start=cl.start+neg_cues[-1].start() if cl and neg_cues else s
                 candidates.append(CandidateExtraction(
                     candidate_id=next_cid("cand"),
                     dimension="features",
                     brief_field_key="features",
                     title=f"Explicit exclusion: {label}",
                     summary=f'Client explicitly excluded "{label}" from scope.',
-                    quote=cl.text if cl else mq,
-                    start=cl.start if cl else s,
-                    end=cl.end if cl else e,
+                    quote=original_request[ex_start:e],
+                    start=ex_start,
+                    end=e,
                     vague_terms=[],
                     clarification_needed=None,
                     source_origin="client",
@@ -789,7 +792,7 @@ def extract_candidates(original_request: str) -> tuple[list[CandidateExtraction]
                 summary="Business domain or target audience cue stated in the request.",
                 quote=pq,
                 start=pm.start(),
-                end=pm.end(),
+                end=pm.start() + len(pq),  # Exclude trailing whitespace removed by strip().
                 vague_terms=[],
                 clarification_needed=None,
                 source_origin="client",
@@ -820,4 +823,6 @@ def extract_candidates(original_request: str) -> tuple[list[CandidateExtraction]
             proposed_status="confirmed",
         ))
 
+    from .scope_review import refine
+    refine(original_request, clauses, candidates, vague_hits, CandidateExtraction, next_cid)
     return candidates, vague_hits

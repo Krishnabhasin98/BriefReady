@@ -50,6 +50,11 @@ datasets/web_discovery_cache.json
 datasets/recommender_web_cache.json
 *.zip
 
-# model weights (rebuild with python -m backend.train_models)
+# model weights (rebuild with python -m backend.train_models; keep trained production artifacts)
 *.pt
 *.pth
+!backend/artifacts/*.pt
+artifacts/crops/
+
+# Phase 7 private local corrections and model registry
+.learning/

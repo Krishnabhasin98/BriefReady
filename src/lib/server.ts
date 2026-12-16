@@ -16,6 +16,9 @@ export interface ServerHealth {
   verifierLoaded: boolean;
   verifierAccuracy: number;
   webDiscoveryConfigured: boolean;
+  feasibilityAccuracy?: number;
+  effortMaeHours?: number;
+  inkloomBranded?: boolean;
 }
 
 const OFFLINE: ServerHealth = { online: false, verifierLoaded: false, verifierAccuracy: 0, webDiscoveryConfigured: false };
@@ -52,6 +55,9 @@ export async function checkHealth(): Promise<ServerHealth> {
       verifierLoaded: Boolean(data.dl_verifier_loaded),
       verifierAccuracy: Number(data.dl_validation_accuracy ?? 0),
       webDiscoveryConfigured: Boolean(data.adaption_web_configured),
+      feasibilityAccuracy: Number(data.feasibility_accuracy ?? 0),
+      effortMaeHours: Number(data.effort_mae_hours ?? 0),
+      inkloomBranded: Boolean(data.inkloom_ai_branded),
     };
   } catch {
     return OFFLINE;
@@ -121,7 +127,7 @@ export async function downloadPdf(analysis: BriefAnalysis): Promise<boolean> {
   try {
     const res = await request("/api/report/pdf", json(analysis), ANALYSE_TIMEOUT_MS);
     if (!res.ok) return false;
-    saveBlob(await res.blob(), "BriefReady_Triple_Verification_Report.pdf");
+    saveBlob(await res.blob(), "BriefReady_Quadra_Agile_Spec.pdf");
     return true;
   } catch {
     return false;
@@ -186,7 +192,7 @@ export async function exportWorkspacePdf(
     }
   }
 
-  saveBlob(buildClientPdfBlob(ws, estSummary), "BriefReady_Triple_Verification_Report.pdf");
+  saveBlob(buildClientPdfBlob(ws, estSummary), "BriefReady_Quadra_Agile_Spec.pdf");
   return { ok: true, via: "browser" };
 }
 
@@ -206,7 +212,10 @@ export interface FeedbackInput {
   clarityScore: number;
   approved: boolean;
   rating: number;
+  feedbackWords?: string;
   note: string;
+  requestSnippet?: string;
+  feasibilityScore?: number | null;
   manualEdits: number;
   counts: { confirmed: number; unclear: number; missing: number };
 }
@@ -220,7 +229,10 @@ export async function sendFeedback(f: FeedbackInput): Promise<FeedbackStats | nu
         clarity_score: f.clarityScore,
         approved: f.approved,
         rating: f.rating,
+        feedback_words: (f.feedbackWords ?? f.note).trim(),
         diagnostic_note: f.note,
+        request_snippet: f.requestSnippet ?? "",
+        feasibility_score: f.feasibilityScore ?? null,
         manual_edits_count: f.manualEdits,
         confirmed_count: f.counts.confirmed,
         unclear_count: f.counts.unclear,
@@ -230,6 +242,50 @@ export async function sendFeedback(f: FeedbackInput): Promise<FeedbackStats | nu
     );
     if (!res.ok) return null;
     return (await res.json()) as FeedbackStats;
+  } catch {
+    return null;
+  }
+}
+
+export interface FeedbackMiningSummary {
+  source_10k_rows: number;
+  baseline_mean_rating: number;
+  v3_predicted_mean_rating: number;
+  rating_lift_points: number;
+  baseline_confirmed_pct: number;
+  baseline_unclear_pct: number;
+  v3_reserved_passed: number;
+  v3_reserved_total: number;
+  v3_reserved_pct: number;
+  v3_sample_confirmed_pct: number;
+  v3_sample_unclear_pct: number;
+  v3_sample_total_pct: number;
+  live_user_csv_feedback_rows: number;
+  style_breakdown?: {
+    style: string;
+    sample_n: number;
+    v1_pass_pct: number;
+    v3_pass_pct: number;
+    v1_rating: number;
+    v3_rating: number;
+  }[];
+}
+
+export async function fetchFeedbackMiningStats(): Promise<FeedbackMiningSummary | null> {
+  try {
+    const res = await request("/api/feedback/mining", {}, HEALTH_TIMEOUT_MS * 3);
+    if (!res.ok) return null;
+    return (await res.json()) as FeedbackMiningSummary;
+  } catch {
+    return null;
+  }
+}
+
+export async function retrainFeedbackModel(): Promise<{ status: string; mining: FeedbackMiningSummary } | null> {
+  try {
+    const res = await request("/api/feedback/retrain", { method: "POST" }, 45000);
+    if (!res.ok) return null;
+    return (await res.json()) as { status: string; mining: FeedbackMiningSummary };
   } catch {
     return null;
   }
@@ -246,6 +302,7 @@ export async function fetchServerRecommendation(
       .map((p) => p.text)
       .slice(0, 6);
 
+    const feas = ws.insights?.feasibilitySummary ?? null;
     const res = await request(
       "/api/recommend",
       json({
@@ -259,6 +316,11 @@ export async function fetchServerRecommendation(
         missing_count: counts.missing,
         confirmed_features: confirmedFeatures,
         allow_live_web: allowLiveWeb,
+        feasibility_score: feas?.score ?? null,
+        ml_effort_low: feas?.mlEffortHoursLow ?? null,
+        ml_effort_high: feas?.mlEffortHoursHigh ?? null,
+        ml_risk_buffer: feas?.mlRiskBufferPct ?? null,
+        dependency_hours: feas?.hiddenDependencyHours ?? 0,
       }),
       ANALYSE_TIMEOUT_MS,
     );
@@ -268,4 +330,26 @@ export async function fetchServerRecommendation(
   } catch {
     return null;
   }
+}
+
+export async function sendCorrection(input: {
+  request: string;
+  analysis_id: string;
+  finding_id: string;
+  quote: string;
+  corrected: "confirmed" | "unclear";
+  reason: string;
+  consent: boolean;
+}): Promise<{ ok: boolean; message: string }> {
+  try {
+    const response = await request("/api/feedback/corrections", json(input), ANALYSE_TIMEOUT_MS);
+    const result = await response.json();
+    if (response.ok && typeof result.accepted === "boolean") {
+      return { ok: true, message: result.accepted
+        ? "Correction queued for review. Your current brief stays unchanged."
+        : "This correction has already been received." };
+    }
+    if (typeof result.detail === "string") return { ok: false, message: result.detail };
+  } catch { /* Preserve the form for a retry. */ }
+  return { ok: false, message: "Could not save the correction. Check the server and try again." };
 }

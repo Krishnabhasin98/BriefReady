@@ -4,7 +4,9 @@ import re
 from typing import Optional
 
 from .schemas import (
+    DependencyInsight,
     DomainContextSummary,
+    FeasibilitySummary,
     FinalVerdictReport,
     PrecautionaryLine,
     ReviewFinding,
@@ -18,6 +20,8 @@ def build_final_verdict(
     user_specifications: str,
     findings: list[ReviewFinding],
     domain_ctx: DomainContextSummary,
+    feasibility_summary: Optional[FeasibilitySummary] = None,
+    dependency_insights: Optional[list[DependencyInsight]] = None,
 ) -> FinalVerdictReport:
     active = [f for f in findings if not f.dismissed]
     confirmed = [f for f in active if f.status == "confirmed" and not f.title.startswith("Explicit exclusion")]
@@ -64,33 +68,44 @@ def build_final_verdict(
     for m in missing:
         unavailable_items.append(f"Missing: {m.title.replace('Missing: ', '')} — {m.summary}")
 
-    # 3. Three-Engine Clustered & DL-Verified Suggestions
+    # 3. Quadra Power Engine Clustered & DL-Verified Suggestions
     clusters: list[SuggestionCluster] = []
     clusters.append(SuggestionCluster(
         cluster="UI & Experience Direction (Market Standard)",
-        sourceTag="Engine A (Database) + Engine C (DL Verified)",
+        sourceTag="Engine A (Database) + Engine B (Inkloom AI)",
         items=domain_ctx.uiThemes or ["Clean responsive layout", "Accessible contrast & clear primary CTA"],
         note="Use only as visual starting points until the client shares brand guidelines or reference URLs.",
     ))
     clusters.append(SuggestionCluster(
         cluster="Recommended Architecture & Tech Stack",
-        sourceTag="Engine A (Database) + Engine C (DL Verified)",
+        sourceTag="Engine A (Database) + Engine C (BriefQuadNet)",
         items=domain_ctx.recommendedStacks or ["React + TypeScript frontend", "Python FastAPI backend"],
         note="Suggested stack aligned to current market standards—confirm hosting/CMS preferences with client.",
     ))
     if domain_ctx.suggestedPagesTbc:
         clusters.append(SuggestionCluster(
             cluster=f"Commonly Expected Pages ({domain_ctx.matchedCategory})",
-            sourceTag="Engine A + Engine B (Adaption AI)" if domain_ctx.adaptionWebTriggered else "Engine A (Database)",
+            sourceTag="Engine A + Engine B (Adaption AI × Inkloom AI)" if domain_ctx.adaptionWebTriggered else "Engine A (Database)",
             items=domain_ctx.suggestedPagesTbc,
             note="Not stated by client — present to client for confirmation before including in quote.",
         ))
     if domain_ctx.adaptionWebNotes:
         clusters.append(SuggestionCluster(
             cluster="Live Web Market Insights",
-            sourceTag="Engine B (Adaption AI Web)",
+            sourceTag="Engine B (Adaption AI × Inkloom AI Web)",
             items=domain_ctx.adaptionWebNotes,
             note="Fetched from live reference benchmarks; validate applicability with client.",
+        ))
+
+    if dependency_insights:
+        clusters.append(SuggestionCluster(
+            cluster=f"Dependency Knowledge Graph Prerequisites (+{sum(d.hiddenHours for d in dependency_insights)}h Hidden Scope)",
+            sourceTag="Engine A+ Graph (Unstated Prerequisites)",
+            items=[
+                f"{d.prerequisite} ({d.likelihoodPct}% likely, +{d.hiddenHours}h) — {d.rationale}"
+                for d in dependency_insights[:4]
+            ],
+            note="Engineering prerequisites implied by requested modules — convert to explicit paid items or Agile sprints before quoting.",
         ))
 
     # 4. Phased Development Roadmap
@@ -150,6 +165,17 @@ def build_final_verdict(
     # 5. Precautionary Advisories (Critical: warn developer NOT to blindly trust unstated guesses!)
     precautions: list[PrecautionaryLine] = []
     req_low = original_request.lower()
+
+    if feasibility_summary and feasibility_summary.conflicts:
+        for cf in feasibility_summary.conflicts[:2]:
+            precautions.append(PrecautionaryLine(
+                id=f"prec-{cf.id}",
+                severity="high" if cf.severity in ("critical", "high") else "medium",
+                missingTopic=f"[{feasibility_summary.riskTier.upper()}] {cf.title}",
+                clientGapStatement=cf.detail,
+                marketSuggestion=f"Engine D Feasibility Score: {feasibility_summary.score}/100 · ML Effort: {feasibility_summary.mlEffortHoursLow}–{feasibility_summary.mlEffortHoursHigh} hrs (+{feasibility_summary.mlRiskBufferPct}% buffer).",
+                developerAction=f"FEASIBILITY GUARD: {cf.mitigation}",
+            ))
 
     if "student" in req_low and not re.search(r"\b(k-?12|high school|middle school|college|university|grade \d|elementary|kids|adults)\b", req_low):
         precautions.append(PrecautionaryLine(

@@ -1,0 +1,91 @@
+brief_id,category,request,expected,target,quote,final,title,extracted_model
+C01,Website,We run a little art shop. Can the website feel modern without looking like a template?,confirmed,website,website,confirmed,Project format: Website,confirmed
+C01,Website,We run a little art shop. Can the website feel modern without looking like a template?,unclear,modern,modern,unclear,"Subjective visual direction (""modern"")",unclear
+C01,Website,We run a little art shop. Can the website feel modern without looking like a template?,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C02,Website,Please add a booking form. Maybe a map too if it fits.,confirmed,a booking form,a booking form,confirmed,Feature: Booking / scheduling flow,confirmed
+C02,Website,Please add a booking form. Maybe a map too if it fits.,unclear,Maybe a map,Maybe a map too if it fits,unclear,Needs clarification: Maybe a map too if it fits,unclear
+C02,Website,Please add a booking form. Maybe a map too if it fits.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C03,Website,"My client just messaged me: No blog, possibly a photo wall. Can you scope that?",confirmed,No blog,No blog,confirmed,Explicit exclusion: Blog / CMS publishing,confirmed
+C03,Website,"My client just messaged me: No blog, possibly a photo wall. Can you scope that?",unclear,possibly a photo wall,possibly a photo wall,unclear,Needs clarification: possibly a photo wall,unclear
+C03,Website,"My client just messaged me: No blog, possibly a photo wall. Can you scope that?",missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C04,Website,Stripe checkout is essential but customer profiles would be nice to have.,confirmed,Stripe checkout,Stripe checkout is essential but customer profiles would be nice to have,unclear,Needs clarification: Stripe checkout is essential but customer profiles would be nice to have,unclear
+C04,Website,Stripe checkout is essential but customer profiles would be nice to have.,unclear,customer profiles would be nice to have,Stripe checkout is essential but customer profiles would be nice to have,unclear,Needs clarification: Stripe checkout is essential but customer profiles would be nice to have,unclear
+C04,Website,Stripe checkout is essential but customer profiles would be nice to have.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C05,Website,Please use WordPress. The owner just said a few pages and went offline.,confirmed,WordPress,WordPress,confirmed,Platform / tool constraint: WordPress,confirmed
+C05,Website,Please use WordPress. The owner just said a few pages and went offline.,unclear,a few pages,a few pages,unclear,"Open-ended scope wording (""a few pages"")",unclear
+C05,Website,Please use WordPress. The owner just said a few pages and went offline.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C06,Website,The committee agreed on newsletter signup. The launch date is still undecided.,confirmed,newsletter signup,,unmatched,,
+C06,Website,The committee agreed on newsletter signup. The launch date is still undecided.,unclear,The launch date is still undecided,,unmatched,,
+C06,Website,The committee agreed on newsletter signup. The launch date is still undecided.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C07,Mobile app,Bhai Android pe banana hai. Shayad offline mode bhi.,confirmed,Android,,unmatched,,
+C07,Mobile app,Bhai Android pe banana hai. Shayad offline mode bhi.,unclear,Shayad offline mode bhi,Shayad offline mode bhi,unclear,Needs clarification: Shayad offline mode bhi,unclear
+C07,Mobile app,Bhai Android pe banana hai. Shayad offline mode bhi.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C08,Mobile app,We promised the team push notifications. Maybe SMS reminders if that works out.,confirmed,push notifications,,unmatched,,
+C08,Mobile app,We promised the team push notifications. Maybe SMS reminders if that works out.,unclear,Maybe SMS reminders,Maybe SMS reminders if that works out,unclear,Needs clarification: Maybe SMS reminders if that works out,unclear
+C08,Mobile app,We promised the team push notifications. Maybe SMS reminders if that works out.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C09,Mobile app,"For the coach app, please add a timer. We can pay around ₹60,000.",confirmed,a timer,,unmatched,,
+C09,Mobile app,"For the coach app, please add a timer. We can pay around ₹60,000.",unclear,"around ₹60,000","around ₹60,000",unclear,"Budget (approximate): around ₹60,000",unclear
+C09,Mobile app,"For the coach app, please add a timer. We can pay around ₹60,000.",missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C10,Mobile app,Someone suggested a sleek interface. We need offline mode for trips without reception.,confirmed,offline mode,,unmatched,,
+C10,Mobile app,Someone suggested a sleek interface. We need offline mode for trips without reception.,unclear,a sleek interface,Someone suggested a sleek interface,unclear,Needs clarification: Someone suggested a sleek interface,unclear
+C10,Mobile app,Someone suggested a sleek interface. We need offline mode for trips without reception.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C11,Mobile app,"About that running app, no GPS tracking. Maybe a step counter instead.",confirmed,no GPS tracking,no GPS tracking,confirmed,Explicit exclusion: no GPS tracking,confirmed
+C11,Mobile app,"About that running app, no GPS tracking. Maybe a step counter instead.",unclear,Maybe a step counter,Maybe a step counter instead,unclear,Needs clarification: Maybe a step counter instead,unclear
+C11,Mobile app,"About that running app, no GPS tracking. Maybe a step counter instead.",missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C12,Mobile app,The app must support voice notes. Our board wants the beta soon.,confirmed,voice notes,,unmatched,,
+C12,Mobile app,The app must support voice notes. Our board wants the beta soon.,unclear,soon,soon,unclear,"Unspecified timeline phrasing (""soon"")",unclear
+C12,Mobile app,The app must support voice notes. Our board wants the beta soon.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C13,Design,Please provide editable artwork. The colour scheme should look professional.,confirmed,editable artwork,editable artwork,confirmed,Requested item: editable artwork,confirmed
+C13,Design,Please provide editable artwork. The colour scheme should look professional.,unclear,professional,professional,unclear,"Subjective visual direction (""professional"")",unclear
+C13,Design,Please provide editable artwork. The colour scheme should look professional.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C14,Design,The exhibition needs three posters and maybe a handout.,confirmed,three posters,,unmatched,,
+C14,Design,The exhibition needs three posters and maybe a handout.,unclear,maybe a handout,maybe a handout,unclear,Needs clarification: maybe a handout,unclear
+C14,Design,The exhibition needs three posters and maybe a handout.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C15,Design,"Use navy blue. Can you stay near ₹8,000 for the brand kit?",confirmed,navy blue,navy blue,confirmed,Requested item: navy blue,confirmed
+C15,Design,"Use navy blue. Can you stay near ₹8,000 for the brand kit?",unclear,"near ₹8,000","Can you stay near ₹8,000 for the brand kit",unclear,"Needs clarification: Can you stay near ₹8,000 for the brand kit",unclear
+C15,Design,"Use navy blue. Can you stay near ₹8,000 for the brand kit?",missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C16,Design,No gradients please. Maybe a second version on a black background.,confirmed,No gradients,No gradients please,confirmed,Explicit exclusion: No gradients please,confirmed
+C16,Design,No gradients please. Maybe a second version on a black background.,unclear,Maybe a second version,Maybe a second version on a black background,unclear,Needs clarification: Maybe a second version on a black background,unclear
+C16,Design,No gradients please. Maybe a second version on a black background.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C17,Design,We picked a square format. Make the rest minimal.,confirmed,a square format,,unmatched,,
+C17,Design,We picked a square format. Make the rest minimal.,unclear,minimal,minimal,unclear,"Subjective visual direction (""minimal"")",unclear
+C17,Design,We picked a square format. Make the rest minimal.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C18,Design,Please deliver a print proof. Our director is considering a foil finish.,confirmed,a print proof,a print proof,confirmed,Requested item: a print proof,confirmed
+C18,Design,Please deliver a print proof. Our director is considering a foil finish.,unclear,considering a foil finish,considering a foil finish,unclear,Needs clarification: considering a foil finish,unclear
+C18,Design,Please deliver a print proof. Our director is considering a foil finish.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C19,Content,I require a glossary. Maybe add examples for the junior team.,confirmed,a glossary,a glossary,confirmed,Requested item: a glossary,confirmed
+C19,Content,I require a glossary. Maybe add examples for the junior team.,unclear,Maybe add examples,Maybe add examples for the junior team,unclear,Needs clarification: Maybe add examples for the junior team,unclear
+C19,Content,I require a glossary. Maybe add examples for the junior team.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C20,Content,No hashtags. We want the campaign to sound fresh.,confirmed,No hashtags,No hashtags,confirmed,Explicit exclusion: No hashtags,confirmed
+C20,Content,No hashtags. We want the campaign to sound fresh.,unclear,fresh,fresh,unclear,"Subjective visual direction (""fresh"")",unclear
+C20,Content,No hashtags. We want the campaign to sound fresh.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C21,Content,Include a short introduction. The editor says next month is fine.,confirmed,a short introduction,a short introduction,confirmed,Requested item: a short introduction,confirmed
+C21,Content,Include a short introduction. The editor says next month is fine.,unclear,next month,next month,unclear,"Unspecified timeline phrasing (""next month"")",unclear
+C21,Content,Include a short introduction. The editor says next month is fine.,missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C22,Content,We are planning two interviews. A transcript is optional.,confirmed,two interviews,,unmatched,,
+C22,Content,We are planning two interviews. A transcript is optional.,unclear,A transcript is optional,A transcript is optional,unclear,Needs clarification: A transcript is optional,unclear
+C22,Content,We are planning two interviews. A transcript is optional.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C23,Content,First pass should be 900 words. Our budget is flexible.,confirmed,900 words,,unmatched,,
+C23,Content,First pass should be 900 words. Our budget is flexible.,unclear,Our budget is flexible,Our budget is flexible,unclear,Needs clarification: Our budget is flexible,unclear
+C23,Content,First pass should be 900 words. Our budget is flexible.,missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C24,Content,The newsletter needs an author bio. Perhaps a quiz at the bottom?,confirmed,an author bio,,unmatched,,
+C24,Content,The newsletter needs an author bio. Perhaps a quiz at the bottom?,unclear,Perhaps a quiz,Perhaps a quiz at the bottom,unclear,Needs clarification: Perhaps a quiz at the bottom,unclear
+C24,Content,The newsletter needs an author bio. Perhaps a quiz at the bottom?,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C25,Other,Add CSV export. We are considering an audit log for our operations team.,confirmed,CSV export,CSV export,confirmed,Feature: Charts & CSV export,confirmed
+C25,Other,Add CSV export. We are considering an audit log for our operations team.,unclear,considering an audit log,considering an audit log for our operations team,unclear,Needs clarification: considering an audit log for our operations team,unclear
+C25,Other,Add CSV export. We are considering an audit log for our operations team.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C26,Other,The internal tool must work with PostgreSQL. Could add reminders in a future version.,confirmed,PostgreSQL,PostgreSQL,confirmed,Platform / tool constraint: PostgreSQL,confirmed
+C26,Other,The internal tool must work with PostgreSQL. Could add reminders in a future version.,unclear,Could add reminders,Could add reminders in a future version,unclear,Needs clarification: Could add reminders in a future version,unclear
+C26,Other,The internal tool must work with PostgreSQL. Could add reminders in a future version.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C27,Other,"Please include role permissions. Finance says ₹80,000 but procurement says ₹65,000.",confirmed,role permissions,role permissions,confirmed,Requested item: role permissions,confirmed
+C27,Other,"Please include role permissions. Finance says ₹80,000 but procurement says ₹65,000.",unclear,"Finance says ₹80,000 but procurement says ₹65,000","Finance says ₹80,000 but procurement says ₹65,000",unclear,"Needs clarification: Finance says ₹80,000 but procurement says ₹65,000",unclear
+C27,Other,"Please include role permissions. Finance says ₹80,000 but procurement says ₹65,000.",missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing
+C28,Other,Invoice tracker chahiye. No cloud storage. Shayad PDF export bhi.,confirmed,No cloud storage,No cloud storage,confirmed,Explicit exclusion: No cloud storage,confirmed
+C28,Other,Invoice tracker chahiye. No cloud storage. Shayad PDF export bhi.,unclear,Shayad PDF export bhi,Shayad PDF export bhi,unclear,Needs clarification: Shayad PDF export bhi,unclear
+C28,Other,Invoice tracker chahiye. No cloud storage. Shayad PDF export bhi.,missing,timeline,,missing,Missing: Target launch date & milestones,missing
+C29,Other,Please add a date filter. The manager says Friday but the client says Tuesday.,confirmed,a date filter,a date filter,confirmed,"Feature: Browse, search & filtering",confirmed
+C29,Other,Please add a date filter. The manager says Friday but the client says Tuesday.,unclear,The manager says Friday but the client says Tuesday,The manager says Friday but the client says Tuesday,unclear,Needs clarification: The manager says Friday but the client says Tuesday,unclear
+C29,Other,Please add a date filter. The manager says Friday but the client says Tuesday.,missing,budget,,missing,Missing: Budget range & commercial expectations,missing
+C30,Other,No public access for the register. Please get it done ASAP.,confirmed,No public access,,unmatched,,
+C30,Other,No public access for the register. Please get it done ASAP.,unclear,ASAP,ASAP,unclear,"Unspecified timeline phrasing (""ASAP"")",unclear
+C30,Other,No public access for the register. Please get it done ASAP.,missing,definitionOfDone,,missing,Missing: Definition of done & launch sign-off,missing

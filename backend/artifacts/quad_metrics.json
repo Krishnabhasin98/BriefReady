@@ -1,0 +1,10 @@
+{
+  "model": "BriefQuadProjectNet (Quadra Engine Feasibility + Effort + Trap Head)",
+  "total_requests": 110,
+  "train_requests": 88,
+  "val_requests": 22,
+  "feasibility_val_accuracy": 0.9091,
+  "effort_val_mae_hours": 6.43,
+  "trap_head_val_accuracy": 1.0,
+  "epochs": 55
+}

@@ -515,6 +515,84 @@
   gap: 10px;
 }
 
+.mlForecastStrip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--marble);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.mlForecastStrip[data-tier="Conflict Trap"],
+.mlForecastStrip[data-tier="Unrealistic"] {
+  border-left-color: var(--missing);
+  background: var(--missing-wash);
+}
+
+.mlForecastStrip[data-tier="Stretched"] {
+  border-left-color: var(--unclear);
+  background: var(--unclear-wash);
+}
+
+.secBadgePill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: #133526;
+  color: #fdf0d5;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.securityGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.securityCard {
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--pine, #133526);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.secTag {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.securityCard h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.securityCard p {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
 @media (max-width: 960px) {
   .pathGrid,
   .playbook,

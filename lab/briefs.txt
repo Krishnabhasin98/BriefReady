@@ -1,0 +1,105 @@
+# Website
+Our ceramics studio needs a [website] with a {modern} feel.
+Please build a [landing page] for a jazz festival. {Maybe add booking} if time permits.
+[No blog] on the florist site. Keep the layout {clean}.
+Launch our archive [in 3 weeks]. A {few pages} will do.
+We want a [contact form] and {possibly a newsletter} for the gallery.
+Meri tuition [website] ko {jaldi} launch karna hai.
+Our members need [login]. {Maybe payments} in phase two.
+[Budget capped at $2400] for the repair portal. Go live {soon}.
+Make the hostel [booking form] {simple} for first time visitors.
+For the museum [I will send the copy]. Can we go live {next month}?
+A [5 page] workshop site with {a sleek look} please.
+[No payments] through our charity site. We {might add a blog}.
+Our landscaping firm needs [WordPress] and {some pages} for case studies.
+The [menu] must show allergens. {Maybe online ordering} after launch.
+Ship the optician site by [Friday 12 Dec]. A {professional} finish matters.
+Sell prints with [Stripe checkout]. {Maybe customer accounts} too.
+[No login] for policy downloads. Make the government portal {easy to use}.
+[Budget is ₹45000]. We need a cooperative homepage {ASAP}.
+Rebuild our [Shopify] storefront with {a few sections} on the homepage.
+Add [search] to the journal archive. It should feel {like Google}.
+# Mobile app
+A hiking [mobile app] with {maybe offline maps} for remote walks.
+Ship an [Android] expense tracker with a {simple} interface.
+We require [push notifications] for bus delays. {Possibly add chat}.
+Build an [iOS] app to scan receipts. Need it {quickly}.
+A study planner with [no login] and {some screens} for revision.
+My dog walkers need [GPS tracking]. We {might add payments}.
+[No ads] in the bedtime app. Needs a {nice} theme.
+Train tickets must support [QR codes]. {Maybe a wallet} later.
+For our mobility app [I will send the logo]. Use a {modern} style.
+App mein [login] chahiye, {shayad chat bhi}.
+We have [6 screens] for the physiotherapy app. Launch {this month}.
+A [Flutter] app for gardeners with {AI-powered} disease detection.
+[Budget is $8000] for a driver app. Timing is {flexible}.
+[No payments] in our meal diary. {Maybe add export} for coaches.
+Our museum guide must include [audio playback]. {A few languages} should work.
+Build a [mobile app] for exam results. Keep it {fast and lightweight}.
+Deliver a bike rental app [in 4 weeks]. {Perhaps add coupons}.
+Support [Google login] in the mentoring app. Make onboarding {clean}.
+[Offline mode] is required at sea. Sync can come {later on}.
+Create an [Android] queue manager for barbers. {Maybe include reminders}.
+# Design
+We need a [logo] for a local choir. Make it {modern}.
+Design [3 screens] for a self checkout kiosk. Keep things {minimal}.
+Supply [Figma] files for a courier dashboard. {Maybe include icons}.
+Our runner club needs a [poster] {ASAP}.
+[No gradients] in the badge. It should look {professional}.
+A tea shop needs [packaging] with a {premium} finish.
+Please design [two banners] for our clinic. {Maybe add animation}.
+College fest ka [logo] {jaldi} bana do.
+Our brand kit must use [navy blue]. {Possibly add gold}.
+A [business card] for the founder, {simple} and readable.
+Design [a brochure] on recycling. {A few pages} should suffice.
+For our trade fair stand [I will send the photos]. Make it {sleek}.
+Design [12 icons] for a budgeting tool. We {might need dark mode}.
+[Budget is $650] for the mascot. It should feel {friendly}.
+Redesign the pricing table in [Figma] {next month}.
+Deliver a [PDF] invitation. {Maybe a print version} as well.
+Create [wireframes] for tutor onboarding with {some screens} for parents.
+Use [no stock images] for the album cover. Aim for {something bold}.
+We need a [style guide] for an indie game {soon}.
+Prepare [a pitch deck] for investors. {Maybe include charts}.
+# Content
+Write [four articles] on sustainable homes in a {professional} tone.
+Our college needs [a newsletter] {this week}.
+Write a [blog] for travellers. {Maybe include interviews}.
+A [500 word] product guide with {a few examples}.
+[No hashtags] in our product posts. Keep the voice {warm and professional}.
+[Budget is $350] for a launch email. Can you start {soon}?
+Podcast ke liye [script] {jaldi} chahiye.
+Write [FAQ] copy for solar buyers. {Possibly add a glossary}.
+For the apprenticeship guide [I will send the copy]. Make it {simple}.
+Prepare [three captions] for a bakery. {Maybe use emojis}.
+Write [SEO] titles for a furniture catalogue. Need results {quickly}.
+We need a [press release] for our new branch. {Maybe translate it}.
+Edit the cycling story to [800 words]. Make the opening {attractive}.
+Summarize our annual report in [Hindi]. {A few sections} need charts.
+[No pricing] in the welcome email. {Maybe mention discounts}.
+We need [a video script] for dentists with a {clean} opening.
+Write [10 posts] for the science fair {ASAP}.
+Draft [a case study] about logistics. We {might add testimonials}.
+A [landing page] headline for chess players with {some variations}.
+Write [a manual] for the new scanner. Diagrams are {nice to have}.
+# Other
+Build a [dashboard] for warehouse stock. {Maybe add alerts}.
+Set up [automated emails] for volunteers with {a few templates}.
+We need [CSV export] from payroll {quickly}.
+Configure [a chatbot] for admissions. It should be {AI-powered}.
+Build a [booking system] for badminton courts. {No idea about timing}.
+[No login] for a public survey. It needs a {simple} flow.
+[Budget is ₹90000] for inventory migration. Finish {next month}.
+Create a [Python] script to organize invoices. {Perhaps add OCR}.
+[No payments] in the ticket kiosk. {Maybe accept donations} elsewhere.
+Set up a [CRM] for estate agents. Keep onboarding {short and easy}.
+Warehouse mein [barcode scanner] chahiye {jaldi}.
+Prepare [a spreadsheet] for monthly rent. {Maybe include graphs}.
+We need [API integration] for parcel tracking {soon}.
+[Email reminders] are required for appointments. We {might need SMS}.
+Migrate the alumni database to [PostgreSQL]. {A few tables} need cleanup.
+Create [a report] of daily orders with a {modern} layout.
+Add [search] to the internal help desk. {Possibly add filters}.
+Build [a calculator] for solar savings. Make it {like Excel}.
+Plan [a workshop] about online teaching. {Maybe record it}.
+Set up [a calendar] for community events. {Maybe allow RSVPs}.

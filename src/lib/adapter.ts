@@ -11,13 +11,16 @@
  * and counted, never shown.
  */
 import type {
+  AgileSprintItem,
   BriefAnalysis,
   BriefDimension,
   BriefFieldKey,
   ChecklistItem,
   ClientQuestion,
+  DependencyInsight,
   DomainContextSummary,
   EngineTrace,
+  FeasibilitySummary,
   FinalVerdictReport,
   PillarScore,
   ReviewFinding,
@@ -39,6 +42,9 @@ export interface Insights {
   /** Only what the server reports. The browser engine has no traces to show. */
   traces: EngineTrace[];
   verifier: VerifierSummary | null;
+  dependencyInsights?: DependencyInsight[];
+  feasibilitySummary?: FeasibilitySummary | null;
+  agileSprints?: AgileSprintItem[];
   userSpecifications: string;
   referenceUrl: string;
   /** The untouched result, sent back to the server for the PDF and re-checks. */
@@ -179,6 +185,9 @@ export function toInsights(
     domain: engine === "server" ? (a.domainContext ?? null) : null,
     traces: engine === "server" ? (a.engineTraces ?? []) : [],
     verifier: engine === "server" ? (a.verifierSummary ?? null) : null,
+    dependencyInsights: engine === "server" ? (a.dependencyInsights ?? []) : [],
+    feasibilitySummary: engine === "server" ? (a.feasibilitySummary ?? null) : null,
+    agileSprints: engine === "server" ? (a.agileSprints ?? []) : [],
     userSpecifications: extras.userSpecifications,
     referenceUrl: extras.referenceUrl,
     analysis: a,

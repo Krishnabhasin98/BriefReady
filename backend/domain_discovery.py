@@ -17,6 +17,7 @@ from .schemas import DomainContextSummary, EngineTrace
 ROOT_DIR = Path(__file__).resolve().parent.parent
 BENCHMARKS_PATH = ROOT_DIR / "datasets" / "briefready_domain_benchmarks.json"
 REQUESTS_DATASET_PATH = ROOT_DIR / "datasets" / "briefready_client_requests_dataset.jsonl"
+EXPANDED_DATASET_PATH = ROOT_DIR / "datasets" / "briefready_expanded_corpus.jsonl"
 WEB_BENCHMARKS_PATH = ROOT_DIR / "datasets" / "briefready_domain_benchmarks_web.json"
 WEB_CACHE_PATH = ROOT_DIR / "datasets" / "web_discovery_cache.json"
 
@@ -41,12 +42,13 @@ class DomainDiscoveryEngine:
             self.web_refs = json.loads(WEB_BENCHMARKS_PATH.read_text(encoding="utf-8"))
 
         self.dataset_cases: list[dict] = []
-        if REQUESTS_DATASET_PATH.exists():
-            self.dataset_cases = [
-                json.loads(line)
-                for line in REQUESTS_DATASET_PATH.read_text(encoding="utf-8").splitlines()
-                if line.strip()
-            ]
+        for ds_path in (REQUESTS_DATASET_PATH, EXPANDED_DATASET_PATH):
+            if ds_path.exists():
+                self.dataset_cases.extend(
+                    json.loads(line)
+                    for line in ds_path.read_text(encoding="utf-8").splitlines()
+                    if line.strip()
+                )
 
         self._corpus_docs = [
             f"{b['category']} {' '.join(b.get('keywords', []))} {' '.join(b.get('typical_pages', []))} {' '.join(b.get('common_features', []))}"
@@ -250,12 +252,12 @@ class DomainDiscoveryEngine:
         t_b = round((time.perf_counter() - t1) * 1000.0, 2)
         trace_b = EngineTrace(
             engineId="engine_b_adaption",
-            name="Engine B · Adaption AI",
-            role="Extracts adaptive market standards & reference structures from web",
+            name="Engine B · Adaption AI Web",
+            role="Extracts adaptive market & structural site benchmarks",
             status=web_status,  # type: ignore[arg-type]
             latencyMs=t_b,
             summary=(
-                f"Adaption AI extracted {len(adaption_notes)} web insights & {len(ref_urls)} reference benchmarks."
+                f"Adaption AI extracted {len(adaption_notes)} live/cached insights & {len(ref_urls)} reference benchmarks."
                 if adaption_notes
                 else f"Retrieved {len(ref_urls)} cached Adaption AI reference benchmarks."
             ),

@@ -1,0 +1,26 @@
+{
+  "run": "51c7de2eacbb440182cd281298bd0888",
+  "created": "2026-12-16T14:39:57.451821+00:00",
+  "parent": "68d1a7715549d348e31cefa784e1dc97ad79d1b9dca4eb4ff4ef3c1296d13bc4",
+  "checkpoint": "4abe36a39d79d452ae42856ca0ada73478990d45cd210f01e5eaafd928ad34da",
+  "review_ids": [
+    "161004cd3c1747a796bbda5840cbe964",
+    "74ac69ebaf41467680e2a332b9fd0eb0"
+  ],
+  "before": {
+    "pairs": 3036,
+    "correct": 3034,
+    "macro_f1": 0.9993409126746761,
+    "false_confirmations": 1
+  },
+  "after": {
+    "pairs": 3036,
+    "correct": 3034,
+    "macro_f1": 0.9993409126746761,
+    "false_confirmations": 1
+  },
+  "eligible": false,
+  "source": "temporary_synthetic_test",
+  "rejected": 1,
+  "baseline_restored": true
+}

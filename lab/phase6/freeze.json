@@ -1,0 +1,41 @@
+{
+  "before": {
+    "backend/__init__.py": "ddb156e9a3200c871f5c42cf6231caa3879b35c29e9e94727d46efd0ecf44256",
+    "backend/artifacts/dl_metrics.json": "28ca3aca5a6a5e5fe2616203451e6daa92757c8e274c2c476114d0efc6919d0f",
+    "backend/artifacts/dl_verifier.pt": "d2c60f5e26934dcba7ec7030f50b777c4a2f1101f3220b8cd921e3f1902ec9cf",
+    "backend/combined_analyzer.py": "1b79c56e1e43a4a662a3a1ff31f2e803e3a3a2209f4d2e95f4e53ad30eb565c7",
+    "backend/dl_verifier.py": "b7863b7aec10c773f5b576f56ec6eab3be5239ccdb933fa663402e252bdd89d8",
+    "backend/domain_discovery.py": "3ab2784588351183fdf2e9a8d5e9a7f56de9df574cd021f59c14dd82509d6733",
+    "backend/extractor.py": "940223107b7213bc853fd1780b5353ece094bb01528c2ddb0df94a9db15adca7",
+    "backend/feedback_store.py": "f6ec9b4174fadffecd26fe90cbf1cd3f0c2bff15e808c21e33993d80f9a5cbdb",
+    "backend/main.py": "b76e6ccceec5a913aae51bd7d1f720c59f172e245f5b7e488c14f5293a901b91",
+    "backend/pdf_report.py": "1a604817dc48ebb587806f37e33e6d30e5fdb4d5489cde69105cf967d5bf759d",
+    "backend/pipeline.py": "6c1612aae852db700cfe060d6d9d09018eb0e16b1c4ab1e3df7bee11b3d42cfb",
+    "backend/recommender.py": "d10f9f1627a2bf42bde3300a88cc0c5baea98b62523046b11a35bb023a8ed1f9",
+    "backend/schemas.py": "dae04d6e0dc4fd17bad99cebe0a2ba2ffd0d18f2f13afddd0346dd1b3bdddcd8",
+    "backend/tests/test_pipeline.py": "11b4585ef45c1e5425042abd42d209b211ca1d20779ce745c515f86a024d3f8a",
+    "backend/train_models.py": "67682fcb985ee217ced86042cd61d29f083526c191d7fc8fd8bbe6f88e90f1af",
+    "backend/verdict_builder.py": "5936ae21c7dc1c9924cf147a664a6c13a212a0fca3a3c2234ffc3e776c4e5981"
+  },
+  "after": {
+    "backend/__init__.py": "ddb156e9a3200c871f5c42cf6231caa3879b35c29e9e94727d46efd0ecf44256",
+    "backend/artifacts/dl_metrics.json": "ffd349128ca486cef8de051263b78ca8dac4de1c86a6d22d4a371d8549a73153",
+    "backend/artifacts/dl_verifier.pt": "68d1a7715549d348e31cefa784e1dc97ad79d1b9dca4eb4ff4ef3c1296d13bc4",
+    "backend/combined_analyzer.py": "1b79c56e1e43a4a662a3a1ff31f2e803e3a3a2209f4d2e95f4e53ad30eb565c7",
+    "backend/development.py": "80fa2bd850e470a002281f91aa0c948beeea1c776e73c8a0f1df312ffcee631f",
+    "backend/dl_verifier.py": "0bcfed8f25e1d97bc5f1cf389a5508e3aaf48f7ae3a2e8fb0a822609f88e124d",
+    "backend/domain_discovery.py": "3ab2784588351183fdf2e9a8d5e9a7f56de9df574cd021f59c14dd82509d6733",
+    "backend/extractor.py": "2e1f1ab59915dc4b774d590c46fea45ba8a42be09f68998a797644f1cc542cc2",
+    "backend/feedback_store.py": "f6ec9b4174fadffecd26fe90cbf1cd3f0c2bff15e808c21e33993d80f9a5cbdb",
+    "backend/main.py": "b76e6ccceec5a913aae51bd7d1f720c59f172e245f5b7e488c14f5293a901b91",
+    "backend/pdf_report.py": "1a604817dc48ebb587806f37e33e6d30e5fdb4d5489cde69105cf967d5bf759d",
+    "backend/pipeline.py": "6c1612aae852db700cfe060d6d9d09018eb0e16b1c4ab1e3df7bee11b3d42cfb",
+    "backend/recommender.py": "d10f9f1627a2bf42bde3300a88cc0c5baea98b62523046b11a35bb023a8ed1f9",
+    "backend/schemas.py": "dae04d6e0dc4fd17bad99cebe0a2ba2ffd0d18f2f13afddd0346dd1b3bdddcd8",
+    "backend/scope_review.py": "1b011903b2ff0e79e875563a46bf4aef6ef978e6a0a68637f641f12fc4bd5590",
+    "backend/scope_signals.py": "317cdeed8549d0a5e0f25c48fc7581ecb11f56c8a4f57864c44a230974e4cab7",
+    "backend/tests/test_pipeline.py": "11b4585ef45c1e5425042abd42d209b211ca1d20779ce745c515f86a024d3f8a",
+    "backend/train_models.py": "61083d3fd48871e91bddb520fba71fefeda76a250e39d653deecad2996f627d3",
+    "backend/verdict_builder.py": "5936ae21c7dc1c9924cf147a664a6c13a212a0fca3a3c2234ffc3e776c4e5981"
+  }
+}

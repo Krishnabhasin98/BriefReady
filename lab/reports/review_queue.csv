@@ -1,0 +1,91 @@
+brief_id,category,expected,target,reason,overlap,request
+H009,Website,confirmed,booking form,partial or invalid span,confirmed [booking],Make the hostel booking form simple for first time visitors.
+H011,Website,unclear,a sleek look,partial or invalid span,unclear [sleek],A 5 page workshop site with a sleek look please.
+H021,Mobile app,confirmed,mobile app,wrong status,unclear [mobile app],A hiking mobile app with maybe offline maps for remote walks.
+H021,Mobile app,unclear,maybe offline maps,no overlapping span,,A hiking mobile app with maybe offline maps for remote walks.
+H022,Mobile app,confirmed,Android,no overlapping span,,Ship an Android expense tracker with a simple interface.
+H023,Mobile app,confirmed,push notifications,no overlapping span,,We require push notifications for bus delays. Possibly add chat.
+H023,Mobile app,unclear,Possibly add chat,no overlapping span,,We require push notifications for bus delays. Possibly add chat.
+H026,Mobile app,confirmed,GPS tracking,no overlapping span,,My dog walkers need GPS tracking. We might add payments.
+H028,Mobile app,confirmed,QR codes,no overlapping span,,Train tickets must support QR codes. Maybe a wallet later.
+H028,Mobile app,unclear,Maybe a wallet,no overlapping span,,Train tickets must support QR codes. Maybe a wallet later.
+H030,Mobile app,unclear,shayad chat bhi,no overlapping span,,"App mein login chahiye, shayad chat bhi."
+H033,Mobile app,unclear,flexible,no overlapping span,,Budget is $8000 for a driver app. Timing is flexible.
+H034,Mobile app,unclear,Maybe add export,no overlapping span,,No payments in our meal diary. Maybe add export for coaches.
+H035,Mobile app,confirmed,audio playback,no overlapping span,,Our museum guide must include audio playback. A few languages should work.
+H035,Mobile app,unclear,A few languages,no overlapping span,,Our museum guide must include audio playback. A few languages should work.
+H036,Mobile app,unclear,fast and lightweight,partial or invalid span,unclear [fast],Build a mobile app for exam results. Keep it fast and lightweight.
+H037,Mobile app,unclear,Perhaps add coupons,no overlapping span,,Deliver a bike rental app in 4 weeks. Perhaps add coupons.
+H038,Mobile app,confirmed,Google login,partial or invalid span,confirmed [login],Support Google login in the mentoring app. Make onboarding clean.
+H039,Mobile app,confirmed,Offline mode,no overlapping span,,Offline mode is required at sea. Sync can come later on.
+H039,Mobile app,unclear,later on,no overlapping span,,Offline mode is required at sea. Sync can come later on.
+H040,Mobile app,confirmed,Android,no overlapping span,,Create an Android queue manager for barbers. Maybe include reminders.
+H040,Mobile app,unclear,Maybe include reminders,no overlapping span,,Create an Android queue manager for barbers. Maybe include reminders.
+H043,Design,unclear,Maybe include icons,no overlapping span,,Supply Figma files for a courier dashboard. Maybe include icons.
+H044,Design,confirmed,poster,no overlapping span,,Our runner club needs a poster ASAP.
+H045,Design,confirmed,No gradients,no overlapping span,,No gradients in the badge. It should look professional.
+H046,Design,confirmed,packaging,no overlapping span,,A tea shop needs packaging with a premium finish.
+H046,Design,unclear,premium,no overlapping span,,A tea shop needs packaging with a premium finish.
+H047,Design,confirmed,two banners,no overlapping span,,Please design two banners for our clinic. Maybe add animation.
+H047,Design,unclear,Maybe add animation,no overlapping span,,Please design two banners for our clinic. Maybe add animation.
+H049,Design,confirmed,navy blue,no overlapping span,,Our brand kit must use navy blue. Possibly add gold.
+H049,Design,unclear,Possibly add gold,no overlapping span,,Our brand kit must use navy blue. Possibly add gold.
+H050,Design,confirmed,business card,no overlapping span,,"A business card for the founder, simple and readable."
+H051,Design,confirmed,a brochure,no overlapping span,,Design a brochure on recycling. A few pages should suffice.
+H053,Design,confirmed,12 icons,no overlapping span,,Design 12 icons for a budgeting tool. We might need dark mode.
+H053,Design,unclear,might need dark mode,no overlapping span,,Design 12 icons for a budgeting tool. We might need dark mode.
+H054,Design,unclear,friendly,no overlapping span,,Budget is $650 for the mascot. It should feel friendly.
+H056,Design,confirmed,PDF,no overlapping span,,Deliver a PDF invitation. Maybe a print version as well.
+H056,Design,unclear,Maybe a print version,no overlapping span,,Deliver a PDF invitation. Maybe a print version as well.
+H057,Design,confirmed,wireframes,no overlapping span,,Create wireframes for tutor onboarding with some screens for parents.
+H058,Design,confirmed,no stock images,no overlapping span,,Use no stock images for the album cover. Aim for something bold.
+H058,Design,unclear,something bold,no overlapping span,,Use no stock images for the album cover. Aim for something bold.
+H059,Design,confirmed,style guide,no overlapping span,,We need a style guide for an indie game soon.
+H060,Design,confirmed,a pitch deck,no overlapping span,,Prepare a pitch deck for investors. Maybe include charts.
+H061,Content,confirmed,four articles,no overlapping span,,Write four articles on sustainable homes in a professional tone.
+H062,Content,confirmed,a newsletter,partial or invalid span,confirmed [newsletter],Our college needs a newsletter this week.
+H063,Content,unclear,Maybe include interviews,no overlapping span,,Write a blog for travellers. Maybe include interviews.
+H064,Content,confirmed,500 word,no overlapping span,,A 500 word product guide with a few examples.
+H064,Content,unclear,a few examples,no overlapping span,,A 500 word product guide with a few examples.
+H065,Content,confirmed,No hashtags,no overlapping span,,No hashtags in our product posts. Keep the voice warm and professional.
+H067,Content,confirmed,script,no overlapping span,,Podcast ke liye script jaldi chahiye.
+H068,Content,confirmed,FAQ,no overlapping span,,Write FAQ copy for solar buyers. Possibly add a glossary.
+H068,Content,unclear,Possibly add a glossary,no overlapping span,,Write FAQ copy for solar buyers. Possibly add a glossary.
+H070,Content,confirmed,three captions,no overlapping span,,Prepare three captions for a bakery. Maybe use emojis.
+H070,Content,unclear,Maybe use emojis,no overlapping span,,Prepare three captions for a bakery. Maybe use emojis.
+H071,Content,confirmed,SEO,no overlapping span,,Write SEO titles for a furniture catalogue. Need results quickly.
+H072,Content,confirmed,press release,no overlapping span,,We need a press release for our new branch. Maybe translate it.
+H072,Content,unclear,Maybe translate it,no overlapping span,,We need a press release for our new branch. Maybe translate it.
+H073,Content,confirmed,800 words,no overlapping span,,Edit the cycling story to 800 words. Make the opening attractive.
+H074,Content,confirmed,Hindi,no overlapping span,,Summarize our annual report in Hindi. A few sections need charts.
+H075,Content,confirmed,No pricing,no overlapping span,,No pricing in the welcome email. Maybe mention discounts.
+H075,Content,unclear,Maybe mention discounts,no overlapping span,,No pricing in the welcome email. Maybe mention discounts.
+H076,Content,confirmed,a video script,no overlapping span,,We need a video script for dentists with a clean opening.
+H077,Content,confirmed,10 posts,no overlapping span,,Write 10 posts for the science fair ASAP.
+H078,Content,confirmed,a case study,no overlapping span,,Draft a case study about logistics. We might add testimonials.
+H079,Content,unclear,some variations,no overlapping span,,A landing page headline for chess players with some variations.
+H080,Content,confirmed,a manual,no overlapping span,,Write a manual for the new scanner. Diagrams are nice to have.
+H080,Content,unclear,nice to have,partial or invalid span,unclear [nice],Write a manual for the new scanner. Diagrams are nice to have.
+H081,Other,unclear,Maybe add alerts,no overlapping span,,Build a dashboard for warehouse stock. Maybe add alerts.
+H082,Other,confirmed,automated emails,no overlapping span,,Set up automated emails for volunteers with a few templates.
+H082,Other,unclear,a few templates,no overlapping span,,Set up automated emails for volunteers with a few templates.
+H084,Other,confirmed,a chatbot,no overlapping span,,Configure a chatbot for admissions. It should be AI-powered.
+H085,Other,unclear,No idea about timing,no overlapping span,,Build a booking system for badminton courts. No idea about timing.
+H088,Other,confirmed,Python,no overlapping span,,Create a Python script to organize invoices. Perhaps add OCR.
+H088,Other,unclear,Perhaps add OCR,no overlapping span,,Create a Python script to organize invoices. Perhaps add OCR.
+H090,Other,confirmed,CRM,no overlapping span,,Set up a CRM for estate agents. Keep onboarding short and easy.
+H090,Other,unclear,short and easy,no overlapping span,,Set up a CRM for estate agents. Keep onboarding short and easy.
+H091,Other,confirmed,barcode scanner,no overlapping span,,Warehouse mein barcode scanner chahiye jaldi.
+H092,Other,confirmed,a spreadsheet,no overlapping span,,Prepare a spreadsheet for monthly rent. Maybe include graphs.
+H092,Other,unclear,Maybe include graphs,no overlapping span,,Prepare a spreadsheet for monthly rent. Maybe include graphs.
+H093,Other,confirmed,API integration,no overlapping span,,We need API integration for parcel tracking soon.
+H094,Other,confirmed,Email reminders,no overlapping span,,Email reminders are required for appointments. We might need SMS.
+H094,Other,unclear,might need SMS,no overlapping span,,Email reminders are required for appointments. We might need SMS.
+H095,Other,unclear,A few tables,no overlapping span,,Migrate the alumni database to PostgreSQL. A few tables need cleanup.
+H096,Other,confirmed,a report,no overlapping span,,Create a report of daily orders with a modern layout.
+H097,Other,unclear,Possibly add filters,no overlapping span,,Add search to the internal help desk. Possibly add filters.
+H098,Other,confirmed,a calculator,no overlapping span,,Build a calculator for solar savings. Make it like Excel.
+H099,Other,confirmed,a workshop,no overlapping span,,Plan a workshop about online teaching. Maybe record it.
+H099,Other,unclear,Maybe record it,no overlapping span,,Plan a workshop about online teaching. Maybe record it.
+H100,Other,confirmed,a calendar,no overlapping span,,Set up a calendar for community events. Maybe allow RSVPs.
+H100,Other,unclear,Maybe allow RSVPs,no overlapping span,,Set up a calendar for community events. Maybe allow RSVPs.

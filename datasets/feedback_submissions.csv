@@ -1,0 +1,2 @@
+﻿timestamp,rating,approved,feedback_words,word_count,request_category,clarity_score,feasibility_score,confirmed_count,unclear_count,missing_count,manual_edits_count,request_snippet,diagnostic_note,model_version
+2026-12-16T17:03:19.188275+00:00,5,True,Caught impossible Friday trap clearly now,6,E-Commerce Storefront,59,30,12,0,6,0,"Build an e-commerce store with Stripe subscriptions, real-time analytics dashboard, AI chatbot, custom CMS, and mobile app by Friday for $500 using React, FastAPI, Figma and Postgr",Caught impossible Friday trap clearly now,quadra-v3

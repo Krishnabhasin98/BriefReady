@@ -1,0 +1,375 @@
+--- a/backend/extractor.py
++++ b/backend/extractor.py
+@@ -789,7 +789,7 @@
+                 summary="Business domain or target audience cue stated in the request.",
+                 quote=pq,
+                 start=pm.start(),
+-                end=pm.end(),
++                end=pm.start() + len(pq),  # Exclude trailing whitespace removed by strip().
+                 vague_terms=[],
+                 clarification_needed=None,
+                 source_origin="client",
+--- a/backend/artifacts/dl_metrics.json
++++ b/backend/artifacts/dl_metrics.json
+@@ -1,7 +1,35 @@
+ {
++  "feature_version": "text-v2",
++  "weights_sha256": "d2c60f5e26934dcba7ec7030f50b777c4a2f1101f3220b8cd921e3f1902ec9cf",
++  "dataset_sha256": "5873bb32028b3329e8eb8817a3cbe7b3d9bd22f6c30c54ef79c818df0e52988b",
++  "seed": 42,
++  "train_groups": [
++    "br-002",
++    "br-003",
++    "br-005",
++    "br-006",
++    "br-007",
++    "br-010",
++    "br-011",
++    "br-012",
++    "br-013",
++    "br-014",
++    "br-015",
++    "br-016",
++    "br-017",
++    "br-018",
++    "br-019",
++    "br-020"
++  ],
++  "validation_groups": [
++    "br-001",
++    "br-004",
++    "br-008",
++    "br-009"
++  ],
+   "model": "BriefVerifierNet (PyTorch MLP + LayerNorm)",
+-  "train_samples": 201,
+-  "val_samples": 51,
++  "train_samples": 153,
++  "val_samples": 39,
+   "train_requests": 16,
+   "val_requests": 4,
+   "train_accuracy": 1.0,
+--- a/backend/dl_verifier.py
++++ b/backend/dl_verifier.py
+@@ -10,7 +10,7 @@
+ import torch
+ import torch.nn as nn
+ 
+-from .extractor import CandidateExtraction
++from .extractor import CandidateExtraction, HEDGE_CUE_RE, NEGATION_CUE_RE, VAGUE_RULES
+ 
+ ROOT_DIR = Path(__file__).resolve().parent.parent
+ ARTIFACTS_DIR = ROOT_DIR / "backend" / "artifacts"
+@@ -85,6 +85,29 @@
+     return np.concatenate([u, v, diff, prod, struct], axis=0)
+ 
+ 
++FEATURE_VERSION = "text-v2"
++
++
++def observed_features(request: str, quote: str | None, candidate: str) -> np.ndarray:
++    """Use evidence text, never annotations, extractor status or a status-bearing title."""
++    text = quote or re.sub(r"^Missing:\s*", "", candidate, flags=re.I)
++    return encode_pair_features(
++        request, text, quote,
++        any(rule[1].search(text) for rule in VAGUE_RULES),
++        bool(HEDGE_CUE_RE.search(text)),
++        bool(NEGATION_CUE_RE.search(text)),
++        False,  # reserved slot to preserve input dimensions
++        bool(re.search(r"\d|[$₹€£]", text)),
++    )
++
++
++def rule_status(request: str, cand: CandidateExtraction) -> str:
++    if (cand.source_origin == "domain_benchmark" or not cand.quote
++            or cand.quote.lower() not in request.lower()):
++        return "missing"
++    return "unclear" if cand.is_hedged or cand.has_vague else "confirmed"
++
++
+ class BriefVerifierNet(nn.Module):
+     """Lightweight PyTorch neural verifier classifying (request, candidate) pairs."""
+ 
+@@ -114,65 +137,37 @@
+         self._load_if_available()
+ 
+     def _load_if_available(self) -> None:
+-        if MODEL_PATH.exists():
+-            state = torch.load(MODEL_PATH, map_location="cpu", weights_only=True)
+-            self.model.load_state_dict(state)
+-            self.model.eval()
+-            self.loaded = True
+-        if METRICS_PATH.exists():
+-            try:
+-                m = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+-                self.validation_accuracy = float(m.get("val_accuracy", 0.0))
+-            except Exception:
+-                pass
++        if not (MODEL_PATH.exists() and METRICS_PATH.exists()):
++            return
++        meta = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
++        if (meta.get("feature_version") != FEATURE_VERSION or
++                meta.get("weights_sha256") != hashlib.sha256(MODEL_PATH.read_bytes()).hexdigest()):
++            return
++        state = torch.load(MODEL_PATH, map_location="cpu", weights_only=True)
++        self.model.load_state_dict(state)
++        self.model.eval()
++        self.loaded = True
++        self.validation_accuracy = float(meta["val_accuracy"])
+ 
+-    def verify_candidate(
+-        self,
+-        original_request: str,
+-        cand: CandidateExtraction,
+-    ) -> Tuple[str, float, bool]:
+-        """
+-        Runs PyTorch neural inference AND enforces the Zero-Assumption Truth Gate.
+-        Returns (final_status, confidence, was_blocked_hallucination).
+-        """
+-        cand_text = f"{cand.title} {cand.quote or ''}".strip()
+-        feats = encode_pair_features(
+-            request_text=original_request,
+-            candidate_text=cand_text,
+-            quote=cand.quote,
+-            has_vague=cand.has_vague,
+-            has_hedge=cand.is_hedged,
+-            is_negated=cand.is_negated,
+-            is_domain_benchmark=(cand.source_origin == "domain_benchmark"),
+-            has_concrete_value=cand.has_concrete_value,
+-        )
++    def probabilities(self, request, quote, candidate):
++        if not self.loaded:
++            return None
++        features = observed_features(request, quote, candidate)
++        with torch.no_grad():
++            logits = self.model(torch.from_numpy(features).unsqueeze(0))
++            return torch.softmax(logits, dim=-1).squeeze(0).numpy()
+ 
+-        if self.loaded:
+-            self.model.eval()
+-            with torch.no_grad():
+-                logits = self.model(torch.from_numpy(feats).unsqueeze(0))
+-                probs = torch.softmax(logits, dim=-1).squeeze(0).numpy()
+-            pred_idx = int(np.argmax(probs))
+-            pred_label = LABELS[pred_idx]
+-            confidence = float(probs[pred_idx])
+-        else:
+-            pred_label = cand.proposed_status
+-            confidence = 0.78
++    def inspect_candidate(self, request, cand):
++        final = rule_status(request, cand)
++        probs = self.probabilities(request, cand.quote, cand.clarification_needed or cand.title)
++        raw = LABELS[int(probs.argmax())] if probs is not None else None
++        return {
++            "final": final, "raw": raw,
++            "raw_score": round(float(probs.max()), 4) if raw else None,
++            "final_score": round(float(probs[LABELS.index(final)]), 4) if raw else None,
++            "blocked": final == "missing" and raw == "confirmed",
++        }
+ 
+-        # HARD ZERO-ASSUMPTION TRUTH GATE:
+-        # 1. Domain benchmarks or claims without an exact verbatim quote in original_request
+-        #    can NEVER become "confirmed".
+-        quote_in_text = bool(cand.quote and cand.quote.lower() in original_request.lower())
+-        blocked_hallucination = False
+-
+-        if cand.source_origin == "domain_benchmark" or not quote_in_text:
+-            if pred_label == "confirmed":
+-                blocked_hallucination = True
+-            return "missing", round(max(confidence, 0.85), 3), blocked_hallucination
+-
+-        # 2. Hedged or vague expressions must stay "unclear"
+-        if cand.is_hedged or cand.has_vague:
+-            return "unclear", round(confidence, 3), False
+-
+-        # 3. Quote-backed explicit requirements / exclusions -> "confirmed"
+-        return "confirmed", round(max(confidence, 0.80 if pred_label == "confirmed" else confidence), 3), False
++    def verify_candidate(self, original_request: str, cand: CandidateExtraction) -> Tuple[str, float | None, bool]:
++        result = self.inspect_candidate(original_request, cand)
++        return result["final"], result["final_score"], result["blocked"]
+--- a/backend/pipeline.py
++++ b/backend/pipeline.py
+@@ -194,8 +194,10 @@
+         id_map: dict[str, str] = {}
+ 
+         for idx, cand in enumerate(combined, start=1):
+-            final_status, conf, blocked = self.dl_verifier.verify_candidate(request_text, cand)
+-            confidences.append(conf)
++            decision = self.dl_verifier.inspect_candidate(request_text, cand)
++            final_status, conf, blocked = decision["final"], decision["final_score"], decision["blocked"]
++            if conf is not None:
++                confidences.append(conf)
+             if blocked:
+                 blocked_count += 1
+             fid = f"f-{idx}"
+@@ -214,7 +216,9 @@
+                 source="quoted",
+                 briefFieldKey=cand.brief_field_key,  # type: ignore[arg-type]
+                 verifierConfidence=conf,
+-                verifierLabel=f"DL:{final_status.upper()} ({int(conf * 100)}%)",
++                verifierLabel=f"Rules: {final_status} | Model: {decision['raw'] or 'off'}",
++                modelPrediction=decision["raw"],
++                modelTopScore=decision["raw_score"],
+             ))
+ 
+         t_c = round((time.perf_counter() - t0) * 1000.0, 2)
+@@ -222,11 +226,13 @@
+ 
+         trace_c = EngineTrace(
+             engineId="engine_c_dl_verifier",
+-            name="Engine C · PyTorch DL Verifier",
++            name="Engine C · PyTorch + rules" if self.dl_verifier.loaded else "Engine C · Rules only",
+             role="Verifies client quotes vs. internet suggestions & compiles Final Verdict",
+             status="verified",
+             latencyMs=t_c,
+-            summary=f"Verified {len(findings)} signals (avg confidence {avg_conf}%, blocked {blocked_count} unquoted guesses from Confirmed).",
++            summary=(f"Rule checks on {len(findings)} signals. "
++                     + (f"Mean model score for rule labels {avg_conf}%, blocked {blocked_count} unsupported confirmations."
++                        if confidences else "Model unavailable.")),
+             highlights=[
+                 f"Confirmed: {sum(1 for f in findings if f.status == 'confirmed')}",
+                 f"Unclear: {sum(1 for f in findings if f.status == 'unclear')}",
+@@ -268,6 +274,8 @@
+                 f.status = "confirmed"
+                 f.source = "manual_clarification"
+                 f.resolvedAnswer = ans
++                f.verifierConfidence = None
++                f.verifierLabel = "USER-VERIFIED"
+                 f.summary = f"Clarified manually: {ans}"
+                 f.clarificationNeeded = None
+ 
+@@ -297,7 +305,7 @@
+         fb_stats = self.feedback_store.get_stats()
+ 
+         verifier_sum = VerifierSummary(
+-            modelName="BriefVerifierNet (PyTorch)",
++            modelName="BriefVerifierNet (PyTorch)" if self.dl_verifier.loaded else "Rules only (no model)",
+             validationAccuracy=round(self.dl_verifier.validation_accuracy * 100.0, 1),
+             avgConfidence=avg_conf,
+             verifiedConfirmed=sum(1 for f in findings if f.status == "confirmed" and not f.dismissed),
+--- a/backend/schemas.py
++++ b/backend/schemas.py
+@@ -61,6 +61,8 @@
+     briefFieldKey: Optional[BriefFieldKey] = None
+     verifierConfidence: Optional[float] = None
+     verifierLabel: Optional[str] = None
++    modelPrediction: Optional[str] = None
++    modelTopScore: Optional[float] = None
+ 
+ 
+ class BriefField(BaseModel):
+--- a/backend/train_models.py
++++ b/backend/train_models.py
+@@ -1,14 +1,9 @@
+-"""
+-Training pipeline for BriefReady's PyTorch Basic DL Verifier Engine (BriefVerifierNet).
+-
+-Trains directly on datasets/briefready_client_requests_dataset.jsonl + adversarial
+-hallucination negatives so the DL Verifier learns to distinguish quote-backed facts
+-from vague wording and unmentioned/scraped domain suggestions.
+-"""
+-
++"""Train from labelled briefs using the inference encoder and grouped splits."""
+ from __future__ import annotations
+ 
+ import json
++import hashlib
++import re
+ import random
+ from pathlib import Path
+ 
+@@ -24,58 +19,39 @@
+     METRICS_PATH,
+     MODEL_PATH,
+     BriefVerifierNet,
+-    encode_pair_features,
++    observed_features, FEATURE_VERSION,
+ )
+ 
+ ROOT_DIR = Path(__file__).resolve().parent.parent
+ DATASET_PATH = ROOT_DIR / "datasets" / "briefready_client_requests_dataset.jsonl"
+-BENCHMARKS_PATH = ROOT_DIR / "datasets" / "briefready_domain_benchmarks.json"
+ 
+ 
+-def build_training_pairs() -> tuple[np.ndarray, np.ndarray, list[str]]:
+-    records = [json.loads(line) for line in DATASET_PATH.read_text(encoding="utf-8").splitlines() if line.strip()]
+-    benchmarks = json.loads(BENCHMARKS_PATH.read_text(encoding="utf-8")) if BENCHMARKS_PATH.exists() else []
+-    all_possible_features = [f for b in benchmarks for f in b.get("common_features", [])]
++def records():
++    return [json.loads(line) for line in DATASET_PATH.read_text(encoding="utf-8").splitlines() if line.strip()]
+ 
+-    X_list: list[np.ndarray] = []
+-    y_list: list[int] = []
+-    group_ids: list[str] = []
+ 
+-    for rec in records:
+-        req = rec["original_request"]
+-        rid = rec["id"]
++def group(rec):
++    return str(rec.get("family_id") or rec["id"])
+ 
+-        for c in rec.get("confirmed", []):
+-            cand_text = f"{c['point']} {c['quote']}"
+-            X_list.append(encode_pair_features(req, cand_text, c["quote"], False, False, "exclusion" in c["point"].lower(), False, True))
+-            y_list.append(0)
+-            group_ids.append(rid)
+ 
+-        for u in rec.get("unclear", []):
+-            cand_text = f"{u['vague_phrase']} {u['quote']}"
+-            is_h = any(h in u["quote"].lower() for h in ("maybe", "probably", "around", "roughly"))
+-            X_list.append(encode_pair_features(req, cand_text, u["quote"], True, is_h, False, False, False))
+-            y_list.append(1)
+-            group_ids.append(rid)
+-
+-        for m in rec.get("missing", []):
+-            X_list.append(encode_pair_features(req, m["decision_needed"], None, False, False, False, False, False))
+-            y_list.append(2)
+-            group_ids.append(rid)
+-
+-        for dom_sugg in rec.get("domain_suggestions_tbc", []):
+-            X_list.append(encode_pair_features(req, dom_sugg, None, False, False, False, True, False))
+-            y_list.append(2)
+-            group_ids.append(rid)
+-
+-        req_low = req.lower()
+-        unmentioned = [feat for feat in all_possible_features if feat.lower().split()[0] not in req_low]
+-        for feat in unmentioned[:3]:
+-            X_list.append(encode_pair_features(req, f"Domain suggestion: {feat}", None, False, False, False, True, False))
+-            y_list.append(2)
+-            group_ids.append(rid)
+-
+-    return np.stack(X_list), np.array(y_list, dtype=np.int64), group_ids
++def build_training_pairs():
++    rows, labels, groups = [], [], []
++    seen = {}
++    for rec in records():
++        req, gid = rec["original_request"], group(rec)
++        key = re.sub(r"\W+", "", req.casefold())
++        if seen.setdefault(key, gid) != gid:
++            raise ValueError("Duplicate request across groups")
++        for field in ("confirmed", "unclear", "missing", "domain_suggestions_tbc"):
++            for item in rec.get(field, []):
++                quote = item.get("quote") if isinstance(item, dict) else None
++                candidate = item.get("decision_needed", "") if isinstance(item, dict) else item
++                if not (quote or candidate):
++                    raise ValueError(f"Empty evidence in {gid}")
++                rows.append(observed_features(req, quote, candidate))
++                labels.append(LABELS.index("missing" if field == "domain_suggestions_tbc" else field))
++                groups.append(gid)
++    return np.stack(rows), np.asarray(labels, dtype=np.int64), groups
+ 
+ 
+ def train_dl_verifier(epochs: int = 45, seed: int = 42) -> dict:
+@@ -143,6 +119,12 @@
+     torch.save(model.state_dict(), MODEL_PATH)
+ 
+     metrics = {
++        "feature_version": FEATURE_VERSION,
++        "weights_sha256": hashlib.sha256(MODEL_PATH.read_bytes()).hexdigest(),
++        "dataset_sha256": hashlib.sha256(DATASET_PATH.read_bytes()).hexdigest(),
++        "seed": seed,
++        "train_groups": sorted(train_groups),
++        "validation_groups": sorted(set(groups) - train_groups),
+         "model": "BriefVerifierNet (PyTorch MLP + LayerNorm)",
+         "train_samples": int(len(y_train)),
+         "val_samples": int(len(y_val)),

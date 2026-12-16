@@ -8,13 +8,15 @@ from backend.schemas import FeedbackPayload
 client = TestClient(app)
 
 
-def test_health_and_three_engines():
+def test_health_and_quadra_engines():
     res = client.get("/api/health")
     assert res.status_code == 200
     data = res.json()
     assert data["status"] == "ok"
     assert data["dl_verifier_loaded"] is True
+    assert data["inkloom_ai_branded"] is True
     assert data["dataset_benchmarks"] >= 10
+    assert data["dataset_cases"] >= 100
 
 
 def test_climate_learning_app_verdict_and_precautionary_lines():
@@ -33,7 +35,10 @@ def test_climate_learning_app_verdict_and_precautionary_lines():
     assert "".join(s["text"] for s in body["annotatedSegments"]) == req
 
     engine_ids = [t["engineId"] for t in body["engineTraces"]]
-    assert engine_ids == ["engine_a_db", "engine_b_adaption", "engine_c_dl_verifier"]
+    assert engine_ids == ["engine_a_db", "engine_b_adaption", "engine_c_dl_verifier", "engine_d_feasibility"]
+    assert body["feasibilitySummary"] is not None
+    assert len(body["dependencyInsights"]) >= 1
+    assert len(body["agileSprints"]) == 4
 
     verdict = body["finalVerdict"]
     assert verdict is not None
@@ -105,7 +110,9 @@ def test_feedback_collection_only(tmp_path, monkeypatch):
     import backend.feedback_store as fb_mod
 
     temp_log = tmp_path / "feedback_test.jsonl"
+    temp_csv = tmp_path / "feedback_test.csv"
     monkeypatch.setattr(fb_mod, "FEEDBACK_LOG_PATH", temp_log)
+    monkeypatch.setattr(fb_mod, "FEEDBACK_CSV_PATH", temp_csv)
 
     res = client.post(
         "/api/feedback",
@@ -114,7 +121,9 @@ def test_feedback_collection_only(tmp_path, monkeypatch):
             "clarity_score": 45,
             "approved": True,
             "rating": 5,
+            "feedback_words": "Clear brief and helpful warnings",
             "diagnostic_note": "Helpful precautionary lines",
+            "request_snippet": "Build a student learning platform",
             "manual_edits_count": 0,
             "confirmed_count": 3,
             "unclear_count": 2,
@@ -123,6 +132,10 @@ def test_feedback_collection_only(tmp_path, monkeypatch):
     )
     assert res.status_code == 200
     stats = res.json()
+    assert stats["csvRowCount"] == 1
+    assert temp_csv.exists()
+    csv_txt = temp_csv.read_text(encoding="utf-8-sig")
+    assert "Clear brief and helpful warnings" in csv_txt
     assert stats["totalReviews"] == 1
     assert stats["acceptanceRate"] == 100.0
     assert stats["avgRating"] == 5.0
@@ -173,3 +186,47 @@ def test_recommender_engine_and_pdf_with_estimate():
     pdf_res = client.post("/api/report/pdf", json=base)
     assert pdf_res.status_code == 200
     assert pdf_res.content.startswith(b"%PDF")
+
+
+def test_engine_d_conflict_trap_and_dependency_graph():
+    req = (
+        "Build a simple basic e-commerce website with AI chatbot, OTP login, "
+        "Razorpay checkout, live delivery tracking and admin dashboard by next Friday under ₹15,000."
+    )
+    res = client.post("/api/analyze", json={"request_text": req, "allow_adaption_web": False})
+    assert res.status_code == 200
+    body = res.json()
+
+    feas = body["feasibilitySummary"]
+    assert feas is not None
+    assert feas["riskTier"] in ("Conflict Trap", "Unrealistic")
+    assert feas["score"] < 55
+    assert feas["timelinePressureIndex"] >= 1.5
+    assert feas["mlEffortHoursLow"] >= 30
+    assert len(feas["conflicts"]) >= 2
+
+    deps = body["dependencyInsights"]
+    assert len(deps) >= 2
+    assert sum(d["hiddenHours"] for d in deps) >= 14
+
+    rec_res = client.post(
+        "/api/recommend",
+        json={
+            "request_text": req,
+            "clarity_score": body["clarityScore"],
+            "confirmed_count": body["counts"]["confirmed"],
+            "unclear_count": body["counts"]["unclear"],
+            "missing_count": body["counts"]["missing"],
+            "feasibility_score": feas["score"],
+            "ml_effort_low": feas["mlEffortHoursLow"],
+            "ml_effort_high": feas["mlEffortHoursHigh"],
+            "ml_risk_buffer": feas["mlRiskBufferPct"],
+            "dependency_hours": feas["hiddenDependencyHours"],
+            "allow_live_web": False,
+        },
+    )
+    assert rec_res.status_code == 200
+    rec = rec_res.json()
+    assert rec["recommendedPathId"] == "lean_mvp"
+    assert rec["estimatorSeed"]["mlPredictedHoursLow"] == feas["mlEffortHoursLow"]
+    assert rec["estimatorSeed"]["dependencyHours"] == feas["hiddenDependencyHours"]

@@ -1,0 +1,1001 @@
+﻿task_id,brief_id,category,persona,language,style,v1_checks_passed,v1_rating,v3_checks_passed,v3_predicted_rating,efficiency_delta_checks,v3_feasibility_score,v3_risk_tier,v3_ml_effort_range,v3_feedback_summary
+T00001,S0185,Website,Freelancer,English,conflicting_deadline,1,3,3,5,2,89,Feasible,57-86h,V3 passed 3/3 checks cleanly
+T00011,S0086,Website,Freelancer,English,open_scope,2,4,3,5,1,87,Feasible,68-102h,V3 passed 3/3 checks cleanly
+T00021,S0607,Website,Freelancer,English,visual,2,4,3,5,1,82,Feasible,62-94h,V3 passed 3/3 checks cleanly
+T00031,S0008,Website,Freelancer,English,visual,2,4,3,5,1,87,Feasible,27-41h,V3 passed 3/3 checks cleanly
+T00041,S0938,Website,Freelancer,English,open_scope,3,5,3,5,0,87,Feasible,36-54h,V3 passed 3/3 checks cleanly
+T00051,S0754,Website,Business owner,English,tentative,2,4,3,5,1,79,Stretched,51-76h,V3 passed 3/3 checks cleanly
+T00061,S0861,Website,Business owner,English,budget,1,3,3,5,2,89,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T00071,S0896,Website,Business owner,English,comparison,1,3,3,5,2,87,Feasible,44-63h,V3 passed 3/3 checks cleanly
+T00081,S0610,Website,Business owner,English,visual,2,4,3,5,1,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T00091,S0346,Website,Agency lead,English,comparison,2,4,3,5,1,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T00101,S0882,Website,Project manager,English,conflicting_deadline,2,4,3,5,1,88,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T00111,S0828,Website,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,47-71h,V3 passed 3/3 checks cleanly
+T00121,S0405,Website,Student founder,English,tentative,1,3,3,5,2,88,Feasible,36-52h,V3 passed 3/3 checks cleanly
+T00131,S0362,Website,Student founder,English,budget,1,3,3,5,2,88,Feasible,35-53h,V3 passed 3/3 checks cleanly
+T00141,S0034,Website,Agency lead,English,conflicting_deadline,2,4,3,5,1,88,Feasible,87-95h,V3 passed 3/3 checks cleanly
+T00151,S0770,Website,Project manager,English,deadline,2,4,3,5,1,78,Stretched,39-56h,V3 passed 3/3 checks cleanly
+T00161,S0645,Website,Business owner,English,priority,2,4,3,5,1,87,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T00171,S0558,Website,Project manager,English,visual,1,3,3,5,2,85,Feasible,44-61h,V3 passed 3/3 checks cleanly
+T00181,S0527,Website,Student founder,English,conflicting_budget,2,4,3,5,1,88,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T00191,S0393,Website,Freelancer,English,priority,2,4,3,5,1,87,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T00201,S0482,Website,Freelancer,English,conflicting_deadline,2,4,3,5,1,88,Feasible,34-52h,V3 passed 3/3 checks cleanly
+T00211,S0503,Website,Agency lead,English,tentative,2,4,3,5,1,87,Feasible,41-61h,V3 passed 3/3 checks cleanly
+T00221,S0437,Website,Business owner,English,open_scope,3,5,3,5,0,88,Feasible,42-61h,V3 passed 3/3 checks cleanly
+T00231,S0543,Website,Project manager,English,priority,2,4,3,5,1,85,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T00241,S0390,Website,Business owner,English,open_scope,2,4,3,5,1,76,Stretched,28-42h,V3 passed 3/3 checks cleanly
+T00251,S0837,Website,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,42-63h,V3 passed 3/3 checks cleanly
+T00261,S0280,Website,Student founder,English,conflicting_budget,1,3,3,5,2,78,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T00271,S0268,Website,Project manager,English,deadline,2,4,3,5,1,80,Feasible,66-98h,V3 passed 3/3 checks cleanly
+T00281,S0520,Website,Agency lead,English,deadline,2,4,3,5,1,79,Stretched,38-54h,V3 passed 3/3 checks cleanly
+T00291,S0393,Website,Agency lead,English,priority,2,4,3,5,1,87,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T00301,S0957,Website,Freelancer,English,visual,3,5,3,5,0,76,Stretched,24-37h,V3 passed 3/3 checks cleanly
+T00311,S0607,Website,Student founder,English,visual,2,4,3,5,1,82,Feasible,62-94h,V3 passed 3/3 checks cleanly
+T00321,S0899,Website,Student founder,English,comparison,2,4,3,5,1,88,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T00331,S0603,Website,Business owner,English,tentative,2,4,3,5,1,87,Feasible,30-47h,V3 passed 3/3 checks cleanly
+T00341,S0032,Website,Student founder,English,conflicting_deadline,2,4,3,5,1,88,Feasible,74-112h,V3 passed 3/3 checks cleanly
+T00351,S0757,Website,Project manager,English,visual,3,5,3,5,0,88,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T00361,S0602,Website,Project manager,English,tentative,2,4,3,5,1,88,Feasible,36-55h,V3 passed 3/3 checks cleanly
+T00371,S0295,Website,Agency lead,English,priority,1,3,3,5,2,87,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T00381,S0421,Website,Freelancer,Hinglish,hinglish,2,4,3,5,1,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T00391,S0801,Website,Agency lead,English,tentative,2,4,3,5,1,88,Feasible,63-96h,V3 passed 3/3 checks cleanly
+T00401,S0442,Website,Project manager,English,priority,1,3,3,5,2,78,Stretched,49-72h,V3 passed 3/3 checks cleanly
+T00411,S0362,Website,Business owner,English,budget,1,3,3,5,2,88,Feasible,35-53h,V3 passed 3/3 checks cleanly
+T00421,S0760,Website,Business owner,English,visual,2,4,3,5,1,88,Feasible,30-44h,V3 passed 3/3 checks cleanly
+T00431,S0626,Website,Business owner,English,conflicting_budget,1,3,2,4,1,89,Feasible,58-87h,V3 passed 2/3 checks cleanly
+T00441,S0152,Website,Freelancer,English,tentative,2,4,3,5,1,88,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T00451,S0798,Website,Agency lead,English,comparison,2,4,3,5,1,87,Feasible,27-41h,V3 passed 3/3 checks cleanly
+T00461,S0873,Website,Student founder,Hinglish,hinglish,3,5,3,5,0,62,Stretched,49-81h,V3 passed 3/3 checks cleanly
+T00471,S0854,Website,Project manager,English,tentative,1,3,3,5,2,88,Feasible,39-59h,V3 passed 3/3 checks cleanly
+T00481,S0168,Website,Project manager,English,deadline,2,4,3,5,1,87,Feasible,30-46h,V3 passed 3/3 checks cleanly
+T00491,S0750,Website,Project manager,English,comparison,1,3,3,5,2,88,Feasible,44-64h,V3 passed 3/3 checks cleanly
+T00501,S0193,Website,Agency lead,English,priority,1,3,3,5,2,87,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T00511,S1000,Website,Agency lead,English,comparison,1,3,3,5,2,88,Feasible,31-45h,V3 passed 3/3 checks cleanly
+T00521,S0201,Website,Business owner,English,tentative,2,4,3,5,1,88,Feasible,60-93h,V3 passed 3/3 checks cleanly
+T00531,S0573,Website,Freelancer,Hinglish,hinglish,1,3,2,4,1,88,Feasible,53-79h,V3 passed 2/3 checks cleanly
+T00541,S0511,Website,Freelancer,English,budget,2,4,3,5,1,88,Feasible,47-70h,V3 passed 3/3 checks cleanly
+T00551,S0389,Website,Freelancer,English,open_scope,1,3,3,5,2,88,Feasible,49-71h,V3 passed 3/3 checks cleanly
+T00561,S0025,Website,Freelancer,Hinglish,hinglish,2,4,3,5,1,62,Unrealistic,69-105h,V3 passed 3/3 checks cleanly
+T00571,S0262,Website,Freelancer,English,budget,1,3,3,5,2,88,Feasible,61-94h,V3 passed 3/3 checks cleanly
+T00581,S0952,Website,Freelancer,English,tentative,3,5,3,5,0,81,Stretched,31-47h,V3 passed 3/3 checks cleanly
+T00591,S0932,Website,Freelancer,English,conflicting_deadline,1,3,3,5,2,89,Feasible,72-112h,V3 passed 3/3 checks cleanly
+T00601,S0391,Website,Agency lead,English,priority,2,4,3,5,1,81,Stretched,36-54h,V3 passed 3/3 checks cleanly
+T00611,S0697,Website,Student founder,English,comparison,1,3,3,5,2,88,Feasible,42-62h,V3 passed 3/3 checks cleanly
+T00621,S0718,Website,Agency lead,English,deadline,2,4,3,5,1,66,Stretched,47-71h,V3 passed 3/3 checks cleanly
+T00631,S0782,Website,Agency lead,English,conflicting_deadline,2,4,3,5,1,88,Feasible,30-46h,V3 passed 3/3 checks cleanly
+T00641,S0180,Website,Agency lead,English,conflicting_budget,2,4,3,5,1,88,Feasible,47-68h,V3 passed 3/3 checks cleanly
+T00651,S0454,Website,Student founder,English,tentative,2,4,3,5,1,88,Feasible,63-96h,V3 passed 3/3 checks cleanly
+T00661,S0606,Website,Student founder,English,visual,2,4,3,5,1,72,Stretched,71-107h,V3 passed 3/3 checks cleanly
+T00671,S0493,Website,Freelancer,English,priority,2,4,3,5,1,87,Feasible,36-56h,V3 passed 3/3 checks cleanly
+T00681,S0184,Website,Freelancer,English,conflicting_deadline,2,4,3,5,1,88,Feasible,87-95h,V3 passed 3/3 checks cleanly
+T00691,S0189,Website,Project manager,English,open_scope,2,4,3,5,1,88,Feasible,55-81h,V3 passed 3/3 checks cleanly
+T00701,S0851,Website,Agency lead,English,tentative,2,4,3,5,1,78,Stretched,34-52h,V3 passed 3/3 checks cleanly
+T00711,S0773,Website,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,88-96h,V3 passed 2/3 checks cleanly
+T00721,S0877,Website,Project manager,English,conflicting_budget,2,4,3,5,1,89,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T00731,S0918,Website,Project manager,English,deadline,2,4,3,5,1,78,Stretched,49-69h,V3 passed 3/3 checks cleanly
+T00741,S0296,Website,Business owner,English,comparison,1,3,3,5,2,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T00751,S0439,Website,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,56-83h,V3 passed 3/3 checks cleanly
+T00761,S0836,Website,Agency lead,English,open_scope,1,3,3,5,2,87,Feasible,50-75h,V3 passed 3/3 checks cleanly
+T00771,S0301,Website,Project manager,English,tentative,1,3,3,5,2,88,Feasible,49-74h,V3 passed 3/3 checks cleanly
+T00781,S0271,Website,Business owner,Hinglish,hinglish,1,3,3,5,2,78,Stretched,64-99h,V3 passed 3/3 checks cleanly
+T00791,S0678,Website,Student founder,English,conflicting_budget,1,3,3,5,2,87,Feasible,46-70h,V3 passed 3/3 checks cleanly
+T00801,S0351,Website,Student founder,English,tentative,1,3,3,5,2,88,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T00811,S0567,Website,Student founder,English,deadline,2,4,3,5,1,88,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T00821,S0241,Website,Project manager,English,priority,2,4,3,5,1,88,Feasible,63-96h,V3 passed 3/3 checks cleanly
+T00831,S0664,Website,Agency lead,English,budget,2,4,3,5,1,89,Feasible,53-79h,V3 passed 3/3 checks cleanly
+T00841,S0719,Website,Freelancer,English,deadline,3,5,3,5,0,76,Stretched,50-72h,V3 passed 3/3 checks cleanly
+T00851,S0569,Website,Freelancer,English,deadline,3,5,3,5,0,76,Stretched,52-76h,V3 passed 3/3 checks cleanly
+T00861,S0633,Website,Agency lead,English,conflicting_deadline,1,3,3,5,2,87,Feasible,34-53h,V3 passed 3/3 checks cleanly
+T00871,S0297,Website,Agency lead,English,comparison,1,3,3,5,2,88,Feasible,69-107h,V3 passed 3/3 checks cleanly
+T00881,S0126,Website,Business owner,English,conflicting_budget,1,3,2,4,1,89,Feasible,29-45h,V3 passed 2/3 checks cleanly
+T00891,S0164,Website,Business owner,English,budget,2,4,3,5,1,74,Stretched,60-94h,V3 passed 3/3 checks cleanly
+T00901,S0675,Website,Student founder,Hinglish,hinglish,1,3,2,4,1,78,Stretched,59-88h,V3 passed 2/3 checks cleanly
+T00911,S0922,Website,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T00921,S0345,Website,Agency lead,English,priority,1,3,3,5,2,88,Feasible,51-75h,V3 passed 3/3 checks cleanly
+T00931,S0861,Website,Project manager,English,budget,1,3,3,5,2,89,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T00941,S0533,Website,Student founder,English,conflicting_deadline,2,4,3,5,1,88,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T00951,S0808,Website,Freelancer,English,visual,3,5,3,5,0,87,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T00961,S0852,Website,Agency lead,English,tentative,1,3,3,5,2,78,Stretched,38-56h,V3 passed 3/3 checks cleanly
+T00971,S0529,Website,Project manager,English,conflicting_budget,2,4,3,5,1,89,Feasible,53-78h,V3 passed 3/3 checks cleanly
+T00981,S0714,Website,Project manager,English,budget,2,4,3,5,1,88,Feasible,47-70h,V3 passed 3/3 checks cleanly
+T00991,S0507,Website,Student founder,English,visual,3,5,3,5,0,88,Feasible,38-53h,V3 passed 3/3 checks cleanly
+T01001,S0624,Website,Student founder,Hinglish,hinglish,3,5,3,5,0,57,Unrealistic,76-84h,V3 passed 3/3 checks cleanly
+T01011,S0191,Website,Project manager,English,priority,1,3,3,5,2,88,Feasible,63-92h,V3 passed 3/3 checks cleanly
+T01021,S0755,Website,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T01031,S0605,Website,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T01041,S0780,Website,Student founder,English,conflicting_budget,1,3,3,5,2,74,Stretched,42-65h,V3 passed 3/3 checks cleanly
+T01051,S0887,Website,Student founder,English,open_scope,1,3,3,5,2,87,Feasible,25-39h,V3 passed 3/3 checks cleanly
+T01061,S0579,Website,Student founder,English,conflicting_budget,1,3,3,5,2,76,Stretched,61-91h,V3 passed 3/3 checks cleanly
+T01071,S0906,Website,Agency lead,English,visual,2,4,3,5,1,88,Feasible,46-68h,V3 passed 3/3 checks cleanly
+T01081,S0706,Website,Agency lead,English,visual,2,4,3,5,1,78,Stretched,66-99h,V3 passed 3/3 checks cleanly
+T01091,S0931,Website,Business owner,English,conflicting_deadline,1,3,2,4,1,89,Feasible,35-52h,V3 passed 2/3 checks cleanly
+T01101,S0079,Website,Business owner,English,conflicting_budget,1,3,3,5,2,89,Feasible,54-83h,V3 passed 3/3 checks cleanly
+T01111,S0325,Website,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,74-113h,V3 passed 2/3 checks cleanly
+T01121,S0995,Website,Business owner,English,priority,1,3,3,5,2,76,Stretched,41-59h,V3 passed 3/3 checks cleanly
+T01131,S0877,Website,Student founder,English,conflicting_budget,2,4,3,5,1,89,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T01141,S0663,Website,Student founder,English,budget,2,4,3,5,1,88,Feasible,24-40h,V3 passed 3/3 checks cleanly
+T01151,S0627,Website,Business owner,English,conflicting_budget,2,4,3,5,1,88,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T01161,S0465,Website,Business owner,English,budget,2,4,3,5,1,76,Stretched,45-65h,V3 passed 3/3 checks cleanly
+T01171,S0968,Website,Freelancer,English,deadline,2,4,3,5,1,87,Feasible,32-50h,V3 passed 3/3 checks cleanly
+T01181,S0845,Website,Business owner,English,priority,1,3,3,5,2,87,Feasible,42-60h,V3 passed 3/3 checks cleanly
+T01191,S0911,Website,Business owner,English,budget,2,4,3,5,1,79,Stretched,56-82h,V3 passed 3/3 checks cleanly
+T01201,S0793,Website,Agency lead,English,priority,1,3,3,5,2,85,Feasible,56-83h,V3 passed 3/3 checks cleanly
+T01211,S0452,Website,Business owner,English,tentative,2,4,3,5,1,88,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T01221,S0474,Website,Freelancer,Hinglish,hinglish,2,4,3,5,1,88,Feasible,69-103h,V3 passed 3/3 checks cleanly
+T01231,S0322,Website,Agency lead,Hinglish,hinglish,1,3,2,4,1,78,Stretched,65-101h,V3 passed 2/3 checks cleanly
+T01241,S0319,Website,Agency lead,English,deadline,3,5,3,5,0,88,Feasible,80-124h,V3 passed 3/3 checks cleanly
+T01251,S0479,Website,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,53-80h,V3 passed 3/3 checks cleanly
+T01261,S0720,Website,Project manager,English,deadline,2,4,3,5,1,89,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T01271,S0887,Website,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,25-39h,V3 passed 3/3 checks cleanly
+T01281,S0218,Website,Student founder,English,deadline,2,4,3,5,1,64,Unrealistic,61-91h,V3 passed 3/3 checks cleanly
+T01291,S0067,Website,Student founder,English,deadline,2,4,3,5,1,79,Stretched,37-56h,V3 passed 3/3 checks cleanly
+T01301,S0627,Website,Freelancer,English,conflicting_budget,2,4,3,5,1,88,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T01311,S0927,Website,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,43-62h,V3 passed 3/3 checks cleanly
+T01321,S0953,Website,Business owner,English,tentative,1,3,3,5,2,87,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T01331,S0811,Website,Business owner,English,budget,1,3,3,5,2,87,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T01341,S0418,Website,Student founder,English,deadline,2,4,3,5,1,72,Stretched,50-74h,V3 passed 3/3 checks cleanly
+T01351,S0210,Website,Project manager,English,visual,3,5,3,5,0,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T01361,S0600,Website,Agency lead,English,comparison,2,4,3,5,1,75,Stretched,44-62h,V3 passed 3/3 checks cleanly
+T01371,S0876,Website,Agency lead,English,conflicting_budget,2,4,3,5,1,89,Feasible,43-63h,V3 passed 3/3 checks cleanly
+T01381,S0192,Website,Agency lead,English,priority,2,4,3,5,1,79,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T01391,S0222,Website,Agency lead,Hinglish,hinglish,1,3,3,5,2,88,Feasible,62-98h,V3 passed 3/3 checks cleanly
+T01401,S0768,Website,Student founder,English,deadline,2,4,3,5,1,87,Feasible,59-88h,V3 passed 3/3 checks cleanly
+T01411,S0549,Website,Student founder,English,comparison,1,3,3,5,2,88,Feasible,59-85h,V3 passed 3/3 checks cleanly
+T01421,S0510,Website,Business owner,English,visual,2,4,3,5,1,87,Feasible,36-51h,V3 passed 3/3 checks cleanly
+T01431,S0191,Website,Business owner,English,priority,1,3,3,5,2,88,Feasible,63-92h,V3 passed 3/3 checks cleanly
+T01441,S0486,Website,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,67-107h,V3 passed 3/3 checks cleanly
+T01451,S0387,Website,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,29-43h,V3 passed 3/3 checks cleanly
+T01461,S0632,Website,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,41-64h,V3 passed 3/3 checks cleanly
+T01471,S0522,Website,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T01481,S0197,Website,Business owner,English,comparison,1,3,3,5,2,88,Feasible,42-61h,V3 passed 3/3 checks cleanly
+T01491,S0004,Website,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,64-101h,V3 passed 3/3 checks cleanly
+T01501,S0769,Website,Freelancer,English,deadline,2,4,3,5,1,88,Feasible,42-64h,V3 passed 3/3 checks cleanly
+T01511,S0587,Website,Project manager,English,open_scope,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T01521,S0989,Website,Project manager,English,open_scope,1,3,3,5,2,88,Feasible,78-124h,V3 passed 3/3 checks cleanly
+T01531,S0028,Website,Agency lead,English,conflicting_budget,1,3,3,5,2,87,Feasible,38-57h,V3 passed 3/3 checks cleanly
+T01541,S0239,Website,Business owner,English,open_scope,1,3,3,5,2,76,Stretched,55-83h,V3 passed 3/3 checks cleanly
+T01551,S0016,Website,Freelancer,English,deadline,2,4,3,5,1,88,Feasible,61-91h,V3 passed 3/3 checks cleanly
+T01561,S0711,Website,Freelancer,English,budget,1,3,3,5,2,87,Feasible,35-53h,V3 passed 3/3 checks cleanly
+T01571,S0337,Website,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,56-85h,V3 passed 3/3 checks cleanly
+T01581,S0755,Website,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T01591,S0980,Website,Student founder,English,conflicting_budget,2,4,3,5,1,88,Feasible,38-58h,V3 passed 3/3 checks cleanly
+T01601,S0798,Website,Agency lead,English,comparison,2,4,3,5,1,87,Feasible,27-41h,V3 passed 3/3 checks cleanly
+T01611,S0371,Website,Business owner,Hinglish,hinglish,2,4,3,5,1,74,Stretched,48-72h,V3 passed 3/3 checks cleanly
+T01621,S0097,Website,Agency lead,English,comparison,2,4,3,5,1,88,Feasible,36-52h,V3 passed 3/3 checks cleanly
+T01631,S0860,Website,Agency lead,English,visual,3,5,3,5,0,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T01641,S0204,Website,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,47-68h,V3 passed 3/3 checks cleanly
+T01651,S0119,Website,Project manager,English,deadline,2,4,3,5,1,64,Unrealistic,67-105h,V3 passed 3/3 checks cleanly
+T01661,S0460,Website,Business owner,English,visual,3,5,3,5,0,88,Feasible,36-54h,V3 passed 3/3 checks cleanly
+T01671,S0679,Website,Business owner,English,conflicting_budget,2,4,3,5,1,89,Feasible,54-81h,V3 passed 3/3 checks cleanly
+T01681,S0856,Website,Agency lead,English,visual,3,5,3,5,0,88,Feasible,29-44h,V3 passed 3/3 checks cleanly
+T01691,S0840,Website,Freelancer,English,open_scope,1,3,3,5,2,88,Feasible,39-56h,V3 passed 3/3 checks cleanly
+T01701,S0861,Website,Project manager,English,budget,1,3,3,5,2,89,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T01711,S0070,Website,Project manager,English,deadline,2,4,3,5,1,78,Stretched,36-52h,V3 passed 3/3 checks cleanly
+T01721,S0365,Website,Freelancer,English,budget,1,3,3,5,2,89,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T01731,S0703,Website,Project manager,English,tentative,1,3,3,5,2,87,Feasible,41-61h,V3 passed 3/3 checks cleanly
+T01741,S0036,Website,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,47-69h,V3 passed 3/3 checks cleanly
+T01751,S0574,Website,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,68-104h,V3 passed 3/3 checks cleanly
+T01761,S0234,Website,Agency lead,English,conflicting_deadline,2,4,3,5,1,79,Stretched,39-61h,V3 passed 3/3 checks cleanly
+T01771,S0474,Website,Agency lead,Hinglish,hinglish,2,4,3,5,1,88,Feasible,69-103h,V3 passed 3/3 checks cleanly
+T01781,S0217,Website,Agency lead,English,deadline,2,4,3,5,1,78,Stretched,36-52h,V3 passed 3/3 checks cleanly
+T01791,S0110,Website,Project manager,English,visual,2,4,3,5,1,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T01801,S0213,Website,Agency lead,English,budget,3,5,3,5,0,75,Stretched,43-64h,V3 passed 3/3 checks cleanly
+T01811,S0970,Website,Freelancer,English,deadline,2,4,3,5,1,78,Stretched,36-52h,V3 passed 3/3 checks cleanly
+T01821,S0890,Website,Student founder,English,open_scope,1,3,3,5,2,88,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T01831,S0052,Website,Business owner,English,tentative,1,3,3,5,2,88,Feasible,47-70h,V3 passed 3/3 checks cleanly
+T01841,S0581,Website,Business owner,English,conflicting_deadline,1,3,3,5,2,88,Feasible,73-111h,V3 passed 3/3 checks cleanly
+T01851,S0519,Website,Student founder,English,deadline,3,5,3,5,0,64,Unrealistic,67-100h,V3 passed 3/3 checks cleanly
+T01861,S0268,Website,Agency lead,English,deadline,2,4,3,5,1,80,Feasible,66-98h,V3 passed 3/3 checks cleanly
+T01871,S0793,Website,Agency lead,English,priority,1,3,3,5,2,85,Feasible,56-83h,V3 passed 3/3 checks cleanly
+T01881,S0548,Website,Project manager,English,comparison,2,4,3,5,1,87,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T01891,S0085,Website,Business owner,English,conflicting_deadline,2,4,3,5,1,89,Feasible,64-95h,V3 passed 3/3 checks cleanly
+T01901,S0413,Website,Freelancer,English,budget,1,3,3,5,2,87,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T01911,S0976,Website,Project manager,English,conflicting_budget,2,4,3,5,1,79,Stretched,47-71h,V3 passed 3/3 checks cleanly
+T01921,S0869,Website,Agency lead,English,deadline,2,4,3,5,1,89,Feasible,46-67h,V3 passed 3/3 checks cleanly
+T01931,S0456,Website,Agency lead,English,visual,2,4,3,5,1,87,Feasible,56-85h,V3 passed 3/3 checks cleanly
+T01941,S0006,Website,Freelancer,English,visual,2,4,3,5,1,87,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T01951,S0270,Website,Freelancer,English,deadline,3,5,3,5,0,64,Unrealistic,58-85h,V3 passed 3/3 checks cleanly
+T01961,S0024,Website,Agency lead,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,85-93h,V3 passed 3/3 checks cleanly
+T01971,S0067,Website,Agency lead,English,deadline,2,4,3,5,1,79,Stretched,37-56h,V3 passed 3/3 checks cleanly
+T01981,S0868,Website,Agency lead,English,deadline,3,5,3,5,0,88,Feasible,26-40h,V3 passed 3/3 checks cleanly
+T01991,S0809,Website,Student founder,English,visual,1,3,3,5,2,87,Feasible,68-100h,V3 passed 3/3 checks cleanly
+T02001,S1213,Mobile app,Business owner,English,budget,1,3,3,5,2,76,Stretched,52-75h,V3 passed 3/3 checks cleanly
+T02011,S1911,Mobile app,Project manager,English,budget,1,3,3,5,2,87,Feasible,53-79h,V3 passed 3/3 checks cleanly
+T02021,S1665,Mobile app,Project manager,English,budget,2,4,3,5,1,79,Stretched,40-58h,V3 passed 3/3 checks cleanly
+T02031,S1001,Mobile app,Student founder,English,tentative,1,3,3,5,2,88,Feasible,51-83h,V3 passed 3/3 checks cleanly
+T02041,S1173,Mobile app,Freelancer,Hinglish,hinglish,1,3,2,4,1,78,Stretched,65-101h,V3 passed 2/3 checks cleanly
+T02051,S1800,Mobile app,Freelancer,English,comparison,1,3,3,5,2,78,Stretched,32-46h,V3 passed 3/3 checks cleanly
+T02061,S1097,Mobile app,Freelancer,English,comparison,2,4,3,5,1,78,Stretched,34-50h,V3 passed 3/3 checks cleanly
+T02071,S1103,Mobile app,Student founder,English,tentative,1,3,3,5,2,87,Feasible,28-44h,V3 passed 3/3 checks cleanly
+T02081,S1180,Mobile app,Freelancer,English,conflicting_budget,1,3,3,5,2,78,Stretched,54-80h,V3 passed 3/3 checks cleanly
+T02091,S1044,Mobile app,Agency lead,English,priority,1,3,3,5,2,78,Stretched,45-67h,V3 passed 3/3 checks cleanly
+T02101,S1283,Mobile app,Project manager,English,conflicting_deadline,1,3,3,5,2,78,Stretched,37-54h,V3 passed 3/3 checks cleanly
+T02111,S1794,Mobile app,Student founder,English,priority,1,3,3,5,2,78,Stretched,62-95h,V3 passed 3/3 checks cleanly
+T02121,S1797,Mobile app,Student founder,English,comparison,1,3,3,5,2,76,Stretched,40-59h,V3 passed 3/3 checks cleanly
+T02131,S1861,Mobile app,Business owner,English,budget,1,3,3,5,2,88,Feasible,47-71h,V3 passed 3/3 checks cleanly
+T02141,S1859,Mobile app,Agency lead,English,visual,2,4,3,5,1,78,Stretched,68-104h,V3 passed 3/3 checks cleanly
+T02151,S1135,Mobile app,Project manager,English,conflicting_deadline,1,3,3,5,2,78,Stretched,30-44h,V3 passed 3/3 checks cleanly
+T02161,S1982,Mobile app,Agency lead,English,conflicting_deadline,1,3,3,5,2,79,Stretched,33-51h,V3 passed 3/3 checks cleanly
+T02171,S1324,Mobile app,Agency lead,Hinglish,hinglish,1,3,3,5,2,78,Stretched,76-118h,V3 passed 3/3 checks cleanly
+T02181,S1974,Mobile app,Business owner,Hinglish,hinglish,1,3,3,5,2,78,Stretched,66-96h,V3 passed 3/3 checks cleanly
+T02191,S1305,Mobile app,Business owner,English,tentative,1,3,3,5,2,78,Stretched,45-66h,V3 passed 3/3 checks cleanly
+T02201,S1571,Mobile app,Agency lead,Hinglish,hinglish,1,3,3,5,2,78,Stretched,56-87h,V3 passed 3/3 checks cleanly
+T02211,S1537,Mobile app,Agency lead,English,open_scope,1,3,3,5,2,78,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T02221,S1536,Mobile app,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,61-94h,V3 passed 3/3 checks cleanly
+T02231,S1517,Mobile app,Agency lead,English,deadline,2,4,3,5,1,64,Stretched,43-62h,V3 passed 3/3 checks cleanly
+T02241,S1437,Mobile app,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,55-86h,V3 passed 3/3 checks cleanly
+T02251,S1288,Mobile app,Freelancer,English,open_scope,1,3,3,5,2,76,Stretched,38-57h,V3 passed 3/3 checks cleanly
+T02261,S1451,Mobile app,Freelancer,English,tentative,1,3,3,5,2,78,Stretched,58-89h,V3 passed 3/3 checks cleanly
+T02271,S1856,Mobile app,Student founder,English,visual,2,4,3,5,1,88,Feasible,74-114h,V3 passed 3/3 checks cleanly
+T02281,S1231,Mobile app,Business owner,English,conflicting_deadline,1,3,3,5,2,89,Feasible,89-97h,V3 passed 3/3 checks cleanly
+T02291,S1739,Mobile app,Business owner,English,open_scope,1,3,3,5,2,78,Stretched,66-98h,V3 passed 3/3 checks cleanly
+T02301,S1516,Mobile app,Agency lead,English,deadline,2,4,3,5,1,79,Stretched,52-78h,V3 passed 3/3 checks cleanly
+T02311,S1751,Mobile app,Project manager,English,tentative,1,3,3,5,2,88,Feasible,57-87h,V3 passed 3/3 checks cleanly
+T02321,S1937,Mobile app,Student founder,English,open_scope,1,3,3,5,2,78,Stretched,45-65h,V3 passed 3/3 checks cleanly
+T02331,S1312,Mobile app,Student founder,English,budget,1,3,3,5,2,79,Stretched,49-72h,V3 passed 3/3 checks cleanly
+T02341,S1442,Mobile app,Student founder,English,priority,2,4,3,5,1,87,Feasible,41-61h,V3 passed 3/3 checks cleanly
+T02351,S1020,Mobile app,Project manager,English,deadline,3,5,3,5,0,79,Stretched,35-53h,V3 passed 3/3 checks cleanly
+T02361,S1579,Mobile app,Project manager,English,conflicting_budget,1,3,3,5,2,79,Stretched,67-104h,V3 passed 3/3 checks cleanly
+T02371,S1369,Mobile app,Agency lead,English,deadline,2,4,3,5,1,79,Stretched,64-97h,V3 passed 3/3 checks cleanly
+T02381,S1478,Mobile app,Freelancer,English,conflicting_budget,1,3,3,5,2,76,Stretched,59-90h,V3 passed 3/3 checks cleanly
+T02391,S1086,Mobile app,Project manager,English,open_scope,2,4,3,5,1,75,Stretched,51-75h,V3 passed 3/3 checks cleanly
+T02401,S1830,Mobile app,Project manager,English,conflicting_budget,1,3,3,5,2,79,Stretched,44-65h,V3 passed 3/3 checks cleanly
+T02411,S1430,Mobile app,Agency lead,English,conflicting_budget,1,3,3,5,2,79,Stretched,37-55h,V3 passed 3/3 checks cleanly
+T02421,S1876,Mobile app,Project manager,English,conflicting_budget,1,3,3,5,2,79,Stretched,54-79h,V3 passed 3/3 checks cleanly
+T02431,S1867,Mobile app,Student founder,English,deadline,2,4,3,5,1,79,Stretched,38-57h,V3 passed 3/3 checks cleanly
+T02441,S1684,Mobile app,Student founder,English,conflicting_deadline,1,3,3,5,2,79,Stretched,81-129h,V3 passed 3/3 checks cleanly
+T02451,S1107,Mobile app,Project manager,English,visual,2,4,3,5,1,78,Stretched,32-47h,V3 passed 3/3 checks cleanly
+T02461,S1714,Mobile app,Student founder,English,budget,1,3,3,5,2,79,Stretched,63-94h,V3 passed 3/3 checks cleanly
+T02471,S1790,Mobile app,Agency lead,English,open_scope,2,4,3,5,1,88,Feasible,42-63h,V3 passed 3/3 checks cleanly
+T02481,S1904,Mobile app,Agency lead,English,tentative,1,3,3,5,2,78,Stretched,46-67h,V3 passed 3/3 checks cleanly
+T02491,S1416,Mobile app,Student founder,English,deadline,2,4,3,5,1,59,Unrealistic,71-111h,V3 passed 3/3 checks cleanly
+T02501,S1190,Mobile app,Freelancer,English,open_scope,2,4,3,5,1,88,Feasible,50-74h,V3 passed 3/3 checks cleanly
+T02511,S1566,Mobile app,Freelancer,English,deadline,2,4,3,5,1,89,Feasible,50-76h,V3 passed 3/3 checks cleanly
+T02521,S1128,Mobile app,Business owner,English,conflicting_budget,1,3,3,5,2,78,Stretched,30-46h,V3 passed 3/3 checks cleanly
+T02531,S1407,Mobile app,Business owner,English,visual,1,3,3,5,2,76,Stretched,52-75h,V3 passed 3/3 checks cleanly
+T02541,S1265,Mobile app,Freelancer,English,budget,1,3,3,5,2,79,Stretched,39-57h,V3 passed 3/3 checks cleanly
+T02551,S1882,Mobile app,Agency lead,English,conflicting_deadline,1,3,3,5,2,78,Stretched,38-58h,V3 passed 3/3 checks cleanly
+T02561,S1654,Mobile app,Project manager,English,tentative,1,3,3,5,2,78,Stretched,45-67h,V3 passed 3/3 checks cleanly
+T02571,S1140,Mobile app,Freelancer,English,open_scope,1,3,3,5,2,78,Stretched,39-57h,V3 passed 3/3 checks cleanly
+T02581,S1139,Mobile app,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,54-85h,V3 passed 3/3 checks cleanly
+T02591,S1939,Mobile app,Project manager,English,open_scope,1,3,3,5,2,78,Stretched,63-96h,V3 passed 3/3 checks cleanly
+T02601,S1215,Mobile app,Project manager,English,budget,2,4,3,5,1,79,Stretched,40-57h,V3 passed 3/3 checks cleanly
+T02611,S1085,Mobile app,Project manager,English,conflicting_deadline,1,3,3,5,2,79,Stretched,68-102h,V3 passed 3/3 checks cleanly
+T02621,S1194,Mobile app,Project manager,English,priority,1,3,3,5,2,78,Stretched,67-101h,V3 passed 3/3 checks cleanly
+T02631,S1374,Mobile app,Project manager,Hinglish,hinglish,1,3,3,5,2,78,Stretched,60-89h,V3 passed 3/3 checks cleanly
+T02641,S1811,Mobile app,Agency lead,English,budget,1,3,3,5,2,89,Feasible,64-101h,V3 passed 3/3 checks cleanly
+T02651,S1348,Mobile app,Project manager,English,comparison,1,3,3,5,2,76,Stretched,38-57h,V3 passed 3/3 checks cleanly
+T02661,S1802,Mobile app,Student founder,English,tentative,1,3,3,5,2,78,Stretched,52-76h,V3 passed 3/3 checks cleanly
+T02671,S1142,Mobile app,Project manager,English,priority,1,3,3,5,2,76,Stretched,33-48h,V3 passed 3/3 checks cleanly
+T02681,S1875,Mobile app,Agency lead,Hinglish,hinglish,2,4,3,5,1,53,Unrealistic,70-107h,V3 passed 3/3 checks cleanly
+T02691,S1595,Mobile app,Agency lead,English,priority,1,3,3,5,2,78,Stretched,38-55h,V3 passed 3/3 checks cleanly
+T02701,S1085,Mobile app,Student founder,English,conflicting_deadline,1,3,3,5,2,79,Stretched,68-102h,V3 passed 3/3 checks cleanly
+T02711,S1014,Mobile app,Business owner,English,budget,1,3,3,5,2,78,Stretched,53-80h,V3 passed 3/3 checks cleanly
+T02721,S1893,Mobile app,Business owner,English,priority,1,3,3,5,2,87,Feasible,65-98h,V3 passed 3/3 checks cleanly
+T02731,S1363,Mobile app,Freelancer,English,budget,2,4,3,5,1,76,Stretched,35-55h,V3 passed 3/3 checks cleanly
+T02741,S1206,Mobile app,Agency lead,English,visual,2,4,3,5,1,88,Feasible,53-77h,V3 passed 3/3 checks cleanly
+T02751,S1484,Mobile app,Student founder,English,conflicting_deadline,2,4,3,5,1,79,Stretched,51-79h,V3 passed 3/3 checks cleanly
+T02761,S1988,Mobile app,Freelancer,English,open_scope,1,3,3,5,2,76,Stretched,53-76h,V3 passed 3/3 checks cleanly
+T02771,S1202,Mobile app,Business owner,English,tentative,1,3,3,5,2,88,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T02781,S1665,Mobile app,Agency lead,English,budget,2,4,3,5,1,79,Stretched,40-58h,V3 passed 3/3 checks cleanly
+T02791,S1723,Mobile app,Student founder,Hinglish,hinglish,1,3,2,4,1,78,Stretched,39-59h,V3 passed 2/3 checks cleanly
+T02801,S1198,Mobile app,Business owner,English,comparison,1,3,3,5,2,76,Stretched,49-71h,V3 passed 3/3 checks cleanly
+T02811,S1030,Mobile app,Student founder,English,conflicting_budget,2,4,3,5,1,79,Stretched,41-61h,V3 passed 3/3 checks cleanly
+T02821,S1220,Mobile app,Agency lead,English,deadline,2,4,3,5,1,79,Stretched,41-61h,V3 passed 3/3 checks cleanly
+T02831,S1708,Mobile app,Freelancer,English,visual,2,4,3,5,1,76,Stretched,27-41h,V3 passed 3/3 checks cleanly
+T02841,S1256,Mobile app,Business owner,English,visual,2,4,3,5,1,88,Feasible,63-97h,V3 passed 3/3 checks cleanly
+T02851,S1046,Mobile app,Freelancer,English,comparison,1,3,3,5,2,78,Stretched,34-50h,V3 passed 3/3 checks cleanly
+T02861,S1771,Mobile app,Student founder,Hinglish,hinglish,3,5,3,5,0,53,Unrealistic,53-81h,V3 passed 3/3 checks cleanly
+T02871,S1102,Mobile app,Agency lead,English,tentative,1,3,3,5,2,76,Stretched,29-44h,V3 passed 3/3 checks cleanly
+T02881,S1228,Mobile app,Student founder,English,conflicting_budget,1,3,3,5,2,64,Stretched,57-90h,V3 passed 3/3 checks cleanly
+T02891,S1475,Mobile app,Student founder,Hinglish,hinglish,1,3,2,4,1,78,Stretched,51-76h,V3 passed 2/3 checks cleanly
+T02901,S1753,Mobile app,Business owner,English,tentative,1,3,3,5,2,76,Stretched,34-50h,V3 passed 3/3 checks cleanly
+T02911,S1984,Mobile app,Agency lead,English,conflicting_deadline,1,3,3,5,2,78,Stretched,47-72h,V3 passed 3/3 checks cleanly
+T02921,S1210,Mobile app,Freelancer,English,visual,2,4,3,5,1,78,Stretched,42-60h,V3 passed 3/3 checks cleanly
+T02931,S1071,Mobile app,Freelancer,Hinglish,hinglish,1,3,3,5,2,78,Stretched,49-75h,V3 passed 3/3 checks cleanly
+T02941,S1986,Mobile app,Student founder,English,open_scope,1,3,3,5,2,76,Stretched,52-77h,V3 passed 3/3 checks cleanly
+T02951,S1073,Mobile app,Project manager,Hinglish,hinglish,2,4,3,5,1,53,Unrealistic,65-101h,V3 passed 3/3 checks cleanly
+T02961,S1700,Mobile app,Freelancer,English,comparison,1,3,3,5,2,76,Stretched,36-53h,V3 passed 3/3 checks cleanly
+T02971,S1113,Mobile app,Student founder,English,budget,3,5,3,5,0,64,Stretched,25-40h,V3 passed 3/3 checks cleanly
+T02981,S1842,Mobile app,Freelancer,English,priority,1,3,3,5,2,78,Stretched,59-88h,V3 passed 3/3 checks cleanly
+T02991,S1105,Mobile app,Freelancer,English,tentative,1,3,3,5,2,78,Stretched,39-56h,V3 passed 3/3 checks cleanly
+T03001,S1457,Mobile app,Student founder,English,visual,1,3,3,5,2,76,Stretched,46-68h,V3 passed 3/3 checks cleanly
+T03011,S1404,Mobile app,Student founder,English,tentative,1,3,3,5,2,78,Stretched,55-84h,V3 passed 3/3 checks cleanly
+T03021,S1316,Mobile app,Freelancer,English,deadline,2,4,3,5,1,65,Unrealistic,77-120h,V3 passed 3/3 checks cleanly
+T03031,S1231,Mobile app,Project manager,English,conflicting_deadline,1,3,3,5,2,89,Feasible,89-97h,V3 passed 3/3 checks cleanly
+T03041,S1627,Mobile app,Project manager,English,conflicting_budget,1,3,3,5,2,79,Stretched,49-71h,V3 passed 3/3 checks cleanly
+T03051,S1427,Mobile app,Business owner,English,conflicting_budget,1,3,3,5,2,79,Stretched,38-57h,V3 passed 3/3 checks cleanly
+T03061,S1566,Mobile app,Business owner,English,deadline,2,4,3,5,1,89,Feasible,50-76h,V3 passed 3/3 checks cleanly
+T03071,S1259,Mobile app,Agency lead,English,visual,2,4,3,5,1,88,Feasible,60-93h,V3 passed 3/3 checks cleanly
+T03081,S1410,Mobile app,Agency lead,English,visual,2,4,3,5,1,88,Feasible,39-59h,V3 passed 3/3 checks cleanly
+T03091,S1852,Mobile app,Business owner,English,tentative,2,4,3,5,1,76,Stretched,32-47h,V3 passed 3/3 checks cleanly
+T03101,S1446,Mobile app,Freelancer,English,comparison,2,4,3,5,1,79,Stretched,63-96h,V3 passed 3/3 checks cleanly
+T03111,S1021,Mobile app,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,54-86h,V3 passed 3/3 checks cleanly
+T03121,S1339,Mobile app,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,72-80h,V3 passed 3/3 checks cleanly
+T03131,S1946,Mobile app,Business owner,English,comparison,1,3,3,5,2,78,Stretched,39-55h,V3 passed 3/3 checks cleanly
+T03141,S1072,Mobile app,Project manager,Hinglish,hinglish,1,3,3,5,2,78,Stretched,42-62h,V3 passed 3/3 checks cleanly
+T03151,S1835,Mobile app,Project manager,English,conflicting_deadline,1,3,3,5,2,79,Stretched,62-93h,V3 passed 3/3 checks cleanly
+T03161,S1971,Mobile app,Project manager,Hinglish,hinglish,2,4,3,5,1,78,Stretched,60-96h,V3 passed 3/3 checks cleanly
+T03171,S1394,Mobile app,Freelancer,English,priority,1,3,3,5,2,78,Stretched,87-136h,V3 passed 3/3 checks cleanly
+T03181,S1814,Mobile app,Business owner,English,budget,2,4,3,5,1,66,Unrealistic,85-93h,V3 passed 3/3 checks cleanly
+T03191,S1902,Mobile app,Student founder,English,tentative,2,4,3,5,1,88,Feasible,48-70h,V3 passed 3/3 checks cleanly
+T03201,S1382,Mobile app,Project manager,English,conflicting_deadline,2,4,3,5,1,78,Stretched,32-49h,V3 passed 3/3 checks cleanly
+T03211,S1917,Mobile app,Student founder,English,deadline,2,4,3,5,1,64,Stretched,46-65h,V3 passed 3/3 checks cleanly
+T03221,S1465,Mobile app,Student founder,English,budget,1,3,3,5,2,78,Stretched,37-55h,V3 passed 3/3 checks cleanly
+T03231,S1607,Mobile app,Project manager,English,visual,2,4,3,5,1,78,Stretched,40-59h,V3 passed 3/3 checks cleanly
+T03241,S1989,Mobile app,Freelancer,English,open_scope,2,4,3,5,1,78,Stretched,60-90h,V3 passed 3/3 checks cleanly
+T03251,S1303,Mobile app,Freelancer,English,tentative,1,3,3,5,2,87,Feasible,56-87h,V3 passed 3/3 checks cleanly
+T03261,S1355,Mobile app,Agency lead,English,tentative,1,3,3,5,2,78,Stretched,33-48h,V3 passed 3/3 checks cleanly
+T03271,S1709,Mobile app,Agency lead,English,visual,2,4,3,5,1,78,Stretched,46-67h,V3 passed 3/3 checks cleanly
+T03281,S1463,Mobile app,Freelancer,English,budget,2,4,3,5,1,78,Stretched,41-61h,V3 passed 3/3 checks cleanly
+T03291,S1047,Mobile app,Student founder,English,comparison,2,4,3,5,1,76,Stretched,50-73h,V3 passed 3/3 checks cleanly
+T03301,S1617,Mobile app,Freelancer,English,deadline,2,4,3,5,1,78,Stretched,39-58h,V3 passed 3/3 checks cleanly
+T03311,S1511,Mobile app,Freelancer,English,budget,2,4,3,5,1,88,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T03321,S1088,Mobile app,Freelancer,English,open_scope,1,3,3,5,2,76,Stretched,33-47h,V3 passed 3/3 checks cleanly
+T03331,S1426,Mobile app,Student founder,English,conflicting_budget,1,3,3,5,2,89,Feasible,57-85h,V3 passed 3/3 checks cleanly
+T03341,S1207,Mobile app,Student founder,English,visual,2,4,3,5,1,78,Stretched,42-61h,V3 passed 3/3 checks cleanly
+T03351,S1777,Mobile app,Business owner,English,conflicting_budget,1,3,3,5,2,79,Stretched,46-71h,V3 passed 3/3 checks cleanly
+T03361,S1375,Mobile app,Freelancer,Hinglish,hinglish,1,3,2,4,1,78,Stretched,65-102h,V3 passed 2/3 checks cleanly
+T03371,S1318,Mobile app,Student founder,English,deadline,2,4,3,5,1,78,Stretched,32-50h,V3 passed 3/3 checks cleanly
+T03381,S1875,Mobile app,Student founder,Hinglish,hinglish,2,4,3,5,1,53,Unrealistic,70-107h,V3 passed 3/3 checks cleanly
+T03391,S1589,Mobile app,Student founder,English,open_scope,1,3,3,5,2,78,Stretched,74-116h,V3 passed 3/3 checks cleanly
+T03401,S1789,Mobile app,Agency lead,English,open_scope,2,4,3,5,1,88,Feasible,72-113h,V3 passed 3/3 checks cleanly
+T03411,S1800,Mobile app,Agency lead,English,comparison,1,3,3,5,2,78,Stretched,32-46h,V3 passed 3/3 checks cleanly
+T03421,S1093,Mobile app,Agency lead,English,priority,1,3,3,5,2,76,Stretched,45-66h,V3 passed 3/3 checks cleanly
+T03431,S1428,Mobile app,Student founder,English,conflicting_budget,1,3,3,5,2,78,Stretched,58-90h,V3 passed 3/3 checks cleanly
+T03441,S1262,Mobile app,Business owner,English,budget,1,3,3,5,2,76,Stretched,41-61h,V3 passed 3/3 checks cleanly
+T03451,S1504,Mobile app,Business owner,English,tentative,1,3,3,5,2,88,Feasible,63-94h,V3 passed 3/3 checks cleanly
+T03461,S1629,Mobile app,Business owner,English,conflicting_budget,1,3,3,5,2,78,Stretched,53-82h,V3 passed 3/3 checks cleanly
+T03471,S1577,Mobile app,Student founder,English,conflicting_budget,2,4,3,5,1,78,Stretched,48-71h,V3 passed 3/3 checks cleanly
+T03481,S1888,Mobile app,Student founder,English,open_scope,2,4,3,5,1,75,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T03491,S1321,Mobile app,Business owner,Hinglish,hinglish,1,3,3,5,2,78,Stretched,41-63h,V3 passed 3/3 checks cleanly
+T03501,S1681,Mobile app,Agency lead,English,conflicting_deadline,1,3,2,4,1,81,Stretched,34-52h,V3 passed 2/3 checks cleanly
+T03511,S1668,Mobile app,Project manager,English,deadline,2,4,3,5,1,68,Stretched,36-55h,V3 passed 3/3 checks cleanly
+T03521,S1344,Mobile app,Project manager,English,priority,1,3,3,5,2,76,Stretched,65-99h,V3 passed 3/3 checks cleanly
+T03531,S1373,Mobile app,Student founder,Hinglish,hinglish,2,4,2,4,0,78,Stretched,97-105h,V3 passed 2/3 checks cleanly
+T03541,S1567,Mobile app,Agency lead,English,deadline,2,4,3,5,1,64,Stretched,43-66h,V3 passed 3/3 checks cleanly
+T03551,S1543,Mobile app,Project manager,English,priority,1,3,3,5,2,76,Stretched,31-45h,V3 passed 3/3 checks cleanly
+T03561,S1816,Mobile app,Project manager,English,deadline,2,4,3,5,1,79,Stretched,54-79h,V3 passed 3/3 checks cleanly
+T03571,S1292,Mobile app,Freelancer,English,priority,1,3,3,5,2,76,Stretched,33-48h,V3 passed 3/3 checks cleanly
+T03581,S1372,Mobile app,Freelancer,Hinglish,hinglish,1,3,3,5,2,88,Feasible,69-115h,V3 passed 3/3 checks cleanly
+T03591,S1159,Mobile app,Agency lead,English,visual,2,4,3,5,1,78,Stretched,62-93h,V3 passed 3/3 checks cleanly
+T03601,S1069,Mobile app,Project manager,English,deadline,2,4,3,5,1,79,Stretched,71-107h,V3 passed 3/3 checks cleanly
+T03611,S1519,Mobile app,Student founder,English,deadline,2,4,3,5,1,53,Unrealistic,82-130h,V3 passed 3/3 checks cleanly
+T03621,S1874,Mobile app,Student founder,Hinglish,hinglish,3,5,3,5,0,46,Unrealistic,89-134h,V3 passed 3/3 checks cleanly
+T03631,S1337,Mobile app,Business owner,English,open_scope,1,3,3,5,2,78,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T03641,S1397,Mobile app,Business owner,English,comparison,1,3,3,5,2,76,Stretched,34-50h,V3 passed 3/3 checks cleanly
+T03651,S1951,Mobile app,Business owner,English,tentative,1,3,3,5,2,88,Feasible,59-92h,V3 passed 3/3 checks cleanly
+T03661,S1524,Mobile app,Agency lead,Hinglish,hinglish,2,4,3,5,1,49,Unrealistic,85-126h,V3 passed 3/3 checks cleanly
+T03671,S1872,Mobile app,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,60-95h,V3 passed 2/3 checks cleanly
+T03681,S1425,Mobile app,Business owner,Hinglish,hinglish,1,3,2,4,1,78,Stretched,48-73h,V3 passed 2/3 checks cleanly
+T03691,S1207,Mobile app,Business owner,English,visual,2,4,3,5,1,78,Stretched,42-61h,V3 passed 3/3 checks cleanly
+T03701,S1873,Mobile app,Business owner,Hinglish,hinglish,1,3,2,4,1,78,Stretched,93-151h,V3 passed 2/3 checks cleanly
+T03711,S1009,Mobile app,Business owner,English,visual,2,4,3,5,1,78,Stretched,53-78h,V3 passed 3/3 checks cleanly
+T03721,S1055,Mobile app,Business owner,English,tentative,1,3,3,5,2,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T03731,S1807,Mobile app,Freelancer,English,visual,2,4,3,5,1,78,Stretched,41-63h,V3 passed 3/3 checks cleanly
+T03741,S1515,Mobile app,Project manager,English,budget,2,4,3,5,1,64,Stretched,44-64h,V3 passed 3/3 checks cleanly
+T03751,S1291,Mobile app,Project manager,English,priority,1,3,3,5,2,78,Stretched,41-62h,V3 passed 3/3 checks cleanly
+T03761,S1224,Mobile app,Business owner,Hinglish,hinglish,1,3,3,5,2,78,Stretched,58-85h,V3 passed 3/3 checks cleanly
+T03771,S1953,Mobile app,Student founder,English,tentative,2,4,3,5,1,75,Stretched,30-44h,V3 passed 3/3 checks cleanly
+T03781,S1519,Mobile app,Student founder,English,deadline,2,4,3,5,1,53,Unrealistic,82-130h,V3 passed 3/3 checks cleanly
+T03791,S1368,Mobile app,Freelancer,English,deadline,2,4,3,5,1,76,Stretched,50-76h,V3 passed 3/3 checks cleanly
+T03801,S1675,Mobile app,Project manager,Hinglish,hinglish,3,5,3,5,0,52,Unrealistic,69-102h,V3 passed 3/3 checks cleanly
+T03811,S1882,Mobile app,Freelancer,English,conflicting_deadline,1,3,3,5,2,78,Stretched,38-58h,V3 passed 3/3 checks cleanly
+T03821,S1701,Mobile app,Student founder,English,tentative,1,3,3,5,2,78,Stretched,40-61h,V3 passed 3/3 checks cleanly
+T03831,S1474,Mobile app,Agency lead,Hinglish,hinglish,2,4,3,5,1,53,Unrealistic,85-128h,V3 passed 3/3 checks cleanly
+T03841,S1544,Mobile app,Freelancer,English,priority,2,4,3,5,1,75,Stretched,58-83h,V3 passed 3/3 checks cleanly
+T03851,S1422,Mobile app,Agency lead,Hinglish,hinglish,2,4,3,5,1,88,Feasible,68-109h,V3 passed 3/3 checks cleanly
+T03861,S1746,Mobile app,Agency lead,English,comparison,1,3,3,5,2,76,Stretched,37-53h,V3 passed 3/3 checks cleanly
+T03871,S1509,Mobile app,Project manager,English,visual,2,4,3,5,1,78,Stretched,65-95h,V3 passed 3/3 checks cleanly
+T03881,S1510,Mobile app,Project manager,English,visual,3,5,3,5,0,76,Stretched,32-46h,V3 passed 3/3 checks cleanly
+T03891,S1738,Mobile app,Business owner,English,open_scope,2,4,3,5,1,75,Stretched,32-47h,V3 passed 3/3 checks cleanly
+T03901,S1024,Mobile app,Project manager,Hinglish,hinglish,1,3,3,5,2,78,Stretched,66-102h,V3 passed 3/3 checks cleanly
+T03911,S1818,Mobile app,Project manager,English,deadline,2,4,3,5,1,78,Stretched,38-57h,V3 passed 3/3 checks cleanly
+T03921,S1130,Mobile app,Freelancer,English,conflicting_budget,2,4,3,5,1,56,Unrealistic,41-62h,V3 passed 3/3 checks cleanly
+T03931,S1368,Mobile app,Freelancer,English,deadline,2,4,3,5,1,76,Stretched,50-76h,V3 passed 3/3 checks cleanly
+T03941,S1679,Mobile app,Agency lead,English,conflicting_budget,1,3,3,5,2,79,Stretched,45-70h,V3 passed 3/3 checks cleanly
+T03951,S1570,Mobile app,Agency lead,English,deadline,2,4,3,5,1,64,Stretched,44-62h,V3 passed 3/3 checks cleanly
+T03961,S1642,Mobile app,Business owner,English,priority,1,3,3,5,2,76,Stretched,35-52h,V3 passed 3/3 checks cleanly
+T03971,S1401,Mobile app,Freelancer,English,tentative,2,4,3,5,1,76,Stretched,63-100h,V3 passed 3/3 checks cleanly
+T03981,S1518,Mobile app,Student founder,English,deadline,2,4,3,5,1,62,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T03991,S1968,Mobile app,Freelancer,English,deadline,2,4,3,5,1,76,Stretched,36-54h,V3 passed 3/3 checks cleanly
+T04001,S2728,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,46-68h,V3 passed 3/3 checks cleanly
+T04011,S2498,Design,Freelancer,English,comparison,1,3,3,5,2,87,Feasible,55-80h,V3 passed 3/3 checks cleanly
+T04021,S2283,Design,Student founder,English,conflicting_deadline,1,3,3,5,2,87,Feasible,42-65h,V3 passed 3/3 checks cleanly
+T04031,S2972,Design,Business owner,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,64-103h,V3 passed 3/3 checks cleanly
+T04041,S2694,Design,Business owner,English,priority,1,3,3,5,2,87,Feasible,51-72h,V3 passed 3/3 checks cleanly
+T04051,S2085,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,42-60h,V3 passed 3/3 checks cleanly
+T04061,S2387,Design,Business owner,English,open_scope,1,3,3,5,2,87,Feasible,46-68h,V3 passed 3/3 checks cleanly
+T04071,S2966,Design,Business owner,English,deadline,2,4,3,5,1,89,Feasible,62-95h,V3 passed 3/3 checks cleanly
+T04081,S2419,Design,Student founder,English,deadline,2,4,3,5,1,64,Unrealistic,87-95h,V3 passed 3/3 checks cleanly
+T04091,S2264,Design,Business owner,English,budget,1,3,3,5,2,88,Feasible,62-96h,V3 passed 3/3 checks cleanly
+T04101,S2778,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T04111,S2369,Design,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,55-83h,V3 passed 3/3 checks cleanly
+T04121,S2941,Design,Agency lead,English,priority,1,3,3,5,2,88,Feasible,62-94h,V3 passed 3/3 checks cleanly
+T04131,S2924,Design,Project manager,Hinglish,hinglish,1,3,3,5,2,88,Feasible,46-67h,V3 passed 3/3 checks cleanly
+T04141,S2145,Design,Student founder,English,priority,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T04151,S2443,Design,Business owner,English,priority,1,3,3,5,2,85,Feasible,28-41h,V3 passed 3/3 checks cleanly
+T04161,S2765,Design,Project manager,English,budget,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T04171,S2978,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,59-92h,V3 passed 3/3 checks cleanly
+T04181,S2922,Design,Business owner,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,52-84h,V3 passed 3/3 checks cleanly
+T04191,S2438,Design,Business owner,English,open_scope,1,3,3,5,2,85,Feasible,39-56h,V3 passed 3/3 checks cleanly
+T04201,S2732,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,44-64h,V3 passed 3/3 checks cleanly
+T04211,S2784,Design,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,78-86h,V3 passed 3/3 checks cleanly
+T04221,S2452,Design,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,49-71h,V3 passed 3/3 checks cleanly
+T04231,S2361,Design,Business owner,English,budget,2,4,3,5,1,89,Feasible,70-104h,V3 passed 3/3 checks cleanly
+T04241,S2450,Design,Project manager,English,comparison,1,3,3,5,2,88,Feasible,50-70h,V3 passed 3/3 checks cleanly
+T04251,S2203,Design,Project manager,English,tentative,1,3,3,5,2,87,Feasible,33-50h,V3 passed 3/3 checks cleanly
+T04261,S2710,Design,Project manager,English,visual,2,4,3,5,1,88,Feasible,47-67h,V3 passed 3/3 checks cleanly
+T04271,S2337,Design,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T04281,S2087,Design,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,47-66h,V3 passed 3/3 checks cleanly
+T04291,S2845,Design,Business owner,English,priority,1,3,3,5,2,87,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T04301,S2493,Design,Business owner,English,priority,1,3,3,5,2,85,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T04311,S2130,Design,Agency lead,English,conflicting_budget,1,3,3,5,2,66,Unrealistic,45-65h,V3 passed 3/3 checks cleanly
+T04321,S2643,Design,Business owner,English,priority,1,3,3,5,2,85,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T04331,S2349,Design,Business owner,English,comparison,1,3,3,5,2,87,Feasible,44-64h,V3 passed 3/3 checks cleanly
+T04341,S2935,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T04351,S2202,Design,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,44-64h,V3 passed 3/3 checks cleanly
+T04361,S2885,Design,Student founder,English,conflicting_deadline,1,3,3,5,2,88,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T04371,S2881,Design,Freelancer,English,conflicting_deadline,1,3,2,4,1,89,Feasible,31-46h,V3 passed 2/3 checks cleanly
+T04381,S2131,Design,Freelancer,English,conflicting_deadline,1,3,3,5,2,88,Feasible,83-91h,V3 passed 3/3 checks cleanly
+T04391,S2931,Design,Project manager,English,conflicting_deadline,1,3,2,4,1,89,Feasible,44-65h,V3 passed 2/3 checks cleanly
+T04401,S2653,Design,Agency lead,English,tentative,1,3,3,5,2,87,Feasible,25-38h,V3 passed 3/3 checks cleanly
+T04411,S2549,Design,Student founder,English,comparison,1,3,3,5,2,88,Feasible,47-68h,V3 passed 3/3 checks cleanly
+T04421,S2370,Design,Student founder,English,deadline,2,4,3,5,1,72,Stretched,52-74h,V3 passed 3/3 checks cleanly
+T04431,S2791,Design,Agency lead,English,priority,1,3,3,5,2,87,Feasible,52-76h,V3 passed 3/3 checks cleanly
+T04441,S2908,Design,Student founder,English,visual,2,4,3,5,1,80,Feasible,62-90h,V3 passed 3/3 checks cleanly
+T04451,S2300,Design,Student founder,English,comparison,1,3,3,5,2,78,Stretched,34-49h,V3 passed 3/3 checks cleanly
+T04461,S2621,Design,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T04471,S2800,Design,Project manager,English,comparison,1,3,3,5,2,76,Stretched,40-56h,V3 passed 3/3 checks cleanly
+T04481,S2843,Design,Project manager,English,priority,1,3,3,5,2,87,Feasible,25-40h,V3 passed 3/3 checks cleanly
+T04491,S2340,Design,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T04501,S2706,Design,Project manager,English,visual,2,4,3,5,1,88,Feasible,41-62h,V3 passed 3/3 checks cleanly
+T04511,S2991,Design,Freelancer,English,priority,1,3,3,5,2,88,Feasible,74-111h,V3 passed 3/3 checks cleanly
+T04521,S2971,Design,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T04531,S2501,Design,Student founder,English,tentative,1,3,3,5,2,88,Feasible,42-65h,V3 passed 3/3 checks cleanly
+T04541,S2874,Design,Freelancer,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,79-87h,V3 passed 3/3 checks cleanly
+T04551,S2217,Design,Freelancer,English,deadline,2,4,3,5,1,78,Stretched,34-49h,V3 passed 3/3 checks cleanly
+T04561,S2501,Design,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,42-65h,V3 passed 3/3 checks cleanly
+T04571,S2951,Design,Project manager,English,tentative,1,3,3,5,2,88,Feasible,48-74h,V3 passed 3/3 checks cleanly
+T04581,S2404,Design,Business owner,English,tentative,1,3,3,5,2,88,Feasible,50-74h,V3 passed 3/3 checks cleanly
+T04591,S2002,Design,Project manager,English,tentative,1,3,3,5,2,88,Feasible,25-39h,V3 passed 3/3 checks cleanly
+T04601,S2520,Design,Project manager,English,deadline,2,4,3,5,1,88,Feasible,48-69h,V3 passed 3/3 checks cleanly
+T04611,S2038,Design,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,62-90h,V3 passed 3/3 checks cleanly
+T04621,S2907,Design,Agency lead,English,visual,2,4,3,5,1,88,Feasible,30-44h,V3 passed 3/3 checks cleanly
+T04631,S2002,Design,Project manager,English,tentative,1,3,3,5,2,88,Feasible,25-39h,V3 passed 3/3 checks cleanly
+T04641,S2110,Design,Agency lead,English,visual,2,4,3,5,1,88,Feasible,39-56h,V3 passed 3/3 checks cleanly
+T04651,S2365,Design,Agency lead,English,budget,2,4,3,5,1,88,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T04661,S2027,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,55-82h,V3 passed 3/3 checks cleanly
+T04671,S2262,Design,Agency lead,English,budget,1,3,3,5,2,88,Feasible,47-70h,V3 passed 3/3 checks cleanly
+T04681,S2537,Design,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,46-67h,V3 passed 3/3 checks cleanly
+T04691,S2314,Design,Business owner,English,budget,1,3,3,5,2,88,Feasible,63-97h,V3 passed 3/3 checks cleanly
+T04701,S2592,Design,Student founder,English,priority,1,3,3,5,2,88,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T04711,S2326,Design,Student founder,English,conflicting_budget,1,3,2,4,1,91,Feasible,46-66h,V3 passed 2/3 checks cleanly
+T04721,S2148,Design,Student founder,English,comparison,1,3,3,5,2,87,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T04731,S2880,Design,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T04741,S2507,Design,Project manager,English,visual,2,4,3,5,1,88,Feasible,51-76h,V3 passed 3/3 checks cleanly
+T04751,S2986,Design,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,66-104h,V3 passed 3/3 checks cleanly
+T04761,S2794,Design,Agency lead,English,priority,1,3,3,5,2,88,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T04771,S2690,Design,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,34-48h,V3 passed 3/3 checks cleanly
+T04781,S2820,Design,Freelancer,English,deadline,2,4,3,5,1,88,Feasible,43-64h,V3 passed 3/3 checks cleanly
+T04791,S2164,Design,Agency lead,English,budget,1,3,3,5,2,88,Feasible,42-61h,V3 passed 3/3 checks cleanly
+T04801,S2434,Design,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,51-74h,V3 passed 3/3 checks cleanly
+T04811,S2160,Design,Project manager,English,visual,2,4,3,5,1,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T04821,S2739,Design,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,70-108h,V3 passed 3/3 checks cleanly
+T04831,S2328,Design,Project manager,English,conflicting_budget,1,3,3,5,2,87,Feasible,39-59h,V3 passed 3/3 checks cleanly
+T04841,S2074,Design,Project manager,Hinglish,hinglish,1,3,3,5,2,88,Feasible,51-73h,V3 passed 3/3 checks cleanly
+T04851,S2819,Design,Student founder,English,deadline,2,4,3,5,1,88,Feasible,49-73h,V3 passed 3/3 checks cleanly
+T04861,S2384,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,46-70h,V3 passed 3/3 checks cleanly
+T04871,S2275,Design,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,47-69h,V3 passed 2/3 checks cleanly
+T04881,S2373,Design,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,36-58h,V3 passed 2/3 checks cleanly
+T04891,S2589,Design,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,44-62h,V3 passed 3/3 checks cleanly
+T04901,S2157,Design,Agency lead,English,visual,2,4,3,5,1,88,Feasible,27-41h,V3 passed 3/3 checks cleanly
+T04911,S2058,Design,Student founder,English,visual,1,3,3,5,2,79,Feasible,77-111h,V3 passed 3/3 checks cleanly
+T04921,S2297,Design,Student founder,English,comparison,1,3,3,5,2,88,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T04931,S2510,Design,Student founder,English,visual,2,4,3,5,1,88,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T04941,S2019,Design,Business owner,English,deadline,2,4,3,5,1,88,Feasible,44-69h,V3 passed 3/3 checks cleanly
+T04951,S2698,Design,Agency lead,English,comparison,1,3,3,5,2,87,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T04961,S2990,Design,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,44-63h,V3 passed 3/3 checks cleanly
+T04971,S2431,Design,Freelancer,English,conflicting_deadline,1,3,2,4,1,91,Feasible,39-55h,V3 passed 2/3 checks cleanly
+T04981,S2974,Design,Freelancer,Hinglish,hinglish,2,4,3,5,1,72,Stretched,52-80h,V3 passed 3/3 checks cleanly
+T04991,S2723,Design,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,66-104h,V3 passed 2/3 checks cleanly
+T05001,S2056,Design,Project manager,English,visual,2,4,3,5,1,82,Feasible,74-113h,V3 passed 3/3 checks cleanly
+T05011,S2201,Design,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,52-77h,V3 passed 3/3 checks cleanly
+T05021,S2635,Design,Business owner,English,conflicting_deadline,1,3,3,5,2,88,Feasible,62-93h,V3 passed 3/3 checks cleanly
+T05031,S2923,Design,Freelancer,Hinglish,hinglish,1,3,2,4,1,88,Feasible,67-109h,V3 passed 2/3 checks cleanly
+T05041,S2718,Design,Business owner,English,deadline,2,4,3,5,1,87,Feasible,40-62h,V3 passed 3/3 checks cleanly
+T05051,S2489,Design,Project manager,English,open_scope,1,3,3,5,2,88,Feasible,68-101h,V3 passed 3/3 checks cleanly
+T05061,S2079,Design,Project manager,English,conflicting_budget,1,3,3,5,2,74,Stretched,51-77h,V3 passed 3/3 checks cleanly
+T05071,S2413,Design,Student founder,English,budget,2,4,3,5,1,87,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T05081,S2532,Design,Student founder,English,conflicting_deadline,1,3,3,5,2,88,Feasible,36-54h,V3 passed 3/3 checks cleanly
+T05091,S2921,Design,Student founder,Hinglish,hinglish,2,4,3,5,1,72,Stretched,42-67h,V3 passed 3/3 checks cleanly
+T05101,S2028,Design,Agency lead,English,conflicting_budget,1,3,3,5,2,87,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T05111,S2639,Design,Freelancer,English,open_scope,1,3,3,5,2,88,Feasible,74-82h,V3 passed 3/3 checks cleanly
+T05121,S2071,Design,Freelancer,Hinglish,hinglish,1,3,3,5,2,88,Feasible,44-63h,V3 passed 3/3 checks cleanly
+T05131,S2072,Design,Business owner,Hinglish,hinglish,1,3,3,5,2,88,Feasible,42-58h,V3 passed 3/3 checks cleanly
+T05141,S2216,Design,Freelancer,English,deadline,2,4,3,5,1,74,Stretched,46-70h,V3 passed 3/3 checks cleanly
+T05151,S2548,Design,Agency lead,English,comparison,1,3,3,5,2,87,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T05161,S2339,Design,Agency lead,English,open_scope,1,3,3,5,2,87,Feasible,63-96h,V3 passed 3/3 checks cleanly
+T05171,S2943,Design,Freelancer,English,priority,1,3,3,5,2,85,Feasible,48-70h,V3 passed 3/3 checks cleanly
+T05181,S2586,Design,Agency lead,English,open_scope,1,3,3,5,2,87,Feasible,54-79h,V3 passed 3/3 checks cleanly
+T05191,S2192,Design,Agency lead,English,priority,1,3,3,5,2,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T05201,S2016,Design,Student founder,English,deadline,2,4,3,5,1,65,Unrealistic,71-108h,V3 passed 3/3 checks cleanly
+T05211,S2519,Design,Agency lead,English,deadline,2,4,3,5,1,64,Unrealistic,68-107h,V3 passed 3/3 checks cleanly
+T05221,S2567,Design,Student founder,English,deadline,2,4,3,5,1,78,Stretched,30-44h,V3 passed 3/3 checks cleanly
+T05231,S2992,Design,Student founder,English,priority,1,3,3,5,2,88,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T05241,S2798,Design,Student founder,English,comparison,1,3,3,5,2,76,Stretched,35-51h,V3 passed 3/3 checks cleanly
+T05251,S2915,Design,Business owner,English,budget,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T05261,S2957,Design,Business owner,English,visual,2,4,3,5,1,88,Feasible,55-83h,V3 passed 3/3 checks cleanly
+T05271,S2557,Design,Business owner,English,visual,2,4,3,5,1,88,Feasible,32-46h,V3 passed 3/3 checks cleanly
+T05281,S2944,Design,Project manager,English,priority,1,3,3,5,2,88,Feasible,70-108h,V3 passed 3/3 checks cleanly
+T05291,S2712,Design,Freelancer,English,budget,1,3,3,5,2,88,Feasible,44-66h,V3 passed 3/3 checks cleanly
+T05301,S2206,Design,Project manager,English,visual,2,4,3,5,1,88,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T05311,S2622,Design,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,54-82h,V3 passed 2/3 checks cleanly
+T05321,S2170,Design,Project manager,English,deadline,2,4,3,5,1,88,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T05331,S2692,Design,Project manager,English,priority,1,3,3,5,2,87,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T05341,S2195,Design,Project manager,English,priority,1,3,3,5,2,88,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T05351,S2894,Design,Freelancer,English,priority,1,3,3,5,2,88,Feasible,63-96h,V3 passed 3/3 checks cleanly
+T05361,S2329,Design,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,59-89h,V3 passed 3/3 checks cleanly
+T05371,S2624,Design,Business owner,Hinglish,hinglish,1,3,3,5,2,88,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T05381,S2371,Design,Freelancer,Hinglish,hinglish,2,4,3,5,1,72,Stretched,47-71h,V3 passed 3/3 checks cleanly
+T05391,S2003,Design,Student founder,English,tentative,1,3,3,5,2,87,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T05401,S2829,Design,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,65-102h,V3 passed 3/3 checks cleanly
+T05411,S2442,Design,Freelancer,English,priority,1,3,3,5,2,87,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T05421,S2530,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T05431,S2299,Design,Business owner,English,comparison,1,3,3,5,2,76,Stretched,41-60h,V3 passed 3/3 checks cleanly
+T05441,S2233,Design,Business owner,English,conflicting_deadline,1,3,3,5,2,87,Feasible,75-83h,V3 passed 3/3 checks cleanly
+T05451,S2367,Design,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T05461,S2166,Design,Agency lead,English,deadline,2,4,3,5,1,89,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T05471,S2473,Design,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,73-81h,V3 passed 2/3 checks cleanly
+T05481,S2610,Design,Business owner,English,visual,2,4,3,5,1,88,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T05491,S2583,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,87,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T05501,S2752,Design,Student founder,English,tentative,1,3,3,5,2,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T05511,S2957,Design,Student founder,English,visual,2,4,3,5,1,88,Feasible,55-83h,V3 passed 3/3 checks cleanly
+T05521,S2631,Design,Freelancer,English,conflicting_deadline,1,3,3,5,2,89,Feasible,67-101h,V3 passed 3/3 checks cleanly
+T05531,S2877,Design,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T05541,S2738,Design,Student founder,English,open_scope,2,4,3,5,1,87,Feasible,50-73h,V3 passed 3/3 checks cleanly
+T05551,S2762,Design,Freelancer,English,budget,1,3,3,5,2,88,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T05561,S2496,Design,Freelancer,English,comparison,1,3,3,5,2,88,Feasible,43-63h,V3 passed 3/3 checks cleanly
+T05571,S2406,Design,Freelancer,English,visual,1,3,3,5,2,87,Feasible,51-76h,V3 passed 3/3 checks cleanly
+T05581,S2251,Design,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T05591,S2944,Design,Freelancer,English,priority,1,3,3,5,2,88,Feasible,70-108h,V3 passed 3/3 checks cleanly
+T05601,S2217,Design,Project manager,English,deadline,2,4,3,5,1,78,Stretched,34-49h,V3 passed 3/3 checks cleanly
+T05611,S2673,Design,Freelancer,Hinglish,hinglish,2,4,3,5,1,62,Unrealistic,61-97h,V3 passed 3/3 checks cleanly
+T05621,S2835,Design,Freelancer,English,conflicting_deadline,1,3,3,5,2,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T05631,S2863,Design,Student founder,English,budget,1,3,3,5,2,87,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T05641,S2080,Design,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,44-65h,V3 passed 3/3 checks cleanly
+T05651,S2327,Design,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,38-57h,V3 passed 3/3 checks cleanly
+T05661,S2468,Design,Project manager,English,deadline,2,4,3,5,1,87,Feasible,41-63h,V3 passed 3/3 checks cleanly
+T05671,S2565,Design,Project manager,English,budget,1,3,3,5,2,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T05681,S2825,Design,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,51-75h,V3 passed 2/3 checks cleanly
+T05691,S2948,Design,Student founder,English,comparison,1,3,3,5,2,76,Stretched,27-40h,V3 passed 3/3 checks cleanly
+T05701,S2210,Design,Freelancer,English,visual,2,4,3,5,1,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T05711,S2798,Design,Student founder,English,comparison,1,3,3,5,2,76,Stretched,35-51h,V3 passed 3/3 checks cleanly
+T05721,S2212,Design,Student founder,English,budget,2,4,3,5,1,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T05731,S2723,Design,Freelancer,Hinglish,hinglish,1,3,2,4,1,88,Feasible,66-104h,V3 passed 2/3 checks cleanly
+T05741,S2911,Design,Freelancer,English,budget,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T05751,S2234,Design,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T05761,S2273,Design,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,41-65h,V3 passed 2/3 checks cleanly
+T05771,S2898,Design,Project manager,English,comparison,1,3,3,5,2,76,Stretched,31-46h,V3 passed 3/3 checks cleanly
+T05781,S2555,Design,Project manager,English,tentative,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T05791,S2134,Design,Student founder,English,conflicting_deadline,1,3,3,5,2,89,Feasible,44-63h,V3 passed 3/3 checks cleanly
+T05801,S2501,Design,Student founder,English,tentative,1,3,3,5,2,88,Feasible,42-65h,V3 passed 3/3 checks cleanly
+T05811,S2964,Design,Freelancer,English,budget,2,4,3,5,1,65,Unrealistic,81-89h,V3 passed 3/3 checks cleanly
+T05821,S2195,Design,Student founder,English,priority,1,3,3,5,2,88,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T05831,S2180,Design,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,36-53h,V3 passed 3/3 checks cleanly
+T05841,S2610,Design,Business owner,English,visual,2,4,3,5,1,88,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T05851,S2012,Design,Project manager,English,budget,1,3,3,5,2,87,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T05861,S2578,Design,Project manager,English,conflicting_budget,1,3,3,5,2,87,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T05871,S2094,Design,Project manager,English,priority,1,3,3,5,2,88,Feasible,54-77h,V3 passed 3/3 checks cleanly
+T05881,S2080,Design,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,44-65h,V3 passed 3/3 checks cleanly
+T05891,S2427,Design,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,49-71h,V3 passed 3/3 checks cleanly
+T05901,S2661,Design,Agency lead,English,budget,1,3,3,5,2,88,Feasible,53-81h,V3 passed 3/3 checks cleanly
+T05911,S2950,Design,Agency lead,English,comparison,1,3,3,5,2,76,Stretched,34-48h,V3 passed 3/3 checks cleanly
+T05921,S2976,Design,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,47-69h,V3 passed 3/3 checks cleanly
+T05931,S2874,Design,Student founder,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,79-87h,V3 passed 3/3 checks cleanly
+T05941,S2559,Design,Business owner,English,visual,1,3,3,5,2,87,Feasible,62-90h,V3 passed 3/3 checks cleanly
+T05951,S2036,Design,Student founder,English,open_scope,1,3,3,5,2,87,Feasible,46-71h,V3 passed 3/3 checks cleanly
+T05961,S2615,Design,Project manager,English,budget,1,3,3,5,2,88,Feasible,39-56h,V3 passed 3/3 checks cleanly
+T05971,S2887,Design,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T05981,S2579,Design,Freelancer,English,conflicting_budget,1,3,3,5,2,65,Unrealistic,62-96h,V3 passed 3/3 checks cleanly
+T05991,S2940,Design,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,32-46h,V3 passed 3/3 checks cleanly
+T06001,S3280,Content,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T06011,S3528,Content,Business owner,English,conflicting_budget,1,3,3,5,2,87,Feasible,40-61h,V3 passed 3/3 checks cleanly
+T06021,S3588,Content,Business owner,English,open_scope,1,3,3,5,2,85,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T06031,S3700,Content,Business owner,English,comparison,1,3,3,5,2,76,Stretched,35-50h,V3 passed 3/3 checks cleanly
+T06041,S3950,Content,Business owner,English,comparison,1,3,3,5,2,88,Feasible,33-47h,V3 passed 3/3 checks cleanly
+T06051,S3086,Content,Project manager,English,open_scope,1,3,3,5,2,88,Feasible,57-84h,V3 passed 3/3 checks cleanly
+T06061,S3045,Content,Agency lead,English,priority,1,3,3,5,2,88,Feasible,29-44h,V3 passed 3/3 checks cleanly
+T06071,S3055,Content,Student founder,English,tentative,1,3,3,5,2,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T06081,S3956,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,66-97h,V3 passed 3/3 checks cleanly
+T06091,S3548,Content,Project manager,English,comparison,1,3,3,5,2,76,Stretched,30-45h,V3 passed 3/3 checks cleanly
+T06101,S3643,Content,Business owner,English,priority,1,3,3,5,2,87,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T06111,S3204,Content,Business owner,English,tentative,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T06121,S3902,Content,Business owner,English,tentative,1,3,3,5,2,88,Feasible,43-62h,V3 passed 3/3 checks cleanly
+T06131,S3565,Content,Agency lead,English,budget,2,4,3,5,1,74,Stretched,36-51h,V3 passed 3/3 checks cleanly
+T06141,S3678,Content,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,47-71h,V3 passed 3/3 checks cleanly
+T06151,S3023,Content,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,65-103h,V3 passed 2/3 checks cleanly
+T06161,S3568,Content,Agency lead,English,deadline,2,4,3,5,1,87,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T06171,S3911,Content,Business owner,English,budget,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T06181,S3356,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T06191,S3088,Content,Freelancer,English,open_scope,1,3,3,5,2,85,Feasible,36-53h,V3 passed 3/3 checks cleanly
+T06201,S3403,Content,Project manager,English,tentative,1,3,3,5,2,87,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T06211,S3120,Content,Student founder,English,deadline,2,4,3,5,1,78,Stretched,34-48h,V3 passed 3/3 checks cleanly
+T06221,S3243,Content,Agency lead,English,priority,1,3,3,5,2,87,Feasible,28-44h,V3 passed 3/3 checks cleanly
+T06231,S3301,Content,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,49-74h,V3 passed 3/3 checks cleanly
+T06241,S3712,Content,Student founder,English,budget,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T06251,S3482,Content,Student founder,English,conflicting_deadline,1,3,3,5,2,88,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T06261,S3309,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,74-82h,V3 passed 3/3 checks cleanly
+T06271,S3505,Content,Project manager,English,tentative,1,3,3,5,2,88,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T06281,S3340,Content,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T06291,S3311,Content,Project manager,English,budget,1,3,3,5,2,87,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T06301,S3780,Content,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T06311,S3692,Content,Freelancer,English,priority,1,3,3,5,2,88,Feasible,52-74h,V3 passed 3/3 checks cleanly
+T06321,S3808,Content,Freelancer,English,visual,2,4,3,5,1,87,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T06331,S3300,Content,Business owner,English,comparison,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T06341,S3848,Content,Business owner,English,comparison,1,3,3,5,2,87,Feasible,39-55h,V3 passed 3/3 checks cleanly
+T06351,S3076,Content,Business owner,English,conflicting_budget,1,3,3,5,2,89,Feasible,53-74h,V3 passed 3/3 checks cleanly
+T06361,S3620,Content,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,31-45h,V3 passed 3/3 checks cleanly
+T06371,S3768,Content,Freelancer,English,deadline,2,4,3,5,1,65,Stretched,53-76h,V3 passed 3/3 checks cleanly
+T06381,S3875,Content,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,64-98h,V3 passed 2/3 checks cleanly
+T06391,S3531,Content,Freelancer,English,conflicting_deadline,1,3,2,4,1,89,Feasible,50-72h,V3 passed 2/3 checks cleanly
+T06401,S3634,Content,Business owner,English,conflicting_deadline,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T06411,S3053,Content,Student founder,English,tentative,1,3,3,5,2,87,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T06421,S3124,Content,Student founder,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,78-117h,V3 passed 3/3 checks cleanly
+T06431,S3622,Content,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,35-55h,V3 passed 3/3 checks cleanly
+T06441,S3080,Content,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T06451,S3017,Content,Project manager,English,deadline,2,4,3,5,1,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T06461,S3287,Content,Business owner,English,open_scope,1,3,3,5,2,87,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T06471,S3047,Content,Business owner,English,comparison,1,3,3,5,2,88,Feasible,44-63h,V3 passed 3/3 checks cleanly
+T06481,S3512,Content,Student founder,English,budget,1,3,3,5,2,87,Feasible,43-64h,V3 passed 3/3 checks cleanly
+T06491,S3123,Content,Business owner,Hinglish,hinglish,2,4,3,5,1,62,Unrealistic,65-105h,V3 passed 3/3 checks cleanly
+T06501,S3366,Content,Business owner,English,deadline,2,4,3,5,1,78,Stretched,36-54h,V3 passed 3/3 checks cleanly
+T06511,S3530,Content,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T06521,S3528,Content,Project manager,English,conflicting_budget,1,3,3,5,2,87,Feasible,40-61h,V3 passed 3/3 checks cleanly
+T06531,S3041,Content,Freelancer,English,priority,1,3,3,5,2,87,Feasible,48-70h,V3 passed 3/3 checks cleanly
+T06541,S3461,Content,Business owner,English,budget,1,3,3,5,2,88,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T06551,S3275,Content,Freelancer,Hinglish,hinglish,2,4,3,5,1,62,Unrealistic,60-88h,V3 passed 3/3 checks cleanly
+T06561,S3307,Content,Freelancer,English,visual,2,4,3,5,1,88,Feasible,41-59h,V3 passed 3/3 checks cleanly
+T06571,S3959,Content,Freelancer,English,visual,2,4,3,5,1,88,Feasible,50-73h,V3 passed 3/3 checks cleanly
+T06581,S3855,Content,Business owner,English,tentative,1,3,3,5,2,88,Feasible,38-54h,V3 passed 3/3 checks cleanly
+T06591,S3813,Content,Agency lead,English,budget,1,3,3,5,2,87,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T06601,S3136,Content,Freelancer,English,open_scope,1,3,3,5,2,88,Feasible,45-68h,V3 passed 3/3 checks cleanly
+T06611,S3773,Content,Freelancer,Hinglish,hinglish,1,3,2,4,1,88,Feasible,48-72h,V3 passed 2/3 checks cleanly
+T06621,S3745,Content,Student founder,English,priority,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T06631,S3513,Content,Student founder,English,budget,1,3,3,5,2,87,Feasible,38-57h,V3 passed 3/3 checks cleanly
+T06641,S3128,Content,Business owner,English,conflicting_budget,1,3,3,5,2,87,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T06651,S3574,Content,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,73-108h,V3 passed 3/3 checks cleanly
+T06661,S3268,Content,Student founder,English,deadline,2,4,3,5,1,87,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T06671,S3015,Content,Freelancer,English,budget,1,3,3,5,2,89,Feasible,36-51h,V3 passed 3/3 checks cleanly
+T06681,S3815,Content,Freelancer,English,budget,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T06691,S3370,Content,Agency lead,English,deadline,2,4,3,5,1,78,Stretched,35-51h,V3 passed 3/3 checks cleanly
+T06701,S3749,Content,Agency lead,English,comparison,1,3,3,5,2,76,Stretched,54-79h,V3 passed 3/3 checks cleanly
+T06711,S3995,Content,Agency lead,English,priority,1,3,3,5,2,87,Feasible,38-53h,V3 passed 3/3 checks cleanly
+T06721,S3295,Content,Freelancer,English,priority,1,3,3,5,2,87,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T06731,S3266,Content,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,59-85h,V3 passed 3/3 checks cleanly
+T06741,S3722,Content,Agency lead,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,64-100h,V3 passed 3/3 checks cleanly
+T06751,S3382,Content,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,65-99h,V3 passed 3/3 checks cleanly
+T06761,S3174,Content,Student founder,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,78-86h,V3 passed 3/3 checks cleanly
+T06771,S3254,Content,Project manager,English,tentative,1,3,3,5,2,88,Feasible,59-85h,V3 passed 3/3 checks cleanly
+T06781,S3565,Content,Business owner,English,budget,2,4,3,5,1,74,Stretched,36-51h,V3 passed 3/3 checks cleanly
+T06791,S3787,Content,Freelancer,English,open_scope,2,4,3,5,1,88,Feasible,48-72h,V3 passed 3/3 checks cleanly
+T06801,S3290,Content,Project manager,English,open_scope,1,3,3,5,2,88,Feasible,41-57h,V3 passed 3/3 checks cleanly
+T06811,S3491,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,39-59h,V3 passed 3/3 checks cleanly
+T06821,S3537,Content,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,52-78h,V3 passed 3/3 checks cleanly
+T06831,S3773,Content,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,48-72h,V3 passed 2/3 checks cleanly
+T06841,S3664,Content,Freelancer,English,budget,1,3,3,5,2,87,Feasible,54-83h,V3 passed 3/3 checks cleanly
+T06851,S3894,Content,Student founder,English,priority,1,3,3,5,2,87,Feasible,62-92h,V3 passed 3/3 checks cleanly
+T06861,S3883,Content,Freelancer,English,conflicting_deadline,1,3,3,5,2,87,Feasible,39-58h,V3 passed 3/3 checks cleanly
+T06871,S3803,Content,Student founder,English,tentative,1,3,3,5,2,87,Feasible,33-47h,V3 passed 3/3 checks cleanly
+T06881,S3371,Content,Agency lead,Hinglish,hinglish,1,3,3,5,2,88,Feasible,34-53h,V3 passed 3/3 checks cleanly
+T06891,S3596,Content,Freelancer,English,comparison,1,3,3,5,2,87,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T06901,S3615,Content,Agency lead,English,budget,1,3,3,5,2,87,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T06911,S3600,Content,Agency lead,English,comparison,1,3,3,5,2,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T06921,S3548,Content,Project manager,English,comparison,1,3,3,5,2,76,Stretched,30-45h,V3 passed 3/3 checks cleanly
+T06931,S3066,Content,Freelancer,English,deadline,2,4,3,5,1,88,Feasible,65-98h,V3 passed 3/3 checks cleanly
+T06941,S3439,Content,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,53-77h,V3 passed 3/3 checks cleanly
+T06951,S3878,Content,Freelancer,English,conflicting_budget,1,3,3,5,2,87,Feasible,39-60h,V3 passed 3/3 checks cleanly
+T06961,S3815,Content,Project manager,English,budget,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T06971,S3394,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T06981,S3873,Content,Freelancer,Hinglish,hinglish,1,3,2,4,1,88,Feasible,33-51h,V3 passed 2/3 checks cleanly
+T06991,S3895,Content,Freelancer,English,priority,1,3,3,5,2,87,Feasible,34-48h,V3 passed 3/3 checks cleanly
+T07001,S3825,Content,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,50-74h,V3 passed 2/3 checks cleanly
+T07011,S3956,Content,Project manager,English,visual,2,4,3,5,1,88,Feasible,66-97h,V3 passed 3/3 checks cleanly
+T07021,S3665,Content,Freelancer,English,budget,1,3,3,5,2,88,Feasible,38-53h,V3 passed 3/3 checks cleanly
+T07031,S3507,Content,Freelancer,English,visual,2,4,3,5,1,88,Feasible,54-78h,V3 passed 3/3 checks cleanly
+T07041,S3230,Content,Student founder,English,conflicting_budget,1,3,3,5,2,89,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T07051,S3798,Content,Student founder,English,comparison,1,3,3,5,2,75,Stretched,40-56h,V3 passed 3/3 checks cleanly
+T07061,S3932,Content,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,28-44h,V3 passed 3/3 checks cleanly
+T07071,S3781,Content,Project manager,English,conflicting_deadline,1,3,2,4,1,89,Feasible,40-57h,V3 passed 2/3 checks cleanly
+T07081,S3530,Content,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T07091,S3941,Content,Student founder,English,priority,1,3,3,5,2,87,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T07101,S3684,Content,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,71-79h,V3 passed 3/3 checks cleanly
+T07111,S3187,Content,Freelancer,English,open_scope,2,4,3,5,1,88,Feasible,47-70h,V3 passed 3/3 checks cleanly
+T07121,S3158,Content,Freelancer,English,visual,2,4,3,5,1,87,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T07131,S3323,Content,Business owner,Hinglish,hinglish,1,3,2,4,1,88,Feasible,69-77h,V3 passed 2/3 checks cleanly
+T07141,S3508,Content,Project manager,English,visual,2,4,3,5,1,87,Feasible,61-89h,V3 passed 3/3 checks cleanly
+T07151,S3973,Content,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,51-82h,V3 passed 2/3 checks cleanly
+T07161,S3148,Content,Freelancer,English,comparison,1,3,3,5,2,87,Feasible,26-39h,V3 passed 3/3 checks cleanly
+T07171,S3327,Content,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,51-75h,V3 passed 3/3 checks cleanly
+T07181,S3865,Content,Student founder,English,budget,2,4,3,5,1,88,Feasible,43-61h,V3 passed 3/3 checks cleanly
+T07191,S3949,Content,Freelancer,English,comparison,1,3,3,5,2,88,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T07201,S3014,Content,Freelancer,English,budget,2,4,3,5,1,88,Feasible,46-67h,V3 passed 3/3 checks cleanly
+T07211,S3215,Content,Student founder,English,budget,2,4,3,5,1,89,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T07221,S3100,Content,Agency lead,English,comparison,1,3,3,5,2,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T07231,S3184,Content,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,41-63h,V3 passed 3/3 checks cleanly
+T07241,S3672,Content,Freelancer,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,68-104h,V3 passed 3/3 checks cleanly
+T07251,S3981,Content,Freelancer,English,conflicting_deadline,1,3,2,4,1,91,Feasible,35-52h,V3 passed 2/3 checks cleanly
+T07261,S3710,Content,Freelancer,English,visual,2,4,3,5,1,88,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T07271,S3680,Content,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T07281,S3340,Content,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T07291,S3539,Content,Project manager,English,open_scope,2,4,3,5,1,88,Feasible,69-108h,V3 passed 3/3 checks cleanly
+T07301,S3392,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T07311,S3640,Content,Agency lead,English,open_scope,2,4,3,5,1,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T07321,S3712,Content,Project manager,English,budget,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T07331,S3554,Content,Project manager,English,tentative,1,3,3,5,2,88,Feasible,49-71h,V3 passed 3/3 checks cleanly
+T07341,S3466,Content,Student founder,English,deadline,2,4,3,5,1,64,Unrealistic,71-111h,V3 passed 3/3 checks cleanly
+T07351,S3202,Content,Student founder,English,tentative,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T07361,S3642,Content,Freelancer,English,priority,1,3,3,5,2,88,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T07371,S3028,Content,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,39-59h,V3 passed 3/3 checks cleanly
+T07381,S3745,Content,Freelancer,English,priority,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T07391,S3790,Content,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T07401,S3567,Content,Business owner,English,deadline,2,4,3,5,1,88,Feasible,29-44h,V3 passed 3/3 checks cleanly
+T07411,S3841,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,59-88h,V3 passed 3/3 checks cleanly
+T07421,S3989,Content,Agency lead,English,open_scope,2,4,3,5,1,88,Feasible,70-105h,V3 passed 3/3 checks cleanly
+T07431,S3862,Content,Business owner,English,budget,2,4,3,5,1,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T07441,S3277,Content,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,49-73h,V3 passed 3/3 checks cleanly
+T07451,S3283,Content,Project manager,English,conflicting_deadline,1,3,3,5,2,87,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T07461,S3910,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,33-47h,V3 passed 3/3 checks cleanly
+T07471,S3064,Content,Business owner,English,budget,1,3,3,5,2,87,Feasible,51-77h,V3 passed 3/3 checks cleanly
+T07481,S3931,Content,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,75-120h,V3 passed 3/3 checks cleanly
+T07491,S3940,Content,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,33-47h,V3 passed 3/3 checks cleanly
+T07501,S3602,Content,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T07511,S3072,Content,Freelancer,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,72-108h,V3 passed 3/3 checks cleanly
+T07521,S3854,Content,Business owner,English,tentative,1,3,3,5,2,88,Feasible,60-93h,V3 passed 3/3 checks cleanly
+T07531,S3119,Content,Student founder,English,deadline,2,4,3,5,1,88,Feasible,51-74h,V3 passed 3/3 checks cleanly
+T07541,S3744,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,43-64h,V3 passed 3/3 checks cleanly
+T07551,S3734,Content,Business owner,English,conflicting_deadline,1,3,3,5,2,88,Feasible,74-82h,V3 passed 3/3 checks cleanly
+T07561,S3693,Content,Business owner,English,priority,1,3,3,5,2,85,Feasible,56-82h,V3 passed 3/3 checks cleanly
+T07571,S3353,Content,Project manager,English,tentative,1,3,3,5,2,87,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T07581,S3328,Content,Student founder,English,conflicting_budget,1,3,3,5,2,87,Feasible,33-50h,V3 passed 3/3 checks cleanly
+T07591,S3844,Content,Student founder,English,priority,1,3,3,5,2,87,Feasible,51-74h,V3 passed 3/3 checks cleanly
+T07601,S3257,Content,Business owner,English,visual,2,4,3,5,1,88,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T07611,S3967,Content,Business owner,English,deadline,2,4,3,5,1,88,Feasible,40-59h,V3 passed 3/3 checks cleanly
+T07621,S3473,Content,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,57-86h,V3 passed 2/3 checks cleanly
+T07631,S3693,Content,Student founder,English,priority,1,3,3,5,2,85,Feasible,56-82h,V3 passed 3/3 checks cleanly
+T07641,S3009,Content,Project manager,English,visual,2,4,3,5,1,88,Feasible,70-104h,V3 passed 3/3 checks cleanly
+T07651,S3153,Content,Student founder,English,tentative,1,3,3,5,2,87,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T07661,S3351,Content,Project manager,English,tentative,1,3,3,5,2,88,Feasible,49-76h,V3 passed 3/3 checks cleanly
+T07671,S3946,Content,Project manager,English,comparison,1,3,3,5,2,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T07681,S3997,Content,Student founder,English,comparison,1,3,3,5,2,88,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T07691,S3272,Content,Freelancer,Hinglish,hinglish,1,3,3,5,2,88,Feasible,61-93h,V3 passed 3/3 checks cleanly
+T07701,S3795,Content,Student founder,English,priority,1,3,3,5,2,88,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T07711,S3818,Content,Student founder,English,deadline,2,4,3,5,1,87,Feasible,29-45h,V3 passed 3/3 checks cleanly
+T07721,S3232,Content,Freelancer,English,conflicting_deadline,1,3,3,5,2,89,Feasible,32-48h,V3 passed 3/3 checks cleanly
+T07731,S3282,Content,Freelancer,English,conflicting_deadline,1,3,3,5,2,88,Feasible,79-87h,V3 passed 3/3 checks cleanly
+T07741,S3790,Content,Freelancer,English,open_scope,2,4,3,5,1,88,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T07751,S3980,Content,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,36-53h,V3 passed 3/3 checks cleanly
+T07761,S3808,Content,Agency lead,English,visual,2,4,3,5,1,87,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T07771,S3756,Content,Business owner,English,visual,1,3,3,5,2,87,Feasible,55-81h,V3 passed 3/3 checks cleanly
+T07781,S3938,Content,Student founder,English,open_scope,1,3,3,5,2,85,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T07791,S3808,Content,Agency lead,English,visual,2,4,3,5,1,87,Feasible,28-42h,V3 passed 3/3 checks cleanly
+T07801,S3410,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T07811,S3414,Content,Student founder,English,budget,2,4,3,5,1,88,Feasible,63-94h,V3 passed 3/3 checks cleanly
+T07821,S3389,Content,Freelancer,English,open_scope,2,4,3,5,1,88,Feasible,55-83h,V3 passed 3/3 checks cleanly
+T07831,S3467,Content,Business owner,English,deadline,2,4,3,5,1,72,Stretched,44-63h,V3 passed 3/3 checks cleanly
+T07841,S3087,Content,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T07851,S3116,Content,Freelancer,English,deadline,2,4,3,5,1,79,Stretched,32-52h,V3 passed 3/3 checks cleanly
+T07861,S3129,Content,Project manager,English,conflicting_budget,1,3,3,5,2,88,Feasible,45-65h,V3 passed 3/3 checks cleanly
+T07871,S3606,Content,Business owner,English,visual,2,4,3,5,1,88,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T07881,S3968,Content,Business owner,English,deadline,2,4,3,5,1,65,Stretched,46-67h,V3 passed 3/3 checks cleanly
+T07891,S3746,Content,Project manager,English,comparison,1,3,3,5,2,87,Feasible,43-63h,V3 passed 3/3 checks cleanly
+T07901,S3832,Content,Project manager,English,conflicting_deadline,1,3,3,5,2,88,Feasible,56-85h,V3 passed 3/3 checks cleanly
+T07911,S3045,Content,Project manager,English,priority,1,3,3,5,2,88,Feasible,29-44h,V3 passed 3/3 checks cleanly
+T07921,S3486,Content,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,54-84h,V3 passed 3/3 checks cleanly
+T07931,S3192,Content,Business owner,English,priority,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T07941,S3018,Content,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T07951,S3326,Content,Student founder,English,conflicting_budget,1,3,2,4,1,91,Feasible,30-45h,V3 passed 2/3 checks cleanly
+T07961,S3057,Content,Student founder,English,visual,2,4,3,5,1,88,Feasible,41-60h,V3 passed 3/3 checks cleanly
+T07971,S3536,Content,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,54-82h,V3 passed 3/3 checks cleanly
+T07981,S3152,Content,Student founder,English,tentative,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T07991,S3364,Content,Student founder,English,budget,2,4,3,5,1,88,Feasible,63-92h,V3 passed 3/3 checks cleanly
+T08001,S4116,Other,Business owner,English,deadline,2,4,3,5,1,57,Unrealistic,57-83h,V3 passed 3/3 checks cleanly
+T08011,S4984,Other,Agency lead,English,conflicting_deadline,2,4,3,5,1,76,Stretched,49-74h,V3 passed 3/3 checks cleanly
+T08021,S4776,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,49-71h,V3 passed 3/3 checks cleanly
+T08031,S4381,Other,Business owner,English,conflicting_deadline,1,3,2,4,1,89,Feasible,35-52h,V3 passed 2/3 checks cleanly
+T08041,S4452,Other,Business owner,English,tentative,2,4,3,5,1,88,Feasible,60-95h,V3 passed 3/3 checks cleanly
+T08051,S4761,Other,Project manager,English,budget,1,3,3,5,2,87,Feasible,45-69h,V3 passed 3/3 checks cleanly
+T08061,S4190,Other,Student founder,English,open_scope,1,3,3,5,2,87,Feasible,36-52h,V3 passed 3/3 checks cleanly
+T08071,S4498,Other,Project manager,English,comparison,2,4,3,5,1,75,Stretched,34-51h,V3 passed 3/3 checks cleanly
+T08081,S4265,Other,Freelancer,English,budget,1,3,3,5,2,87,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T08091,S4176,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,43-63h,V3 passed 3/3 checks cleanly
+T08101,S4264,Other,Freelancer,English,budget,1,3,3,5,2,87,Feasible,52-79h,V3 passed 3/3 checks cleanly
+T08111,S4521,Other,Agency lead,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,58-84h,V3 passed 3/3 checks cleanly
+T08121,S4296,Other,Agency lead,English,comparison,1,3,3,5,2,87,Feasible,43-63h,V3 passed 3/3 checks cleanly
+T08131,S4273,Other,Student founder,Hinglish,hinglish,1,3,2,4,1,81,Stretched,98-108h,V3 passed 2/3 checks cleanly
+T08141,S4920,Other,Agency lead,English,deadline,2,4,3,5,1,78,Stretched,38-53h,V3 passed 3/3 checks cleanly
+T08151,S4880,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,36-53h,V3 passed 3/3 checks cleanly
+T08161,S4962,Other,Project manager,English,budget,1,3,3,5,2,88,Feasible,33-48h,V3 passed 3/3 checks cleanly
+T08171,S4341,Other,Project manager,English,priority,1,3,3,5,2,87,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T08181,S4264,Other,Project manager,English,budget,1,3,3,5,2,87,Feasible,52-79h,V3 passed 3/3 checks cleanly
+T08191,S4474,Other,Business owner,Hinglish,hinglish,2,4,3,5,1,57,Unrealistic,77-85h,V3 passed 3/3 checks cleanly
+T08201,S4460,Other,Project manager,English,visual,3,5,3,5,0,88,Feasible,37-56h,V3 passed 3/3 checks cleanly
+T08211,S4102,Other,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T08221,S4379,Other,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,49-73h,V3 passed 3/3 checks cleanly
+T08231,S4109,Other,Project manager,English,visual,2,4,3,5,1,88,Feasible,44-64h,V3 passed 3/3 checks cleanly
+T08241,S4637,Other,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,43-62h,V3 passed 3/3 checks cleanly
+T08251,S4650,Other,Student founder,English,comparison,1,3,2,4,1,88,Feasible,37-54h,V3 passed 2/3 checks cleanly
+T08261,S4330,Other,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,38-56h,V3 passed 3/3 checks cleanly
+T08271,S4327,Other,Student founder,English,conflicting_budget,1,3,3,5,2,88,Feasible,43-65h,V3 passed 3/3 checks cleanly
+T08281,S4724,Other,Agency lead,Hinglish,hinglish,1,3,3,5,2,88,Feasible,67-102h,V3 passed 3/3 checks cleanly
+T08291,S4709,Other,Freelancer,English,visual,2,4,3,5,1,88,Feasible,51-75h,V3 passed 3/3 checks cleanly
+T08301,S4069,Other,Business owner,English,deadline,2,4,3,5,1,88,Feasible,45-64h,V3 passed 3/3 checks cleanly
+T08311,S4302,Other,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T08321,S4289,Other,Freelancer,English,open_scope,1,3,3,5,2,87,Feasible,55-81h,V3 passed 3/3 checks cleanly
+T08331,S4911,Other,Agency lead,English,budget,2,4,3,5,1,76,Stretched,69-103h,V3 passed 3/3 checks cleanly
+T08341,S4345,Other,Student founder,English,priority,1,3,3,5,2,87,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T08351,S4290,Other,Student founder,English,open_scope,2,4,3,5,1,88,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T08361,S4098,Other,Project manager,English,comparison,1,3,3,5,2,87,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T08371,S4588,Other,Project manager,English,open_scope,1,3,3,5,2,80,Feasible,65-94h,V3 passed 3/3 checks cleanly
+T08381,S4334,Other,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,42-62h,V3 passed 3/3 checks cleanly
+T08391,S4274,Other,Freelancer,Hinglish,hinglish,1,3,3,5,2,88,Feasible,54-77h,V3 passed 3/3 checks cleanly
+T08401,S4212,Other,Freelancer,English,budget,1,3,3,5,2,88,Feasible,49-72h,V3 passed 3/3 checks cleanly
+T08411,S4760,Other,Freelancer,English,visual,2,4,3,5,1,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T08421,S4610,Other,Student founder,English,visual,2,4,3,5,1,88,Feasible,38-54h,V3 passed 3/3 checks cleanly
+T08431,S4185,Other,Business owner,English,conflicting_deadline,1,3,3,5,2,88,Feasible,30-45h,V3 passed 3/3 checks cleanly
+T08441,S4054,Other,Business owner,English,tentative,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T08451,S4830,Other,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,41-61h,V3 passed 3/3 checks cleanly
+T08461,S4317,Other,Business owner,English,deadline,2,4,3,5,1,88,Feasible,32-47h,V3 passed 3/3 checks cleanly
+T08471,S4627,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,46-68h,V3 passed 3/3 checks cleanly
+T08481,S4636,Other,Business owner,English,open_scope,2,4,3,5,1,88,Feasible,62-95h,V3 passed 3/3 checks cleanly
+T08491,S4232,Other,Freelancer,English,conflicting_deadline,1,3,3,5,2,88,Feasible,40-59h,V3 passed 3/3 checks cleanly
+T08501,S4104,Other,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,56-83h,V3 passed 3/3 checks cleanly
+T08511,S4873,Other,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,58-89h,V3 passed 2/3 checks cleanly
+T08521,S4209,Other,Project manager,English,visual,2,4,3,5,1,88,Feasible,63-95h,V3 passed 3/3 checks cleanly
+T08531,S4481,Other,Student founder,English,conflicting_deadline,1,3,3,5,2,82,Feasible,80-123h,V3 passed 3/3 checks cleanly
+T08541,S4961,Other,Student founder,English,budget,2,4,3,5,1,79,Stretched,43-63h,V3 passed 3/3 checks cleanly
+T08551,S4653,Other,Agency lead,English,tentative,1,3,2,4,1,87,Feasible,29-43h,V3 passed 2/3 checks cleanly
+T08561,S4534,Other,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,49-72h,V3 passed 3/3 checks cleanly
+T08571,S4887,Other,Freelancer,English,open_scope,1,3,3,5,2,78,Stretched,31-46h,V3 passed 3/3 checks cleanly
+T08581,S4337,Other,Freelancer,English,open_scope,1,3,3,5,2,88,Feasible,34-49h,V3 passed 3/3 checks cleanly
+T08591,S4880,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,36-53h,V3 passed 3/3 checks cleanly
+T08601,S4397,Other,Freelancer,English,comparison,1,3,3,5,2,88,Feasible,35-51h,V3 passed 3/3 checks cleanly
+T08611,S4120,Other,Agency lead,English,deadline,2,4,2,4,0,72,Stretched,41-59h,V3 passed 2/3 checks cleanly
+T08621,S4652,Other,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,31-47h,V3 passed 3/3 checks cleanly
+T08631,S4445,Other,Business owner,English,priority,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T08641,S4778,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,72,Stretched,42-66h,V3 passed 3/3 checks cleanly
+T08651,S4628,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,87,Feasible,38-58h,V3 passed 3/3 checks cleanly
+T08661,S4173,Other,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,35-54h,V3 passed 2/3 checks cleanly
+T08671,S4823,Other,Freelancer,Hinglish,hinglish,1,3,2,4,1,70,Stretched,75-118h,V3 passed 2/3 checks cleanly
+T08681,S4541,Other,Student founder,English,priority,1,3,3,5,2,75,Stretched,75-115h,V3 passed 3/3 checks cleanly
+T08691,S4681,Other,Freelancer,English,conflicting_deadline,1,3,2,4,1,89,Feasible,39-56h,V3 passed 2/3 checks cleanly
+T08701,S4384,Other,Freelancer,English,conflicting_deadline,1,3,3,5,2,88,Feasible,45-66h,V3 passed 3/3 checks cleanly
+T08711,S4893,Other,Freelancer,English,priority,1,3,3,5,2,79,Stretched,73-112h,V3 passed 3/3 checks cleanly
+T08721,S4251,Other,Freelancer,English,tentative,1,3,3,5,2,88,Feasible,40-63h,V3 passed 3/3 checks cleanly
+T08731,S4120,Other,Freelancer,English,deadline,2,4,2,4,0,72,Stretched,41-59h,V3 passed 2/3 checks cleanly
+T08741,S4391,Other,Student founder,English,priority,1,3,3,5,2,76,Stretched,71-107h,V3 passed 3/3 checks cleanly
+T08751,S4679,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,55-82h,V3 passed 3/3 checks cleanly
+T08761,S4940,Other,Agency lead,English,open_scope,1,3,3,5,2,76,Stretched,38-54h,V3 passed 3/3 checks cleanly
+T08771,S4286,Other,Agency lead,English,open_scope,1,3,3,5,2,87,Feasible,44-65h,V3 passed 3/3 checks cleanly
+T08781,S4066,Other,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,35-54h,V3 passed 3/3 checks cleanly
+T08791,S4458,Other,Agency lead,English,visual,2,4,3,5,1,87,Feasible,42-62h,V3 passed 3/3 checks cleanly
+T08801,S4907,Other,Freelancer,English,visual,2,4,3,5,1,78,Stretched,53-77h,V3 passed 3/3 checks cleanly
+T08811,S4826,Other,Project manager,English,conflicting_budget,1,3,2,4,1,89,Feasible,44-64h,V3 passed 2/3 checks cleanly
+T08821,S4445,Other,Freelancer,English,priority,1,3,3,5,2,88,Feasible,35-50h,V3 passed 3/3 checks cleanly
+T08831,S4169,Other,Freelancer,English,deadline,2,4,3,5,1,64,Unrealistic,56-85h,V3 passed 3/3 checks cleanly
+T08841,S4585,Other,Project manager,English,conflicting_deadline,1,3,3,5,2,89,Feasible,82-125h,V3 passed 3/3 checks cleanly
+T08851,S4395,Other,Business owner,English,priority,1,3,3,5,2,88,Feasible,50-70h,V3 passed 3/3 checks cleanly
+T08861,S4602,Other,Agency lead,English,tentative,1,3,3,5,2,88,Feasible,36-54h,V3 passed 3/3 checks cleanly
+T08871,S4194,Other,Project manager,English,priority,1,3,3,5,2,88,Feasible,52-77h,V3 passed 3/3 checks cleanly
+T08881,S4354,Other,Student founder,English,tentative,1,3,3,5,2,88,Feasible,78-116h,V3 passed 3/3 checks cleanly
+T08891,S4764,Other,Business owner,English,budget,2,4,3,5,1,88,Feasible,60-90h,V3 passed 3/3 checks cleanly
+T08901,S4077,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,78,Stretched,29-44h,V3 passed 3/3 checks cleanly
+T08911,S4381,Other,Student founder,English,conflicting_deadline,1,3,2,4,1,89,Feasible,35-52h,V3 passed 2/3 checks cleanly
+T08921,S4528,Other,Student founder,English,conflicting_budget,2,4,3,5,1,87,Feasible,57-86h,V3 passed 3/3 checks cleanly
+T08931,S4162,Other,Business owner,English,budget,2,4,3,5,1,88,Feasible,30-44h,V3 passed 3/3 checks cleanly
+T08941,S4494,Other,Agency lead,English,priority,1,3,3,5,2,88,Feasible,81-89h,V3 passed 3/3 checks cleanly
+T08951,S4239,Other,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,47-68h,V3 passed 3/3 checks cleanly
+T08961,S4233,Other,Freelancer,English,conflicting_deadline,1,3,3,5,2,87,Feasible,41-61h,V3 passed 3/3 checks cleanly
+T08971,S4364,Other,Project manager,English,budget,2,4,3,5,1,88,Feasible,55-78h,V3 passed 3/3 checks cleanly
+T08981,S4207,Other,Business owner,English,visual,2,4,3,5,1,88,Feasible,42-60h,V3 passed 3/3 checks cleanly
+T08991,S4403,Other,Business owner,English,tentative,1,3,3,5,2,87,Feasible,30-43h,V3 passed 3/3 checks cleanly
+T09001,S4756,Other,Agency lead,English,visual,2,4,3,5,1,88,Feasible,54-84h,V3 passed 3/3 checks cleanly
+T09011,S4780,Other,Business owner,English,conflicting_budget,1,3,3,5,2,88,Feasible,42-61h,V3 passed 3/3 checks cleanly
+T09021,S4618,Other,Student founder,English,deadline,2,4,3,5,1,65,Stretched,52-78h,V3 passed 3/3 checks cleanly
+T09031,S4255,Other,Project manager,English,tentative,1,3,3,5,2,87,Feasible,31-46h,V3 passed 3/3 checks cleanly
+T09041,S4548,Other,Business owner,English,comparison,1,3,3,5,2,87,Feasible,53-77h,V3 passed 3/3 checks cleanly
+T09051,S4720,Other,Business owner,English,deadline,3,5,3,5,0,78,Stretched,38-55h,V3 passed 3/3 checks cleanly
+T09061,S4388,Other,Agency lead,English,open_scope,1,3,3,5,2,87,Feasible,38-55h,V3 passed 3/3 checks cleanly
+T09071,S4721,Other,Freelancer,Hinglish,hinglish,2,4,3,5,1,72,Stretched,47-68h,V3 passed 3/3 checks cleanly
+T09081,S4878,Other,Student founder,English,conflicting_budget,1,3,3,5,2,87,Feasible,44-65h,V3 passed 3/3 checks cleanly
+T09091,S4516,Other,Business owner,English,deadline,2,4,3,5,1,57,Unrealistic,71-104h,V3 passed 3/3 checks cleanly
+T09101,S4866,Other,Agency lead,English,deadline,2,4,3,5,1,88,Feasible,45-66h,V3 passed 3/3 checks cleanly
+T09111,S4707,Other,Business owner,English,visual,2,4,3,5,1,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T09121,S4804,Other,Project manager,English,tentative,1,3,3,5,2,88,Feasible,79-122h,V3 passed 3/3 checks cleanly
+T09131,S4871,Other,Project manager,Hinglish,hinglish,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T09141,S4798,Other,Agency lead,English,comparison,1,3,3,5,2,85,Feasible,45-67h,V3 passed 3/3 checks cleanly
+T09151,S4874,Other,Agency lead,Hinglish,hinglish,2,4,3,5,1,76,Stretched,63-89h,V3 passed 3/3 checks cleanly
+T09161,S4864,Other,Agency lead,English,budget,2,4,3,5,1,88,Feasible,59-89h,V3 passed 3/3 checks cleanly
+T09171,S4532,Other,Agency lead,English,conflicting_deadline,1,3,3,5,2,88,Feasible,35-53h,V3 passed 3/3 checks cleanly
+T09181,S4022,Other,Freelancer,Hinglish,hinglish,2,4,3,5,1,59,Unrealistic,84-129h,V3 passed 3/3 checks cleanly
+T09191,S4668,Other,Freelancer,English,deadline,3,5,3,5,0,87,Feasible,34-51h,V3 passed 3/3 checks cleanly
+T09201,S4598,Other,Project manager,English,comparison,1,3,3,5,2,85,Feasible,45-62h,V3 passed 3/3 checks cleanly
+T09211,S4245,Other,Project manager,English,priority,1,3,3,5,2,88,Feasible,40-58h,V3 passed 3/3 checks cleanly
+T09221,S4608,Other,Freelancer,English,visual,2,4,3,5,1,87,Feasible,36-51h,V3 passed 3/3 checks cleanly
+T09231,S4674,Other,Agency lead,Hinglish,hinglish,2,4,3,5,1,81,Stretched,82-126h,V3 passed 3/3 checks cleanly
+T09241,S4975,Other,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,37-53h,V3 passed 2/3 checks cleanly
+T09251,S4123,Other,Project manager,Hinglish,hinglish,1,3,2,4,1,88,Feasible,49-75h,V3 passed 2/3 checks cleanly
+T09261,S4271,Other,Agency lead,Hinglish,hinglish,2,4,3,5,1,64,Unrealistic,54-81h,V3 passed 3/3 checks cleanly
+T09271,S4943,Other,Agency lead,English,priority,1,3,3,5,2,76,Stretched,48-70h,V3 passed 3/3 checks cleanly
+T09281,S4498,Other,Project manager,English,comparison,2,4,3,5,1,75,Stretched,34-51h,V3 passed 3/3 checks cleanly
+T09291,S4603,Other,Project manager,English,tentative,2,4,3,5,1,87,Feasible,59-89h,V3 passed 3/3 checks cleanly
+T09301,S4951,Other,Business owner,English,tentative,1,3,3,5,2,76,Stretched,74-114h,V3 passed 3/3 checks cleanly
+T09311,S4797,Other,Business owner,English,comparison,1,3,3,5,2,88,Feasible,50-73h,V3 passed 3/3 checks cleanly
+T09321,S4476,Other,Student founder,English,conflicting_budget,1,3,3,5,2,78,Stretched,45-68h,V3 passed 3/3 checks cleanly
+T09331,S4609,Other,Business owner,English,visual,2,4,3,5,1,88,Feasible,52-77h,V3 passed 3/3 checks cleanly
+T09341,S4809,Other,Business owner,English,visual,3,5,3,5,0,76,Stretched,89-137h,V3 passed 3/3 checks cleanly
+T09351,S4169,Other,Freelancer,English,deadline,2,4,3,5,1,64,Unrealistic,56-85h,V3 passed 3/3 checks cleanly
+T09361,S4427,Other,Student founder,English,conflicting_budget,2,4,3,5,1,88,Feasible,40-60h,V3 passed 3/3 checks cleanly
+T09371,S4854,Other,Student founder,English,tentative,2,4,3,5,1,87,Feasible,75-116h,V3 passed 3/3 checks cleanly
+T09381,S4654,Other,Student founder,English,tentative,1,3,3,5,2,88,Feasible,55-84h,V3 passed 3/3 checks cleanly
+T09391,S4950,Other,Freelancer,English,comparison,1,3,3,5,2,78,Stretched,37-52h,V3 passed 3/3 checks cleanly
+T09401,S4369,Other,Agency lead,English,deadline,2,4,3,5,1,72,Stretched,54-80h,V3 passed 3/3 checks cleanly
+T09411,S4324,Other,Agency lead,Hinglish,hinglish,1,3,2,4,1,88,Feasible,62-97h,V3 passed 2/3 checks cleanly
+T09421,S4439,Other,Agency lead,English,open_scope,1,3,3,5,2,88,Feasible,43-62h,V3 passed 3/3 checks cleanly
+T09431,S4678,Other,Student founder,English,conflicting_budget,1,3,3,5,2,87,Feasible,46-69h,V3 passed 3/3 checks cleanly
+T09441,S4435,Other,Freelancer,English,conflicting_deadline,1,3,2,4,1,88,Feasible,33-49h,V3 passed 2/3 checks cleanly
+T09451,S4899,Other,Student founder,English,comparison,2,4,3,5,1,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T09461,S4672,Other,Business owner,Hinglish,hinglish,1,3,3,5,2,88,Feasible,56-87h,V3 passed 3/3 checks cleanly
+T09471,S4133,Other,Business owner,English,conflicting_deadline,1,3,3,5,2,87,Feasible,35-54h,V3 passed 3/3 checks cleanly
+T09481,S4670,Other,Business owner,English,deadline,2,4,3,5,1,88,Feasible,39-57h,V3 passed 3/3 checks cleanly
+T09491,S4906,Other,Freelancer,English,visual,2,4,3,5,1,78,Stretched,45-67h,V3 passed 3/3 checks cleanly
+T09501,S4181,Other,Agency lead,English,conflicting_deadline,1,3,2,4,1,89,Feasible,41-60h,V3 passed 2/3 checks cleanly
+T09511,S4117,Other,Freelancer,English,deadline,2,4,3,5,1,78,Stretched,31-46h,V3 passed 3/3 checks cleanly
+T09521,S4979,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,56-83h,V3 passed 3/3 checks cleanly
+T09531,S4069,Other,Project manager,English,deadline,2,4,3,5,1,88,Feasible,45-64h,V3 passed 3/3 checks cleanly
+T09541,S4217,Other,Project manager,English,deadline,2,4,3,5,1,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T09551,S4349,Other,Project manager,English,comparison,1,3,3,5,2,88,Feasible,57-84h,V3 passed 3/3 checks cleanly
+T09561,S4966,Other,Agency lead,English,deadline,2,4,2,4,0,59,Unrealistic,74-114h,V3 passed 2/3 checks cleanly
+T09571,S4165,Other,Agency lead,English,budget,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T09581,S4836,Other,Student founder,English,open_scope,1,3,3,5,2,88,Feasible,50-73h,V3 passed 3/3 checks cleanly
+T09591,S4890,Other,Project manager,English,open_scope,1,3,3,5,2,87,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T09601,S4549,Other,Agency lead,English,comparison,1,3,3,5,2,88,Feasible,49-72h,V3 passed 3/3 checks cleanly
+T09611,S4180,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T09621,S4774,Other,Business owner,Hinglish,hinglish,1,3,3,5,2,88,Feasible,56-81h,V3 passed 3/3 checks cleanly
+T09631,S4939,Other,Agency lead,English,open_scope,1,3,3,5,2,76,Stretched,51-74h,V3 passed 3/3 checks cleanly
+T09641,S4804,Other,Business owner,English,tentative,1,3,3,5,2,88,Feasible,79-122h,V3 passed 3/3 checks cleanly
+T09651,S4931,Other,Project manager,English,conflicting_deadline,2,4,2,4,0,78,Stretched,56-79h,V3 passed 2/3 checks cleanly
+T09661,S4024,Other,Student founder,Hinglish,hinglish,1,3,3,5,2,88,Feasible,76-118h,V3 passed 3/3 checks cleanly
+T09671,S4810,Other,Student founder,English,visual,2,4,3,5,1,88,Feasible,41-59h,V3 passed 3/3 checks cleanly
+T09681,S4976,Other,Freelancer,English,conflicting_budget,1,3,2,4,1,66,Stretched,38-61h,V3 passed 2/3 checks cleanly
+T09691,S4687,Other,Agency lead,English,open_scope,2,4,3,5,1,88,Feasible,37-55h,V3 passed 3/3 checks cleanly
+T09701,S4153,Other,Agency lead,English,tentative,1,3,3,5,2,87,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T09711,S4696,Other,Project manager,English,comparison,1,3,3,5,2,88,Feasible,37-53h,V3 passed 3/3 checks cleanly
+T09721,S4490,Other,Business owner,English,open_scope,1,3,3,5,2,88,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T09731,S4935,Other,Business owner,English,conflicting_deadline,1,3,3,5,2,78,Stretched,35-51h,V3 passed 3/3 checks cleanly
+T09741,S4027,Other,Business owner,English,conflicting_budget,2,4,3,5,1,66,Unrealistic,52-79h,V3 passed 3/3 checks cleanly
+T09751,S4945,Other,Agency lead,English,priority,1,3,2,4,1,76,Stretched,38-54h,V3 passed 2/3 checks cleanly
+T09761,S4580,Other,Freelancer,English,conflicting_budget,1,3,3,5,2,88,Feasible,48-71h,V3 passed 3/3 checks cleanly
+T09771,S4646,Other,Student founder,English,comparison,1,3,3,5,2,87,Feasible,51-74h,V3 passed 3/3 checks cleanly
+T09781,S4070,Other,Freelancer,English,deadline,2,4,3,5,1,78,Stretched,37-54h,V3 passed 3/3 checks cleanly
+T09791,S4024,Other,Freelancer,Hinglish,hinglish,1,3,3,5,2,88,Feasible,76-118h,V3 passed 3/3 checks cleanly
+T09801,S4605,Other,Project manager,English,tentative,1,3,3,5,2,88,Feasible,34-50h,V3 passed 3/3 checks cleanly
+T09811,S4876,Other,Freelancer,English,conflicting_budget,1,3,2,4,1,89,Feasible,38-55h,V3 passed 2/3 checks cleanly
+T09821,S4103,Other,Student founder,English,tentative,1,3,3,5,2,87,Feasible,39-56h,V3 passed 3/3 checks cleanly
+T09831,S4060,Other,Agency lead,English,visual,2,4,3,5,1,88,Feasible,36-52h,V3 passed 3/3 checks cleanly
+T09841,S4458,Other,Business owner,English,visual,2,4,3,5,1,87,Feasible,42-62h,V3 passed 3/3 checks cleanly
+T09851,S4777,Other,Business owner,English,conflicting_budget,1,3,2,4,1,88,Feasible,37-56h,V3 passed 2/3 checks cleanly
+T09861,S4455,Other,Student founder,English,tentative,1,3,3,5,2,88,Feasible,41-62h,V3 passed 3/3 checks cleanly
+T09871,S4175,Other,Student founder,Hinglish,hinglish,1,3,2,4,1,88,Feasible,43-63h,V3 passed 2/3 checks cleanly
+T09881,S4933,Other,Project manager,English,conflicting_deadline,1,3,2,4,1,76,Stretched,42-61h,V3 passed 2/3 checks cleanly
+T09891,S4347,Other,Project manager,English,comparison,1,3,3,5,2,88,Feasible,33-49h,V3 passed 3/3 checks cleanly
+T09901,S4133,Other,Project manager,English,conflicting_deadline,1,3,3,5,2,87,Feasible,35-54h,V3 passed 3/3 checks cleanly
+T09911,S4930,Other,Project manager,English,conflicting_budget,1,3,3,5,2,79,Stretched,39-56h,V3 passed 3/3 checks cleanly
+T09921,S4643,Other,Project manager,English,priority,1,3,2,4,1,87,Feasible,42-63h,V3 passed 2/3 checks cleanly
+T09931,S4428,Other,Agency lead,English,conflicting_budget,1,3,3,5,2,87,Feasible,35-52h,V3 passed 3/3 checks cleanly
+T09941,S4420,Other,Student founder,English,deadline,2,4,3,5,1,78,Stretched,32-46h,V3 passed 3/3 checks cleanly
+T09951,S4576,Other,Student founder,English,conflicting_budget,2,4,2,4,0,89,Feasible,73-107h,V3 passed 2/3 checks cleanly
+T09961,S4438,Other,Business owner,English,open_scope,1,3,3,5,2,87,Feasible,37-54h,V3 passed 3/3 checks cleanly
+T09971,S5000,Other,Freelancer,English,comparison,1,3,3,5,2,88,Feasible,49-74h,V3 passed 3/3 checks cleanly
+T09981,S4484,Other,Student founder,English,conflicting_deadline,1,3,3,5,2,88,Feasible,49-74h,V3 passed 3/3 checks cleanly
+T09991,S4740,Other,Business owner,English,open_scope,1,3,2,4,1,87,Feasible,35-51h,V3 passed 2/3 checks cleanly

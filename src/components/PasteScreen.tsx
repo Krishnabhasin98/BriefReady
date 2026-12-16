@@ -60,15 +60,18 @@ export function PasteScreen(props: Props) {
           </div>
         )}
 
-        <div className={styles.brandStrip} aria-label="Powered by Adaption AI and WeCode Coders">
-          <span className={styles.brandChip}>TRIPLE VERIFICATION ENGINE</span>
+        <div className={styles.brandStrip} aria-label="Powered by Adaption AI, Inkloom AI and WeCode Coders">
+          <span className={styles.brandChip}>QUADRA POWER ENGINE</span>
           <div className={styles.brandLogos}>
             <span className={styles.brandBox}>
               <span className={styles.brandLabel}>Powered by</span>
-              <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={82} height={28} unoptimized />
+              <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={78} height={26} unoptimized />
             </span>
             <span className={styles.brandBox}>
-              <Image src="/brand/wecoders-logo.png" alt="WeCode Coders" width={40} height={27} unoptimized />
+              <Image src="/brand/inkloom-logo.png" alt="Inkloom" width={84} height={21} unoptimized />
+            </span>
+            <span className={styles.brandBox}>
+              <Image src="/brand/wecoders-logo.png" alt="WeCode Coders" width={38} height={26} unoptimized />
               <span className={styles.brandLabel}>CodeEncoders</span>
             </span>
           </div>
@@ -87,6 +90,45 @@ export function PasteScreen(props: Props) {
             if (canAnalyse) props.onAnalyse();
           }}
         >
+          <div className={styles.presetBand} aria-label="One-click test briefs to see Quadra Engine live">
+            <span className={styles.presetKicker}>INSTANT TEST PROMPTS:</span>
+            {[
+              {
+                label: "⚠️ Impossible Friday Trap ($500)",
+                projectType: "website" as ProjectType,
+                text: "Build an e-commerce store with Stripe subscriptions, real-time analytics dashboard, AI chatbot, custom CMS, and mobile app by Friday for $500 using React, FastAPI, Figma and PostgreSQL.",
+              },
+              {
+                label: "🗣️ Hinglish + Vague Hedging",
+                projectType: "website" as ProjectType,
+                text: "Hume ek modern bakery website chahiye jaldi launch ke liye around ₹20k budget mein. Maybe online ordering aur loyalty points later add kar lenge, clean design rakhna.",
+              },
+              {
+                label: "🎨 Yoga Studio (Missing Copy)",
+                projectType: "website" as ProjectType,
+                text: "Hi! Need a site for my yoga studio, something clean and simple, with class times and a way to book. Hoping to launch next month.",
+              },
+              {
+                label: "✅ Clear Scoped MVP Brief",
+                projectType: "website" as ProjectType,
+                text: "We need a 4-page Next.js SaaS marketing site (Home, Pricing, Docs, Contact form) launching 15 Jan 2027. Copy and Figma kit are ready from our team; budget is ₹85,000 fixed, responsive QA complete.",
+              },
+            ].map((sc) => (
+              <button
+                key={sc.label}
+                type="button"
+                className={styles.presetChip}
+                data-active={text.trim() === sc.text || undefined}
+                onClick={() => {
+                  props.onTextChange(sc.text);
+                  props.onProjectTypeChange(sc.projectType);
+                }}
+              >
+                {sc.label}
+              </button>
+            ))}
+          </div>
+
           <label htmlFor={ids.box} className={styles.boxLabel}>
             Client&rsquo;s request
           </label>
@@ -183,31 +225,36 @@ export function PasteScreen(props: Props) {
             </span>
           </div>
 
-          <section className={styles.tripleBand} aria-label="Triple Verification Engine">
+          <section className={styles.tripleBand} aria-label="Quadra Power Verification Engine">
             <div className={styles.tripleHead}>
-              <span className={styles.tripleKicker}>TRIPLE VERIFICATION ENGINE</span>
-              <p className={styles.tripleTitle}>Three independent checks so unconfirmed guesses never enter your brief.</p>
+              <span className={styles.tripleKicker}>QUADRA POWER VERIFICATION ENGINE</span>
+              <p className={styles.tripleTitle}>Four verified AI engines + 10k feedback data mining so zero unquoted traps enter your brief.</p>
             </div>
             <div className={styles.tripleGrid}>
               <article className={styles.engineCard}>
-                <span className={styles.engineNum}>01 · ENGINE A</span>
-                <h3>Curated Domain Database</h3>
-                <p>Matches the request against 20 vetted client briefs across 10 domains to spot standard gaps.</p>
+                <span className={styles.engineNum}>01 · ENGINE A+</span>
+                <h3>10k-Mined DB + Dependency Graph</h3>
+                <p>Matches vetted domain briefs and uncovers unstated prerequisite features (+hidden hours).</p>
               </article>
               <article className={styles.engineCard}>
                 <div className={styles.engineTopRow}>
                   <span className={styles.engineNum}>02 · ENGINE B</span>
                   <span className={styles.adaptionInline}>
-                    <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={64} height={22} unoptimized />
+                    <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={64} height={21} unoptimized />
                   </span>
                 </div>
                 <h3>Adaption AI Web Discovery</h3>
-                <p>Pulls adaptive market &amp; reference site benchmarks as clearly labeled suggestions only.</p>
+                <p>Pulls live market &amp; reference site structures into optional suggestion clusters only.</p>
               </article>
               <article className={styles.engineCard}>
                 <span className={styles.engineNum}>03 · ENGINE C</span>
-                <h3>PyTorch DL Verifier</h3>
-                <p>Zero-Assumption Truth Gate verifies verbatim quote offsets and blocks unquoted claims.</p>
+                <h3>PyTorch BriefQuadNet Verifier</h3>
+                <p>Zero-Assumption Truth Gate verifies verbatim quote offsets &amp; blocks Hinglish/scope traps.</p>
+              </article>
+              <article className={styles.engineCard}>
+                <span className={styles.engineNum}>04 · ENGINE D</span>
+                <h3>Feasibility, ML Effort &amp; CSV Feedback</h3>
+                <p>Flags budget/Friday contradictions upfront, predicts hours &amp; logs 1–5★ CSV feedback.</p>
               </article>
             </div>
           </section>
@@ -227,7 +274,7 @@ export function PasteScreen(props: Props) {
               </div>
             </div>
             <p className={styles.makerSub}>
-              BriefReady Triple Verification Engine · Powered by Adaption AI × WeCode Coders · CodeEncoders
+              BriefReady Quadra Power Engine (Adaption AI) · Hackathon Partners: Inkloom &amp; WeCode Coders · CodeEncoders
             </p>
           </footer>
         </form>

@@ -98,13 +98,55 @@ export interface ClientQuestion {
 }
 
 export interface EngineTrace {
-  engineId: 'engine_a_db' | 'engine_b_adaption' | 'engine_c_dl_verifier';
+  engineId: 'engine_a_db' | 'engine_b_adaption' | 'engine_c_dl_verifier' | 'engine_d_feasibility';
   name: string;
   role: string;
   status: 'hit' | 'miss' | 'triggered' | 'cached' | 'verified' | 'skipped';
   latencyMs: number;
   summary: string;
   highlights: string[];
+}
+
+export interface DependencyInsight {
+  sourceFeature: string;
+  prerequisite: string;
+  likelihoodPct: number;
+  hiddenHours: number;
+  rationale: string;
+  clarificationQuestion: string;
+}
+
+export interface FeasibilityConflict {
+  id: string;
+  type: 'timeline_compression' | 'budget_mismatch' | 'contradiction' | 'dependency_load';
+  severity: 'critical' | 'high' | 'medium';
+  title: string;
+  detail: string;
+  mitigation: string;
+}
+
+export interface FeasibilitySummary {
+  score: number;
+  riskTier: 'Feasible' | 'Stretched' | 'Unrealistic' | 'Conflict Trap';
+  neuralRiskLabel: string;
+  neuralRiskConfidence: number;
+  conflicts: FeasibilityConflict[];
+  tradeOffOptions: string[];
+  timelinePressureIndex: number;
+  estimatedBaseHoursLow: number;
+  estimatedBaseHoursHigh: number;
+  hiddenDependencyHours: number;
+  mlEffortHoursLow: number;
+  mlEffortHoursHigh: number;
+  mlRiskBufferPct: number;
+}
+
+export interface AgileSprintItem {
+  sprint: string;
+  goal: string;
+  deliverables: string[];
+  definitionOfDone: string;
+  riskGate: string;
 }
 
 export interface SuggestionCluster {
@@ -161,6 +203,10 @@ export interface VerifierSummary {
   verifiedConfirmed: number;
   flaggedUnclear: number;
   blockedHallucinations: number;
+  scopeMacroF1?: number;
+  feasibilityAccuracy?: number;
+  effortMaeHours?: number;
+  semanticTrapsCaught?: number;
 }
 
 export interface FeedbackStats {
@@ -168,6 +214,12 @@ export interface FeedbackStats {
   approvedCount: number;
   acceptanceRate: number;
   avgRating: number;
+  csvRowCount?: number;
+  csvPath?: string;
+  recentWords?: string[];
+  minedBaselineRating?: number;
+  v3EstimatedRating?: number;
+  efficiencyGainPct?: number;
 }
 
 export interface PillarScore {
@@ -199,6 +251,7 @@ export interface CostEstimateExport {
 }
 
 export interface BriefAnalysis {
+  analysisId?: string | null;
   originalRequest: string;
   userSpecifications?: string;
   analyzedAt: string;
@@ -224,6 +277,9 @@ export interface BriefAnalysis {
   finalVerdict?: FinalVerdictReport | null;
   feedbackStats?: FeedbackStats | null;
   costEstimate?: CostEstimateExport | null;
+  dependencyInsights?: DependencyInsight[];
+  feasibilitySummary?: FeasibilitySummary | null;
+  agileSprints?: AgileSprintItem[];
 }
 
 export interface SampleRequest {

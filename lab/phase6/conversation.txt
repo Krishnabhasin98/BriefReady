@@ -1,0 +1,30 @@
+Website|budget|We run a little art shop. Can the [website] feel {modern} without looking like a template?
+Website|timeline|Please add [a booking form]. {Maybe a map} too if it fits.
+Website|definitionOfDone|My client just messaged me: [No blog], {possibly a photo wall}. Can you scope that?
+Website|budget|[Stripe checkout] is essential but {customer profiles would be nice to have}.
+Website|timeline|Please use [WordPress]. The owner just said {a few pages} and went offline.
+Website|budget|The committee agreed on [newsletter signup]. {The launch date is still undecided}.
+Mobile app|budget|Bhai [Android] pe banana hai. {Shayad offline mode bhi}.
+Mobile app|timeline|We promised the team [push notifications]. {Maybe SMS reminders} if that works out.
+Mobile app|definitionOfDone|For the coach app, please add [a timer]. We can pay {around ₹60,000}.
+Mobile app|budget|Someone suggested {a sleek interface}. We need [offline mode] for trips without reception.
+Mobile app|timeline|About that running app, [no GPS tracking]. {Maybe a step counter} instead.
+Mobile app|budget|The app must support [voice notes]. Our board wants the beta {soon}.
+Design|budget|Please provide [editable artwork]. The colour scheme should look {professional}.
+Design|timeline|The exhibition needs [three posters] and {maybe a handout}.
+Design|definitionOfDone|Use [navy blue]. Can you stay {near ₹8,000} for the brand kit?
+Design|budget|[No gradients] please. {Maybe a second version} on a black background.
+Design|timeline|We picked [a square format]. Make the rest {minimal}.
+Design|budget|Please deliver [a print proof]. Our director is {considering a foil finish}.
+Content|timeline|I require [a glossary]. {Maybe add examples} for the junior team.
+Content|budget|[No hashtags]. We want the campaign to sound {fresh}.
+Content|definitionOfDone|Include [a short introduction]. The editor says {next month} is fine.
+Content|budget|We are planning [two interviews]. {A transcript is optional}.
+Content|definitionOfDone|First pass should be [900 words]. {Our budget is flexible}.
+Content|timeline|The newsletter needs [an author bio]. {Perhaps a quiz} at the bottom?
+Other|timeline|Add [CSV export]. We are {considering an audit log} for our operations team.
+Other|budget|The internal tool must work with [PostgreSQL]. {Could add reminders} in a future version.
+Other|definitionOfDone|Please include [role permissions]. {Finance says ₹80,000 but procurement says ₹65,000}.
+Other|timeline|Invoice tracker chahiye. [No cloud storage]. {Shayad PDF export bhi}.
+Other|budget|Please add [a date filter]. {The manager says Friday but the client says Tuesday}.
+Other|definitionOfDone|[No public access] for the register. Please get it done {ASAP}.

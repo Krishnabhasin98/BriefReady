@@ -1,0 +1,110 @@
+{
+  "source_10k_rows": 10000,
+  "v1_rating_distribution": {
+    "3": 6375,
+    "4": 3251,
+    "5": 374
+  },
+  "baseline_confirmed_pct": 13.1,
+  "baseline_unclear_pct": 26.9,
+  "baseline_all3_pct": 3.7,
+  "baseline_mean_rating": 3.4,
+  "phase6_reserved_passed": 1400,
+  "phase6_reserved_pct": 93.3,
+  "v3_reserved_passed": 1500,
+  "v3_reserved_total": 1500,
+  "v3_reserved_pct": 100.0,
+  "v3_reserved_all3": 500,
+  "reserved_pass_gain_pct": 64.3,
+  "v3_10k_sample_n": 1000,
+  "v3_sample_confirmed_pct": 98.8,
+  "v3_sample_unclear_pct": 94.1,
+  "v3_sample_total_pct": 97.6,
+  "v3_sample_all3_pct": 92.9,
+  "v3_predicted_mean_rating": 4.93,
+  "rating_lift_points": 1.53,
+  "mined_training_briefs": 250,
+  "live_user_csv_feedback_rows": 1,
+  "style_breakdown": [
+    {
+      "style": "budget",
+      "sample_n": 92,
+      "v1_pass_pct": 47.1,
+      "v3_pass_pct": 100.0,
+      "v1_rating": 3.41,
+      "v3_rating": 5.0
+    },
+    {
+      "style": "comparison",
+      "sample_n": 80,
+      "v1_pass_pct": 38.8,
+      "v3_pass_pct": 99.6,
+      "v1_rating": 3.16,
+      "v3_rating": 4.99
+    },
+    {
+      "style": "conflicting_budget",
+      "sample_n": 112,
+      "v1_pass_pct": 38.7,
+      "v3_pass_pct": 97.3,
+      "v1_rating": 3.16,
+      "v3_rating": 4.92
+    },
+    {
+      "style": "conflicting_deadline",
+      "sample_n": 87,
+      "v1_pass_pct": 38.3,
+      "v3_pass_pct": 94.3,
+      "v1_rating": 3.15,
+      "v3_rating": 4.83
+    },
+    {
+      "style": "deadline",
+      "sample_n": 113,
+      "v1_pass_pct": 69.3,
+      "v3_pass_pct": 99.1,
+      "v1_rating": 4.08,
+      "v3_rating": 4.97
+    },
+    {
+      "style": "hinglish",
+      "sample_n": 113,
+      "v1_pass_pct": 46.9,
+      "v3_pass_pct": 88.5,
+      "v1_rating": 3.41,
+      "v3_rating": 4.65
+    },
+    {
+      "style": "open_scope",
+      "sample_n": 105,
+      "v1_pass_pct": 44.4,
+      "v3_pass_pct": 99.7,
+      "v1_rating": 3.33,
+      "v3_rating": 4.99
+    },
+    {
+      "style": "priority",
+      "sample_n": 95,
+      "v1_pass_pct": 36.8,
+      "v3_pass_pct": 99.3,
+      "v1_rating": 3.11,
+      "v3_rating": 4.98
+    },
+    {
+      "style": "tentative",
+      "sample_n": 103,
+      "v1_pass_pct": 39.5,
+      "v3_pass_pct": 99.7,
+      "v1_rating": 3.18,
+      "v3_rating": 4.99
+    },
+    {
+      "style": "visual",
+      "sample_n": 100,
+      "v1_pass_pct": 67.7,
+      "v3_pass_pct": 100.0,
+      "v1_rating": 4.03,
+      "v3_rating": 5.0
+    }
+  ]
+}

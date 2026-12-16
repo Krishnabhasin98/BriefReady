@@ -128,10 +128,14 @@ export function Hero({ onExample }: Props) {
 
       <div ref={fadeRef} className={styles.fade} aria-hidden="true" />
 
-      <div className={styles.partnerPill} aria-label="Triple Verification Engine powered by Adaption AI and WeCode Coders">
-        <span className={styles.partnerTag}>TRIPLE ENGINE</span>
+      <div className={styles.partnerPill} aria-label="Quadra Power Verification Engine powered by Adaption AI, Inkloom AI, and WeCode Coders">
+        <span className={styles.partnerTag}>QUADRA ENGINE</span>
         <span className={styles.partnerBadge}>
-          <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={72} height={25} unoptimized />
+          <Image src="/brand/adaption-logo.png" alt="Adaption AI" width={70} height={24} unoptimized />
+        </span>
+        <span className={styles.partnerSep} aria-hidden="true">×</span>
+        <span className={styles.partnerBadge}>
+          <Image src="/brand/inkloom-logo.png" alt="Inkloom" width={84} height={21} unoptimized />
         </span>
         <span className={styles.partnerSep} aria-hidden="true">×</span>
         <span className={styles.partnerBadge}>

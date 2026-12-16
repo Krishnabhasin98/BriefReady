@@ -1,0 +1,11 @@
+{
+  "model": "BriefVerifierNet (PyTorch MLP + LayerNorm)",
+  "train_samples": 201,
+  "val_samples": 51,
+  "train_requests": 16,
+  "val_requests": 4,
+  "train_accuracy": 1.0,
+  "val_accuracy": 1.0,
+  "val_macro_f1": 1.0,
+  "epochs": 45
+}
