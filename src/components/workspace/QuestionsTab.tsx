@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { COPY, LABEL_NAMES, PRIORITY_NAMES } from "@/lib/strings";
 import {
+  countByLabel,
   openQuestions,
   pointsForQuestion,
   type Workspace,
@@ -23,7 +24,49 @@ export function QuestionsTab({ ws, dispatch, onDeleteQuestion, onCopied }: Props
   const [editing, setEditing] = useState<string | null>(null);
   const [adding, setAdding] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [tone, setTone] = useState<"warm" | "formal">("warm");
+  const [channel, setChannel] = useState<"whatsapp" | "email">("whatsapp");
   const questions = openQuestions(ws);
+  const counts = countByLabel(ws);
+  const confirmedSample = ws.points
+    .filter((p) => p.label === "confirmed")
+    .slice(0, 3)
+    .map((p) => p.text);
+  const feas = ws.insights?.feasibilitySummary ?? null;
+
+  const priorityQs = questions.slice(0, 5);
+  const introLine =
+    tone === "warm"
+      ? "Hi! Thanks for sending your project brief — really excited to work on this with you."
+      : "Hello, thank you for sharing your requirements. Before we lock milestones and pricing, please confirm the scope items below.";
+  const lockedLine =
+    confirmedSample.length > 0
+      ? `What we've already locked from your note (${counts.confirmed} items): ${confirmedSample.join(", ")}.`
+      : `We reviewed your initial request (${counts.missing} details still need written sign-off).`;
+  const feasLine =
+    feas && feas.conflicts.length > 0
+      ? `\nNote on schedule/budget: ${feas.conflicts[0].mitigation}`
+      : "";
+  const qLines =
+    priorityQs.length > 0
+      ? priorityQs
+          .map((q, idx) =>
+            channel === "whatsapp"
+              ? `${idx + 1}. *${q.text}*`
+              : `${idx + 1}. ${q.text}`,
+          )
+          .join("\n")
+      : "No open questions left — ready for kickoff once confirmed!";
+  const closingLine =
+    tone === "warm"
+      ? "Once you reply on these, I can share a fixed milestone plan right away!"
+      : "Kindly confirm in writing so we can finalize the Statement of Work and sprint schedule.";
+
+  const composedMessage = `${introLine}\n\n${lockedLine}${feasLine}\n\nQuick things to confirm:\n${qLines}\n\n${closingLine}`;
+  const mailHref = `mailto:?subject=${encodeURIComponent(
+    `Quick scope questions — ${ws.insights?.title ?? "Project Brief"}`,
+  )}&body=${encodeURIComponent(composedMessage)}`;
+  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(composedMessage)}`;
 
   const copyOne = async (q: WorkspaceQuestion) => {
     try {
@@ -109,6 +152,57 @@ export function QuestionsTab({ ws, dispatch, onDeleteQuestion, onCopied }: Props
           Add a question
         </button>
       )}
+
+      {/* Post-Round 2 Addition: Multi-Channel Client Follow-Up Composer */}
+      <section className={styles.composerBox} aria-label="Client Follow-Up Composer for WhatsApp and Email">
+        <div className={styles.composerHead}>
+          <div>
+            <span className={styles.composerKicker}>CLIENT FOLLOW-UP COMPOSER</span>
+            <h3 className={styles.composerTitle}>Ready-to-Send Clarifications ({channel === "whatsapp" ? "WhatsApp / Slack" : "Email"})</h3>
+          </div>
+          <div className={styles.composerSwitches}>
+            <div className={styles.switchGroup} role="group" aria-label="Tone">
+              <button type="button" className={styles.switchBtn} data-on={tone === "warm" || undefined} onClick={() => setTone("warm")}>
+                Warm Freelancer
+              </button>
+              <button type="button" className={styles.switchBtn} data-on={tone === "formal" || undefined} onClick={() => setTone("formal")}>
+                Formal SOW
+              </button>
+            </div>
+            <div className={styles.switchGroup} role="group" aria-label="Channel">
+              <button type="button" className={styles.switchBtn} data-on={channel === "whatsapp" || undefined} onClick={() => setChannel("whatsapp")}>
+                WhatsApp
+              </button>
+              <button type="button" className={styles.switchBtn} data-on={channel === "email" || undefined} onClick={() => setChannel("email")}>
+                Email
+              </button>
+            </div>
+          </div>
+        </div>
+        <pre className={styles.composerPreview}>{composedMessage}</pre>
+        <div className={styles.askActions}>
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={async () => {
+              try {
+                await navigator.clipboard.writeText(composedMessage);
+                onCopied("Polite client follow-up message copied.");
+              } catch {
+                onCopied("Follow-up preview ready above.");
+              }
+            }}
+          >
+            Copy Follow-Up Message
+          </button>
+          <a href={whatsappHref} target="_blank" rel="noreferrer" className="btn">
+            Open WhatsApp ↗
+          </a>
+          <a href={mailHref} className="btn">
+            Open Mail App ↗
+          </a>
+        </div>
+      </section>
     </>
   );
 }
